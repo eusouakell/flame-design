@@ -1,0 +1,49 @@
+{
+  "version": "0.1",
+  "categorical": [
+    {
+      "slot": 1,
+      "shape": "circle",
+      "dash": "solid",
+      "pattern": "solid"
+    },
+    {
+      "slot": 2,
+      "shape": "square",
+      "dash": "8 4",
+      "pattern": "diagonal"
+    },
+    {
+      "slot": 3,
+      "shape": "triangle",
+      "dash": "2 4",
+      "pattern": "dots"
+    },
+    {
+      "slot": 4,
+      "shape": "diamond",
+      "dash": "10 3 2 3",
+      "pattern": "crosshatch"
+    },
+    {
+      "slot": 5,
+      "shape": "cross",
+      "dash": "14 5",
+      "pattern": "horizontal"
+    },
+    {
+      "slot": 6,
+      "shape": "hexagon",
+      "dash": "4 2 1 2",
+      "pattern": "vertical"
+    }
+  ],
+  "maxCategoricalSeriesRecommended": 6,
+  "highContrast": {
+    "categorical": "system CanvasText + distinct patterns, shapes, dashes and labels",
+    "ordered": "numeric labels or accessible table; do not use color-only heatmap",
+    "forcedColors": "system colors take precedence"
+  },
+  "missing": "explicit label; never zero",
+  "forecast": "dashed line and text label; uncertainty band only when supplied"
+}
