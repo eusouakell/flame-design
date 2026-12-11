@@ -1,0 +1,75 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Flame Data Lab</title><style>:root, [data-flame-theme="light"] {
+  --flame-data-color-categorical-1: #B80E35;
+  --flame-data-color-categorical-2: #5630A5;
+  --flame-data-color-categorical-3: #A43B00;
+  --flame-data-color-categorical-4: #00677A;
+  --flame-data-color-categorical-5: #405009;
+  --flame-data-color-categorical-6: #52525B;
+  --flame-data-color-sequential-1: #F0EAFE;
+  --flame-data-color-sequential-2: #D5C6FA;
+  --flame-data-color-sequential-3: #A58AEF;
+  --flame-data-color-sequential-4: #7651CA;
+  --flame-data-color-sequential-5: #48238B;
+  --flame-data-color-diverging-1: #00677A;
+  --flame-data-color-diverging-2: #63B5C5;
+  --flame-data-color-diverging-3: #E4E4E7;
+  --flame-data-color-diverging-4: #E99553;
+  --flame-data-color-diverging-5: #A43B00;
+}
+[data-flame-theme="dark"] {
+  --flame-data-color-categorical-1: #FF7895;
+  --flame-data-color-categorical-2: #BCA7FF;
+  --flame-data-color-categorical-3: #FF994F;
+  --flame-data-color-categorical-4: #00C9E8;
+  --flame-data-color-categorical-5: #D3E25B;
+  --flame-data-color-categorical-6: #D4D4D8;
+  --flame-data-color-sequential-1: #30234D;
+  --flame-data-color-sequential-2: #543B82;
+  --flame-data-color-sequential-3: #8969C9;
+  --flame-data-color-sequential-4: #BCA7FF;
+  --flame-data-color-sequential-5: #E8E3FA;
+  --flame-data-color-diverging-1: #00C9E8;
+  --flame-data-color-diverging-2: #376D79;
+  --flame-data-color-diverging-3: #52525B;
+  --flame-data-color-diverging-4: #98552F;
+  --flame-data-color-diverging-5: #FF994F;
+}
+[data-flame-theme="high-contrast"] {
+  --flame-data-color-categorical-1: #FFFFFF;
+  --flame-data-color-categorical-2: #FFFFFF;
+  --flame-data-color-categorical-3: #FFFFFF;
+  --flame-data-color-categorical-4: #FFFFFF;
+  --flame-data-color-categorical-5: #FFFFFF;
+  --flame-data-color-categorical-6: #FFFFFF;
+  --flame-data-color-sequential-1: #FFFFFF;
+  --flame-data-color-sequential-2: #FFFFFF;
+  --flame-data-color-sequential-3: #FFFFFF;
+  --flame-data-color-sequential-4: #FFFFFF;
+  --flame-data-color-sequential-5: #FFFFFF;
+  --flame-data-color-diverging-1: #FFFFFF;
+  --flame-data-color-diverging-2: #FFFFFF;
+  --flame-data-color-diverging-3: #FFFFFF;
+  --flame-data-color-diverging-4: #FFFFFF;
+  --flame-data-color-diverging-5: #FFFFFF;
+}
+@media (forced-colors: active) { :root, [data-flame-theme] {
+ --flame-data-color-categorical-1: CanvasText;
+ --flame-data-color-categorical-2: CanvasText;
+ --flame-data-color-categorical-3: CanvasText;
+ --flame-data-color-categorical-4: CanvasText;
+ --flame-data-color-categorical-5: CanvasText;
+ --flame-data-color-categorical-6: CanvasText;
+ --flame-data-color-sequential-1: CanvasText;
+ --flame-data-color-sequential-2: CanvasText;
+ --flame-data-color-sequential-3: CanvasText;
+ --flame-data-color-sequential-4: CanvasText;
+ --flame-data-color-sequential-5: CanvasText;
+ --flame-data-color-diverging-1: CanvasText;
+ --flame-data-color-diverging-2: CanvasText;
+ --flame-data-color-diverging-3: CanvasText;
+ --flame-data-color-diverging-4: CanvasText;
+ --flame-data-color-diverging-5: CanvasText;
+} }
+
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#18181b;font:16px/1.5 Inter,Arial,sans-serif}html[data-flame-theme=dark] body{background:#18181b;color:white}html[data-flame-theme=high-contrast] body{background:black;color:white}main{max-width:1050px;margin:auto;padding:24px}h1{font:900 clamp(2.5rem,8vw,5rem)/1.05 Anybody,Arial,sans-serif;letter-spacing:-.04em;margin:.4em 0}h2{font:800 1.6rem/1.2 Anybody,Arial,sans-serif}small,.mono{font-family:"Space Mono",monospace}section{border-top:2px solid currentColor;margin-top:30px;padding-top:16px}select{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;padding:8px}option{color:black;background:white}select:focus-visible{outline:3px solid currentColor;outline-offset:3px}.row{display:grid;grid-template-columns:minmax(0,8rem) minmax(0,1fr) 2.5rem;gap:10px;align-items:center;margin:12px 0}.bar{height:25px;background:var(--ink);width:var(--w);border:1px solid var(--ink)}.s2{background:repeating-linear-gradient(45deg,var(--ink) 0 4px,transparent 4px 7px)}.s3{background:radial-gradient(var(--ink) 2px,transparent 2px);background-size:7px 7px}.s4{background:repeating-linear-gradient(0deg,var(--ink) 0 3px,transparent 3px 6px)}.s5{background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 6px)}.s6{background:repeating-linear-gradient(135deg,var(--ink) 0 2px,transparent 2px 5px)}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{text-align:left;padding:8px;border-bottom:1px solid currentColor}caption{text-align:left;font-weight:bold}.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.swatch{height:44px;border:1px solid currentColor;background:var(--ink)}.swatches p{font-size:.8rem;overflow-wrap:anywhere}.annotation{border-bottom:3px solid currentColor;display:inline}.editorial{border:2px solid currentColor;padding:20px}.big{font:900 3rem/1 Anybody,Arial,sans-serif}html[data-flame-theme=high-contrast] .swatch{background:transparent}@media(forced-colors:active){.bar{background:CanvasText;forced-color-adjust:none}.swatch{background:Canvas!important}.row{border-bottom:1px solid CanvasText}}@media(max-width:420px){main{padding:16px}.row{grid-template-columns:minmax(0,5rem) minmax(0,1fr) 2rem;gap:6px}}
+</style><main><div class="mono">FLAME CORE / 009 / DATA VIZ</div><h1>Data with<br>discernment.</h1><p>Laboratório de paletas e leitura. Todos os números são fictícios, para demonstração.</p><label for="theme">Tema </label><select id="theme"><option value="light">Light</option><option value="dark">Dark</option><option value="high-contrast">High Contrast (simulado)</option></select><section><h2>01 / Analytical — sinais por tema</h2><p>Contagem fictícia, escala de 0 a 100; rótulos e padrões acompanham as cores.</p><div aria-hidden="true"><div class="row"><span>IA</span><div class="bar s1" style="--ink:var(--flame-data-color-categorical-1);--w:82%"></div><strong>82</strong></div><div class="row"><span>Cultura</span><div class="bar s2" style="--ink:var(--flame-data-color-categorical-2);--w:64%"></div><strong>64</strong></div><div class="row"><span>Negócios</span><div class="bar s3" style="--ink:var(--flame-data-color-categorical-3);--w:52%"></div><strong>52</strong></div><div class="row"><span>Educação</span><div class="bar s4" style="--ink:var(--flame-data-color-categorical-4);--w:43%"></div><strong>43</strong></div><div class="row"><span>Design</span><div class="bar s5" style="--ink:var(--flame-data-color-categorical-5);--w:35%"></div><strong>35</strong></div><div class="row"><span>Outros</span><div class="bar s6" style="--ink:var(--flame-data-color-categorical-6);--w:20%"></div><strong>20</strong></div></div><table><caption>Dados equivalentes (simulados)</caption><thead><tr><th scope="col">Tema</th><th scope="col">Sinais</th></tr></thead><tbody><tr><th scope="row">IA</th><td>82</td></tr><tr><th scope="row">Cultura</th><td>64</td></tr><tr><th scope="row">Negócios</th><td>52</td></tr><tr><th scope="row">Educação</th><td>43</td></tr><tr><th scope="row">Design</th><td>35</td></tr><tr><th scope="row">Outros</th><td>20</td></tr></tbody></table></section><section><h2>02 / Editorial — um achado protagonista</h2><div class="editorial"><div class="mono">EXEMPLO FICTÍCIO / RADAR</div><p class="big">82</p><p>IA lidera a <span class="annotation">amostra simulada</span> de sinais. Isso não representa pesquisa real.</p></div></section><section><h2>03 / Exploratory — escalas ordenadas</h2><p>Sequencial: intensidade crescente. Divergente: desvio de uma referência significativa. High Contrast suprime a gradação; os rótulos permanecem.</p><h3>Sequential</h3><div class="swatches"><div><div class="swatch" aria-hidden="true" style="--ink:var(--flame-data-color-sequential-1)"></div><p>1 mínimo</p></div><div><div class="swatch" aria-hidden="true" style="--ink:var(--flame-data-color-sequential-2)"></div><p>2</p></div><div><div class="swatch" aria-hidden="true" style="--ink:var(--flame-data-color-sequential-3)"></div><p>3</p></div><div><div class="swatch" aria-hidden="true" style="--ink:var(--flame-data-color-sequential-4)"></div><p>4</p></div><div><div class="swatch" aria-hidden="true" style="--ink:var(--flame-data-color-sequential-5)"></div><p>5 máximo</p></div></div><h3>Diverging</h3><div class="swatches"><div><div class="swatch" aria-hidden="true" style="--ink:var(--flame-data-color-diverging-1)"></div><p>−2</p></div><div><div class="swatch" aria-hidden="true" style="--ink:var(--flame-data-color-diverging-2)"></div><p>−1</p></div><div><div class="swatch" aria-hidden="true" style="--ink:var(--flame-data-color-diverging-3)"></div><p>0</p></div><div><div class="swatch" aria-hidden="true" style="--ink:var(--flame-data-color-diverging-4)"></div><p>+1</p></div><div><div class="swatch" aria-hidden="true" style="--ink:var(--flame-data-color-diverging-5)"></div><p>+2</p></div></div></section><p><small>Protótipo de paletas, não biblioteca de gráficos. Fontes locais ou fallback. Sem dependências externas.</small></p></main><script>document.querySelector("#theme").onchange=e=>document.documentElement.dataset.flameTheme=e.target.value</script></html>
