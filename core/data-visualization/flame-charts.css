@@ -1,0 +1,84 @@
+:root, [data-flame-theme="light"] {
+  --flame-chart-surface: var(--flame-color-background-neutral-primary);
+  --flame-chart-label: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-axis: var(--flame-color-stroke-neutral-accessible);
+  --flame-chart-category-cherry: var(--flame-primitive-color-cherry-80);
+  --flame-chart-category-violet: var(--flame-primitive-color-expressive-ramp-violet-80);
+  --flame-chart-category-cyan: var(--flame-primitive-color-expressive-ramp-cyan-60);
+  --flame-chart-category-orange: var(--flame-primitive-color-expressive-ramp-orange-80);
+  --flame-chart-category-lime: var(--flame-primitive-color-lime-60);
+  --flame-chart-category-magenta: var(--flame-primitive-color-expressive-ramp-magenta-60);
+  --flame-chart-sequential-1: var(--flame-primitive-color-expressive-ramp-violet-100);
+  --flame-chart-sequential-2: var(--flame-primitive-color-expressive-ramp-violet-90);
+  --flame-chart-sequential-3: var(--flame-primitive-color-expressive-ramp-violet-80);
+  --flame-chart-sequential-4: var(--flame-primitive-color-expressive-ramp-violet-60);
+  --flame-chart-sequential-5: var(--flame-primitive-color-expressive-ramp-violet-40);
+  --flame-chart-diverging-negative-strong: var(--flame-primitive-color-cherry-60);
+  --flame-chart-diverging-negative-weak: var(--flame-primitive-color-cherry-90);
+  --flame-chart-diverging-midpoint: var(--flame-primitive-color-neutral-60);
+  --flame-chart-diverging-positive-weak: var(--flame-primitive-color-lime-60);
+  --flame-chart-diverging-positive-strong: var(--flame-primitive-color-lime-40);
+}
+[data-flame-theme="dark"] {
+  --flame-chart-surface: var(--flame-color-background-neutral-primary);
+  --flame-chart-label: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-axis: var(--flame-color-stroke-neutral-accessible);
+  --flame-chart-category-cherry: var(--flame-primitive-color-cherry-120);
+  --flame-chart-category-violet: var(--flame-primitive-color-expressive-ramp-violet-120);
+  --flame-chart-category-cyan: var(--flame-primitive-color-expressive-ramp-cyan-120);
+  --flame-chart-category-orange: var(--flame-primitive-color-expressive-ramp-orange-120);
+  --flame-chart-category-lime: var(--flame-primitive-color-lime-120);
+  --flame-chart-category-magenta: var(--flame-primitive-color-expressive-ramp-magenta-120);
+  --flame-chart-sequential-1: var(--flame-primitive-color-expressive-ramp-violet-90);
+  --flame-chart-sequential-2: var(--flame-primitive-color-expressive-ramp-violet-100);
+  --flame-chart-sequential-3: var(--flame-primitive-color-expressive-ramp-violet-120);
+  --flame-chart-sequential-4: var(--flame-primitive-color-expressive-ramp-violet-140);
+  --flame-chart-sequential-5: var(--flame-primitive-color-expressive-ramp-violet-160);
+  --flame-chart-diverging-negative-strong: var(--flame-primitive-color-cherry-140);
+  --flame-chart-diverging-negative-weak: var(--flame-primitive-color-cherry-110);
+  --flame-chart-diverging-midpoint: var(--flame-primitive-color-neutral-100);
+  --flame-chart-diverging-positive-weak: var(--flame-primitive-color-lime-100);
+  --flame-chart-diverging-positive-strong: var(--flame-primitive-color-lime-140);
+}
+[data-flame-theme="high-contrast"] {
+  --flame-chart-surface: var(--flame-color-background-neutral-primary);
+  --flame-chart-label: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-axis: var(--flame-color-stroke-neutral-accessible);
+  --flame-chart-category-cherry: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-category-violet: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-category-cyan: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-category-orange: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-category-lime: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-category-magenta: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-sequential-1: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-sequential-2: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-sequential-3: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-sequential-4: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-sequential-5: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-diverging-negative-strong: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-diverging-negative-weak: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-diverging-midpoint: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-diverging-positive-weak: var(--flame-color-foreground-neutral-primary);
+  --flame-chart-diverging-positive-strong: var(--flame-color-foreground-neutral-primary);
+}
+@media (forced-colors: active) { :root, [data-flame-theme] {
+  --flame-chart-surface: Canvas;
+  --flame-chart-label: CanvasText;
+  --flame-chart-axis: CanvasText;
+  --flame-chart-category-cherry: CanvasText;
+  --flame-chart-category-violet: CanvasText;
+  --flame-chart-category-cyan: CanvasText;
+  --flame-chart-category-orange: CanvasText;
+  --flame-chart-category-lime: CanvasText;
+  --flame-chart-category-magenta: CanvasText;
+  --flame-chart-sequential-1: CanvasText;
+  --flame-chart-sequential-2: CanvasText;
+  --flame-chart-sequential-3: CanvasText;
+  --flame-chart-sequential-4: CanvasText;
+  --flame-chart-sequential-5: CanvasText;
+  --flame-chart-diverging-negative-strong: CanvasText;
+  --flame-chart-diverging-negative-weak: CanvasText;
+  --flame-chart-diverging-midpoint: CanvasText;
+  --flame-chart-diverging-positive-weak: CanvasText;
+  --flame-chart-diverging-positive-strong: CanvasText;
+} }
