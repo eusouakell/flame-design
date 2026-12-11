@@ -1,0 +1,58 @@
+{
+  "z-index": {
+    "base": {
+      "$type": "number",
+      "$value": "{primitive.layer.0}",
+      "$description": "Conteúdo normal."
+    },
+    "sticky": {
+      "$type": "number",
+      "$value": "{primitive.layer.10}",
+      "$description": "Cabeçalhos fixos locais."
+    },
+    "dropdown": {
+      "$type": "number",
+      "$value": "{primitive.layer.20}",
+      "$description": "Menus e popovers."
+    },
+    "overlay": {
+      "$type": "number",
+      "$value": "{primitive.layer.30}",
+      "$description": "Backdrop modal."
+    },
+    "dialog": {
+      "$type": "number",
+      "$value": "{primitive.layer.40}",
+      "$description": "Superfície modal."
+    },
+    "toast": {
+      "$type": "number",
+      "$value": "{primitive.layer.50}",
+      "$description": "Notificações não modais, conforme contexto."
+    },
+    "tooltip": {
+      "$type": "number",
+      "$value": "{primitive.layer.60}",
+      "$description": "Tooltip no contexto ativo."
+    }
+  },
+  "space": {
+    "collage": {
+      "offset-subtle": {
+        "$type": "dimension",
+        "$value": "{primitive.space.4}",
+        "$description": "Deslocamento decorativo curto."
+      },
+      "offset-bold": {
+        "$type": "dimension",
+        "$value": "{primitive.space.8}",
+        "$description": "Deslocamento editorial."
+      },
+      "offset-wild": {
+        "$type": "dimension",
+        "$value": "{primitive.space.16}",
+        "$description": "Deslocamento de recortes grandes."
+      }
+    }
+  }
+}

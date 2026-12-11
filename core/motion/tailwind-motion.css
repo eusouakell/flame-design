@@ -1,0 +1,16 @@
+/* Tailwind v4: import flame-motion.css before this file. */
+@theme inline {
+  --ease-flame-feedback: var(--flame-motion-transition-feedback-easing);
+  --ease-flame-press: var(--flame-motion-transition-press-easing);
+  --ease-flame-hover: var(--flame-motion-transition-hover-easing);
+  --ease-flame-enter: var(--flame-motion-transition-enter-easing);
+  --ease-flame-exit: var(--flame-motion-transition-exit-easing);
+  --ease-flame-layout: var(--flame-motion-transition-layout-easing);
+  --ease-flame-expressive-sketch: var(--flame-motion-transition-expressive-sketch-easing);
+  --ease-flame-expressive-sticker: var(--flame-motion-transition-expressive-sticker-easing);
+  --ease-flame-expressive-collage: var(--flame-motion-transition-expressive-collage-easing);
+  --ease-flame-expressive-faisca: var(--flame-motion-transition-expressive-faisca-easing);
+  --ease-flame-expressive-glitch: var(--flame-motion-transition-expressive-glitch-easing);
+}
+/* Use duration-[var(--flame-motion-transition-hover-duration)] and ease-flame-hover.
+   No transition-all. For animations use a separate reduced-motion policy. */

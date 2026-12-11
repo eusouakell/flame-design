@@ -1,0 +1,19 @@
+path,default-ms-px-or-ratio,reduced-ms-px-or-ratio,default-easing,reduced-easing,implementation
+motion/transition/feedback,100,0,"cubic-bezier(0.33, 0, 0.67, 1)","cubic-bezier(0, 0, 1, 1)",Prototype specification; manual/custom easing; verify Figma supports binding in target field
+motion/transition/press,100,0,"cubic-bezier(0.33, 0, 0.67, 1)","cubic-bezier(0, 0, 1, 1)",Prototype specification; manual/custom easing; verify Figma supports binding in target field
+motion/transition/hover,150,0,"cubic-bezier(0.33, 0, 0.67, 1)","cubic-bezier(0, 0, 1, 1)",Prototype specification; manual/custom easing; verify Figma supports binding in target field
+motion/transition/enter,200,0,"cubic-bezier(0.1, 0.9, 0.2, 1)","cubic-bezier(0, 0, 1, 1)",Prototype specification; manual/custom easing; verify Figma supports binding in target field
+motion/transition/exit,150,0,"cubic-bezier(0.8, 0, 0.78, 1)","cubic-bezier(0, 0, 1, 1)",Prototype specification; manual/custom easing; verify Figma supports binding in target field
+motion/transition/layout,250,0,"cubic-bezier(0.8, 0, 0.2, 1)","cubic-bezier(0, 0, 1, 1)",Prototype specification; manual/custom easing; verify Figma supports binding in target field
+motion/transition/expressive/sketch,400,0,"cubic-bezier(0.33, 0, 0.67, 1)","cubic-bezier(0, 0, 1, 1)",Prototype specification; manual/custom easing; verify Figma supports binding in target field
+motion/transition/expressive/sticker,300,0,"cubic-bezier(0.2, 0.8, 0.3, 1.12)","cubic-bezier(0, 0, 1, 1)",Prototype specification; manual/custom easing; verify Figma supports binding in target field
+motion/transition/expressive/collage,500,0,"cubic-bezier(0.1, 0.9, 0.2, 1)","cubic-bezier(0, 0, 1, 1)",Prototype specification; manual/custom easing; verify Figma supports binding in target field
+motion/transition/expressive/faisca,400,0,"cubic-bezier(0.2, 0.8, 0.3, 1.12)","cubic-bezier(0, 0, 1, 1)",Prototype specification; manual/custom easing; verify Figma supports binding in target field
+motion/transition/expressive/glitch,150,0,"cubic-bezier(0.33, 0, 0.67, 1)","cubic-bezier(0, 0, 1, 1)",Prototype specification; manual/custom easing; verify Figma supports binding in target field
+motion/distance/enter,8,0,,,"Number variable; px for distance, ratio for scale"
+motion/distance/exit,4,0,,,"Number variable; px for distance, ratio for scale"
+motion/distance/sketch,2,0,,,"Number variable; px for distance, ratio for scale"
+motion/distance/collage,16,0,,,"Number variable; px for distance, ratio for scale"
+motion/distance/glitch,2,0,,,"Number variable; px for distance, ratio for scale"
+motion/scale/press,0.98,1,,,"Number variable; px for distance, ratio for scale"
+motion/scale/accent,1.04,1,,,"Number variable; px for distance, ratio for scale"

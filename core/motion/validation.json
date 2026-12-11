@@ -1,0 +1,19 @@
+{
+  "primitive_count": 24,
+  "semantic_count_per_mode": 18,
+  "resolved_semantics_total": 36,
+  "checks": [
+    "alias resolution and cycle detection",
+    "same keys across modes",
+    "reference type matching",
+    "basic type shape and non-negative durations",
+    "reduced durations and distances zero; scale one"
+  ],
+  "not_tested": [
+    "full DTCG schema",
+    "native build",
+    "Fluent runtime",
+    "Figma binding",
+    "browser behavior and assistive tech"
+  ]
+}

@@ -1,0 +1,11 @@
+collection,name,type,value,note
+Flame / Elevation,z-index/base,FLOAT,0,Stacking order is not a native Figma z-index property.
+Flame / Elevation,z-index/sticky,FLOAT,10,Stacking order is not a native Figma z-index property.
+Flame / Elevation,z-index/dropdown,FLOAT,20,Stacking order is not a native Figma z-index property.
+Flame / Elevation,z-index/overlay,FLOAT,30,Stacking order is not a native Figma z-index property.
+Flame / Elevation,z-index/dialog,FLOAT,40,Stacking order is not a native Figma z-index property.
+Flame / Elevation,z-index/toast,FLOAT,50,Stacking order is not a native Figma z-index property.
+Flame / Elevation,z-index/tooltip,FLOAT,60,Stacking order is not a native Figma z-index property.
+Flame / Elevation,space/collage/offset-subtle,FLOAT,4,Bind to offset where supported.
+Flame / Elevation,space/collage/offset-bold,FLOAT,8,Bind to offset where supported.
+Flame / Elevation,space/collage/offset-wild,FLOAT,16,Bind to offset where supported.

@@ -1,0 +1,216 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flame / Motion Lab</title><style>/* Apply data-motion only to document root. Reduced OS preference always wins. */
+:root {
+  --flame-motion-transition-feedback-duration: 100ms;
+  --flame-motion-transition-feedback-delay: 0ms;
+  --flame-motion-transition-feedback-easing: cubic-bezier(0.33, 0, 0.67, 1);
+  --flame-motion-transition-feedback: var(--flame-motion-transition-feedback-duration) var(--flame-motion-transition-feedback-easing) var(--flame-motion-transition-feedback-delay);
+  --flame-motion-transition-press-duration: 100ms;
+  --flame-motion-transition-press-delay: 0ms;
+  --flame-motion-transition-press-easing: cubic-bezier(0.33, 0, 0.67, 1);
+  --flame-motion-transition-press: var(--flame-motion-transition-press-duration) var(--flame-motion-transition-press-easing) var(--flame-motion-transition-press-delay);
+  --flame-motion-transition-hover-duration: 150ms;
+  --flame-motion-transition-hover-delay: 0ms;
+  --flame-motion-transition-hover-easing: cubic-bezier(0.33, 0, 0.67, 1);
+  --flame-motion-transition-hover: var(--flame-motion-transition-hover-duration) var(--flame-motion-transition-hover-easing) var(--flame-motion-transition-hover-delay);
+  --flame-motion-transition-enter-duration: 200ms;
+  --flame-motion-transition-enter-delay: 0ms;
+  --flame-motion-transition-enter-easing: cubic-bezier(0.1, 0.9, 0.2, 1);
+  --flame-motion-transition-enter: var(--flame-motion-transition-enter-duration) var(--flame-motion-transition-enter-easing) var(--flame-motion-transition-enter-delay);
+  --flame-motion-transition-exit-duration: 150ms;
+  --flame-motion-transition-exit-delay: 0ms;
+  --flame-motion-transition-exit-easing: cubic-bezier(0.8, 0, 0.78, 1);
+  --flame-motion-transition-exit: var(--flame-motion-transition-exit-duration) var(--flame-motion-transition-exit-easing) var(--flame-motion-transition-exit-delay);
+  --flame-motion-transition-layout-duration: 250ms;
+  --flame-motion-transition-layout-delay: 0ms;
+  --flame-motion-transition-layout-easing: cubic-bezier(0.8, 0, 0.2, 1);
+  --flame-motion-transition-layout: var(--flame-motion-transition-layout-duration) var(--flame-motion-transition-layout-easing) var(--flame-motion-transition-layout-delay);
+  --flame-motion-transition-expressive-sketch-duration: 400ms;
+  --flame-motion-transition-expressive-sketch-delay: 0ms;
+  --flame-motion-transition-expressive-sketch-easing: cubic-bezier(0.33, 0, 0.67, 1);
+  --flame-motion-transition-expressive-sketch: var(--flame-motion-transition-expressive-sketch-duration) var(--flame-motion-transition-expressive-sketch-easing) var(--flame-motion-transition-expressive-sketch-delay);
+  --flame-motion-transition-expressive-sticker-duration: 300ms;
+  --flame-motion-transition-expressive-sticker-delay: 0ms;
+  --flame-motion-transition-expressive-sticker-easing: cubic-bezier(0.2, 0.8, 0.3, 1.12);
+  --flame-motion-transition-expressive-sticker: var(--flame-motion-transition-expressive-sticker-duration) var(--flame-motion-transition-expressive-sticker-easing) var(--flame-motion-transition-expressive-sticker-delay);
+  --flame-motion-transition-expressive-collage-duration: 500ms;
+  --flame-motion-transition-expressive-collage-delay: 0ms;
+  --flame-motion-transition-expressive-collage-easing: cubic-bezier(0.1, 0.9, 0.2, 1);
+  --flame-motion-transition-expressive-collage: var(--flame-motion-transition-expressive-collage-duration) var(--flame-motion-transition-expressive-collage-easing) var(--flame-motion-transition-expressive-collage-delay);
+  --flame-motion-transition-expressive-faisca-duration: 400ms;
+  --flame-motion-transition-expressive-faisca-delay: 0ms;
+  --flame-motion-transition-expressive-faisca-easing: cubic-bezier(0.2, 0.8, 0.3, 1.12);
+  --flame-motion-transition-expressive-faisca: var(--flame-motion-transition-expressive-faisca-duration) var(--flame-motion-transition-expressive-faisca-easing) var(--flame-motion-transition-expressive-faisca-delay);
+  --flame-motion-transition-expressive-glitch-duration: 150ms;
+  --flame-motion-transition-expressive-glitch-delay: 0ms;
+  --flame-motion-transition-expressive-glitch-easing: cubic-bezier(0.33, 0, 0.67, 1);
+  --flame-motion-transition-expressive-glitch: var(--flame-motion-transition-expressive-glitch-duration) var(--flame-motion-transition-expressive-glitch-easing) var(--flame-motion-transition-expressive-glitch-delay);
+  --flame-motion-distance-enter: 8px;
+  --flame-motion-distance-exit: 4px;
+  --flame-motion-distance-sketch: 2px;
+  --flame-motion-distance-collage: 16px;
+  --flame-motion-distance-glitch: 2px;
+  --flame-motion-scale-press: 0.98;
+  --flame-motion-scale-accent: 1.04;
+}
+:root[data-motion="reduced"] {
+  --flame-motion-transition-feedback-duration: 0ms;
+  --flame-motion-transition-feedback-delay: 0ms;
+  --flame-motion-transition-feedback-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-feedback: var(--flame-motion-transition-feedback-duration) var(--flame-motion-transition-feedback-easing) var(--flame-motion-transition-feedback-delay);
+  --flame-motion-transition-press-duration: 0ms;
+  --flame-motion-transition-press-delay: 0ms;
+  --flame-motion-transition-press-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-press: var(--flame-motion-transition-press-duration) var(--flame-motion-transition-press-easing) var(--flame-motion-transition-press-delay);
+  --flame-motion-transition-hover-duration: 0ms;
+  --flame-motion-transition-hover-delay: 0ms;
+  --flame-motion-transition-hover-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-hover: var(--flame-motion-transition-hover-duration) var(--flame-motion-transition-hover-easing) var(--flame-motion-transition-hover-delay);
+  --flame-motion-transition-enter-duration: 0ms;
+  --flame-motion-transition-enter-delay: 0ms;
+  --flame-motion-transition-enter-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-enter: var(--flame-motion-transition-enter-duration) var(--flame-motion-transition-enter-easing) var(--flame-motion-transition-enter-delay);
+  --flame-motion-transition-exit-duration: 0ms;
+  --flame-motion-transition-exit-delay: 0ms;
+  --flame-motion-transition-exit-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-exit: var(--flame-motion-transition-exit-duration) var(--flame-motion-transition-exit-easing) var(--flame-motion-transition-exit-delay);
+  --flame-motion-transition-layout-duration: 0ms;
+  --flame-motion-transition-layout-delay: 0ms;
+  --flame-motion-transition-layout-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-layout: var(--flame-motion-transition-layout-duration) var(--flame-motion-transition-layout-easing) var(--flame-motion-transition-layout-delay);
+  --flame-motion-transition-expressive-sketch-duration: 0ms;
+  --flame-motion-transition-expressive-sketch-delay: 0ms;
+  --flame-motion-transition-expressive-sketch-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-expressive-sketch: var(--flame-motion-transition-expressive-sketch-duration) var(--flame-motion-transition-expressive-sketch-easing) var(--flame-motion-transition-expressive-sketch-delay);
+  --flame-motion-transition-expressive-sticker-duration: 0ms;
+  --flame-motion-transition-expressive-sticker-delay: 0ms;
+  --flame-motion-transition-expressive-sticker-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-expressive-sticker: var(--flame-motion-transition-expressive-sticker-duration) var(--flame-motion-transition-expressive-sticker-easing) var(--flame-motion-transition-expressive-sticker-delay);
+  --flame-motion-transition-expressive-collage-duration: 0ms;
+  --flame-motion-transition-expressive-collage-delay: 0ms;
+  --flame-motion-transition-expressive-collage-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-expressive-collage: var(--flame-motion-transition-expressive-collage-duration) var(--flame-motion-transition-expressive-collage-easing) var(--flame-motion-transition-expressive-collage-delay);
+  --flame-motion-transition-expressive-faisca-duration: 0ms;
+  --flame-motion-transition-expressive-faisca-delay: 0ms;
+  --flame-motion-transition-expressive-faisca-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-expressive-faisca: var(--flame-motion-transition-expressive-faisca-duration) var(--flame-motion-transition-expressive-faisca-easing) var(--flame-motion-transition-expressive-faisca-delay);
+  --flame-motion-transition-expressive-glitch-duration: 0ms;
+  --flame-motion-transition-expressive-glitch-delay: 0ms;
+  --flame-motion-transition-expressive-glitch-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-expressive-glitch: var(--flame-motion-transition-expressive-glitch-duration) var(--flame-motion-transition-expressive-glitch-easing) var(--flame-motion-transition-expressive-glitch-delay);
+  --flame-motion-distance-enter: 0px;
+  --flame-motion-distance-exit: 0px;
+  --flame-motion-distance-sketch: 0px;
+  --flame-motion-distance-collage: 0px;
+  --flame-motion-distance-glitch: 0px;
+  --flame-motion-scale-press: 1;
+  --flame-motion-scale-accent: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+:root, :root[data-motion="reduced"], :root[data-motion="default"] {
+  --flame-motion-transition-feedback-duration: 0ms;
+  --flame-motion-transition-feedback-delay: 0ms;
+  --flame-motion-transition-feedback-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-feedback: var(--flame-motion-transition-feedback-duration) var(--flame-motion-transition-feedback-easing) var(--flame-motion-transition-feedback-delay);
+  --flame-motion-transition-press-duration: 0ms;
+  --flame-motion-transition-press-delay: 0ms;
+  --flame-motion-transition-press-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-press: var(--flame-motion-transition-press-duration) var(--flame-motion-transition-press-easing) var(--flame-motion-transition-press-delay);
+  --flame-motion-transition-hover-duration: 0ms;
+  --flame-motion-transition-hover-delay: 0ms;
+  --flame-motion-transition-hover-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-hover: var(--flame-motion-transition-hover-duration) var(--flame-motion-transition-hover-easing) var(--flame-motion-transition-hover-delay);
+  --flame-motion-transition-enter-duration: 0ms;
+  --flame-motion-transition-enter-delay: 0ms;
+  --flame-motion-transition-enter-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-enter: var(--flame-motion-transition-enter-duration) var(--flame-motion-transition-enter-easing) var(--flame-motion-transition-enter-delay);
+  --flame-motion-transition-exit-duration: 0ms;
+  --flame-motion-transition-exit-delay: 0ms;
+  --flame-motion-transition-exit-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-exit: var(--flame-motion-transition-exit-duration) var(--flame-motion-transition-exit-easing) var(--flame-motion-transition-exit-delay);
+  --flame-motion-transition-layout-duration: 0ms;
+  --flame-motion-transition-layout-delay: 0ms;
+  --flame-motion-transition-layout-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-layout: var(--flame-motion-transition-layout-duration) var(--flame-motion-transition-layout-easing) var(--flame-motion-transition-layout-delay);
+  --flame-motion-transition-expressive-sketch-duration: 0ms;
+  --flame-motion-transition-expressive-sketch-delay: 0ms;
+  --flame-motion-transition-expressive-sketch-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-expressive-sketch: var(--flame-motion-transition-expressive-sketch-duration) var(--flame-motion-transition-expressive-sketch-easing) var(--flame-motion-transition-expressive-sketch-delay);
+  --flame-motion-transition-expressive-sticker-duration: 0ms;
+  --flame-motion-transition-expressive-sticker-delay: 0ms;
+  --flame-motion-transition-expressive-sticker-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-expressive-sticker: var(--flame-motion-transition-expressive-sticker-duration) var(--flame-motion-transition-expressive-sticker-easing) var(--flame-motion-transition-expressive-sticker-delay);
+  --flame-motion-transition-expressive-collage-duration: 0ms;
+  --flame-motion-transition-expressive-collage-delay: 0ms;
+  --flame-motion-transition-expressive-collage-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-expressive-collage: var(--flame-motion-transition-expressive-collage-duration) var(--flame-motion-transition-expressive-collage-easing) var(--flame-motion-transition-expressive-collage-delay);
+  --flame-motion-transition-expressive-faisca-duration: 0ms;
+  --flame-motion-transition-expressive-faisca-delay: 0ms;
+  --flame-motion-transition-expressive-faisca-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-expressive-faisca: var(--flame-motion-transition-expressive-faisca-duration) var(--flame-motion-transition-expressive-faisca-easing) var(--flame-motion-transition-expressive-faisca-delay);
+  --flame-motion-transition-expressive-glitch-duration: 0ms;
+  --flame-motion-transition-expressive-glitch-delay: 0ms;
+  --flame-motion-transition-expressive-glitch-easing: cubic-bezier(0, 0, 1, 1);
+  --flame-motion-transition-expressive-glitch: var(--flame-motion-transition-expressive-glitch-duration) var(--flame-motion-transition-expressive-glitch-easing) var(--flame-motion-transition-expressive-glitch-delay);
+  --flame-motion-distance-enter: 0px;
+  --flame-motion-distance-exit: 0px;
+  --flame-motion-distance-sketch: 0px;
+  --flame-motion-distance-collage: 0px;
+  --flame-motion-distance-glitch: 0px;
+  --flame-motion-scale-press: 1;
+  --flame-motion-scale-accent: 1;
+}
+}
+
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#18181b;font-family:system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:clamp(20px,5vw,60px)}
+h1{font-size:clamp(42px,8vw,92px);line-height:.95;letter-spacing:-.06em;margin:20px 0 24px;font-weight:900}
+.kicker{font-family:monospace;font-weight:bold;letter-spacing:.06em}
+.lead{max-width:65ch;line-height:1.55}
+.controls{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:28px 0}
+button{font:inherit;font-weight:700;border:2px solid #18181b;background:white;color:#18181b;padding:10px 16px;min-height:44px;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid #18181b;outline-offset:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px}
+.card{border:2px solid #18181b;padding:16px;min-width:0;box-shadow:4px 4px #18181b;display:flex;flex-direction:column;gap:12px}
+.card h2{font-size:20px;margin:0}.card p{margin:0;line-height:1.5}.card button{align-self:flex-start;margin-top:auto}
+.stage{height:132px;display:grid;place-items:center;overflow:hidden;border:1px solid #18181b;color:#18181b}
+.stage span{font-size:32px;font-weight:900;letter-spacing:-.055em;line-height:1;text-align:center}
+.lime{background:#D3E25B}.lilac{background:#BCA7FF}.cyan{background:#00C9E8}.orange{background:#FF6800}
+.pink{background:#FF7895}.white{background:#F4F4F5}
+.sketch-wrap{position:relative;display:inline-block;padding-bottom:8px}
+.sketch-wrap svg{position:absolute;width:100%;height:12px;left:0;bottom:0}
+.sample{display:inline-block}.sticker{padding:12px;background:#fff;border:2px solid #18181b;box-shadow:4px 4px #18181b}
+.collage{padding:8px;background:#18181b;color:#fff;box-shadow:8px 8px #D3E25B}
+@keyframes enter{from{opacity:.45;transform:translateY(var(--flame-motion-distance-enter))}to{opacity:1;transform:none}}
+@keyframes press{0%,100%{transform:scale(1)}50%{transform:scale(var(--flame-motion-scale-press))}}
+@keyframes sketch{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes sticker{0%,100%{transform:scale(1)}55%{transform:scale(var(--flame-motion-scale-accent))}}
+@keyframes collage{from{transform:translateX(var(--flame-motion-distance-collage));opacity:.6}to{transform:none;opacity:1}}
+@keyframes glitch{0%,100%{transform:none}45%{transform:translateX(var(--flame-motion-distance-glitch))}}
+.play-enter .sample{animation:enter var(--flame-motion-transition-enter-duration) var(--flame-motion-transition-enter-easing)}
+.play-press .sample{animation:press var(--flame-motion-transition-press-duration) var(--flame-motion-transition-press-easing)}
+.play-sketch path{stroke-dasharray:100;animation:sketch var(--flame-motion-transition-expressive-sketch-duration) var(--flame-motion-transition-expressive-sketch-easing)}
+.play-sticker .sample{animation:sticker var(--flame-motion-transition-expressive-sticker-duration) var(--flame-motion-transition-expressive-sticker-easing)}
+.play-collage .sample{animation:collage var(--flame-motion-transition-expressive-collage-duration) var(--flame-motion-transition-expressive-collage-easing)}
+.play-glitch .sample{animation:glitch var(--flame-motion-transition-expressive-glitch-duration) var(--flame-motion-transition-expressive-glitch-easing)}
+:root[data-motion="reduced"] .stage *{animation:none!important}
+@media(prefers-reduced-motion:reduce){.stage *{animation:none!important}}
+@media(forced-colors:active){.card,.stage,.sticker,.collage{border:2px solid CanvasText;box-shadow:none}.stage svg{stroke:CanvasText}}
+footer{margin-top:40px;font-size:13px}
+</style><main><div class="kicker">FLAME CORE / 005 / V0.1</div><h1>Motion<br>with intent.</h1>
+<p class="lead">A interface responde. A marca gesticula. Seis estudos acionados manualmente, sem reprodução automática. A preferência do sistema sempre prevalece.</p>
+<div class="controls"><label><input type="checkbox" id="reduce"> Simular movimento reduzido</label><button id="stop">Parar demonstrações</button><span id="status" role="status"></span></div><div class="grid"><article class="card"><div class="stage white" id="enter"><span class="sample">Novo sinal.</span></div><h2>Entrada funcional</h2><p>200 ms · desaceleração</p><button data-play="enter" aria-label="Experimentar entrada funcional">Experimentar</button></article><article class="card"><div class="stage lime" id="press"><span class="sample sticker">CLICK.</span></div><h2>Pressão</h2><p>100 ms · escala 0,98</p><button data-play="press" aria-label="Experimentar pressão">Experimentar</button></article><article class="card"><div class="stage lilac" id="sketch"><span class="sketch-wrap">WHAT IF?<svg viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M1 3 Q40 11 98 2" stroke="#18181B" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg></span></div><h2>Rabisco</h2><p>400 ms · traço decorativo</p><button data-play="sketch" aria-label="Experimentar rabisco">Experimentar</button></article><article class="card"><div class="stage orange" id="sticker"><span class="sample sticker">NICE!</span></div><h2>Sticker</h2><p>300 ms · impulso localizado</p><button data-play="sticker" aria-label="Experimentar sticker">Experimentar</button></article><article class="card"><div class="stage cyan" id="collage"><span class="sample collage">REMIX.</span></div><h2>Colagem</h2><p>500 ms · deslocamento localizado</p><button data-play="collage" aria-label="Experimentar colagem">Experimentar</button></article><article class="card"><div class="stage pink" id="glitch"><span class="sample">SIGNAL_</span></div><h2>Glitch controlado</h2><p>150 ms · sem flashes</p><button data-play="glitch" aria-label="Experimentar glitch controlado">Experimentar</button></article></div><footer>Flame Design — protótipo conceitual com fonte de sistema. Sem assets de Faísca nesta versão.</footer></main>
+<script>
+const mq=matchMedia('(prefers-reduced-motion: reduce)'), chk=document.querySelector('#reduce'), status=document.querySelector('#status');
+const stages=[...document.querySelectorAll('.stage')];
+function clearAll(){stages.forEach(s=>s.classList.remove('play-'+s.id))}
+function reduced(){return mq.matches||chk.checked}
+function sync(){clearAll();document.documentElement.dataset.motion=chk.checked?'reduced':'default';status.textContent=reduced()?'Movimento reduzido ativo.':'Movimento padrão ativo.'}
+chk.addEventListener('change',sync);mq.addEventListener('change',sync);sync();
+document.querySelector('#stop').addEventListener('click',()=>{clearAll();status.textContent='Demonstrações interrompidas.'});
+document.querySelectorAll('[data-play]').forEach(b=>b.addEventListener('click',()=>{
+ clearAll();if(reduced()){status.textContent='Estado final exibido sem animação.';return}
+ const s=document.getElementById(b.dataset.play);void s.offsetWidth;s.classList.add('play-'+s.id);
+ status.textContent='Demonstração: '+b.getAttribute('aria-label').replace('Experimentar ','')+'.';
+}));
+</script></html>

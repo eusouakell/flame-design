@@ -1,0 +1,139 @@
+{
+  "motion": {
+    "transition": {
+      "feedback": {
+        "$type": "transition",
+        "$value": {
+          "duration": "{primitive.motion.duration.0}",
+          "delay": "{primitive.motion.duration.0}",
+          "timingFunction": "{primitive.motion.easing.linear}"
+        },
+        "$description": "Mudança de cor/estado, sem animar foco."
+      },
+      "press": {
+        "$type": "transition",
+        "$value": {
+          "duration": "{primitive.motion.duration.0}",
+          "delay": "{primitive.motion.duration.0}",
+          "timingFunction": "{primitive.motion.easing.linear}"
+        },
+        "$description": "Compressão sutil opcional, nunca mover o alvo."
+      },
+      "hover": {
+        "$type": "transition",
+        "$value": {
+          "duration": "{primitive.motion.duration.0}",
+          "delay": "{primitive.motion.duration.0}",
+          "timingFunction": "{primitive.motion.easing.linear}"
+        },
+        "$description": "Resposta discreta; não depender de hover."
+      },
+      "enter": {
+        "$type": "transition",
+        "$value": {
+          "duration": "{primitive.motion.duration.0}",
+          "delay": "{primitive.motion.duration.0}",
+          "timingFunction": "{primitive.motion.easing.linear}"
+        },
+        "$description": "Entrada funcional curta; estado final acessível imediatamente."
+      },
+      "exit": {
+        "$type": "transition",
+        "$value": {
+          "duration": "{primitive.motion.duration.0}",
+          "delay": "{primitive.motion.duration.0}",
+          "timingFunction": "{primitive.motion.easing.linear}"
+        },
+        "$description": "Saída funcional; retirar interação e gerenciar foco imediatamente."
+      },
+      "layout": {
+        "$type": "transition",
+        "$value": {
+          "duration": "{primitive.motion.duration.0}",
+          "delay": "{primitive.motion.duration.0}",
+          "timingFunction": "{primitive.motion.easing.linear}"
+        },
+        "$description": "Reorganização localizada; evitar movimento de grandes áreas."
+      },
+      "expressive": {
+        "sketch": {
+          "$type": "transition",
+          "$value": {
+            "duration": "{primitive.motion.duration.0}",
+            "delay": "{primitive.motion.duration.0}",
+            "timingFunction": "{primitive.motion.easing.linear}"
+          },
+          "$description": "Revelação de traço próximo ao texto."
+        },
+        "sticker": {
+          "$type": "transition",
+          "$value": {
+            "duration": "{primitive.motion.duration.0}",
+            "delay": "{primitive.motion.duration.0}",
+            "timingFunction": "{primitive.motion.easing.linear}"
+          },
+          "$description": "Acento breve com escala controlada."
+        },
+        "collage": {
+          "$type": "transition",
+          "$value": {
+            "duration": "{primitive.motion.duration.0}",
+            "delay": "{primitive.motion.duration.0}",
+            "timingFunction": "{primitive.motion.easing.linear}"
+          },
+          "$description": "Composição em camadas, sem impedir leitura."
+        },
+        "faisca": {
+          "$type": "transition",
+          "$value": {
+            "duration": "{primitive.motion.duration.0}",
+            "delay": "{primitive.motion.duration.0}",
+            "timingFunction": "{primitive.motion.easing.linear}"
+          },
+          "$description": "Gesto único, complementar ao estado textual."
+        },
+        "glitch": {
+          "$type": "transition",
+          "$value": {
+            "duration": "{primitive.motion.duration.0}",
+            "delay": "{primitive.motion.duration.0}",
+            "timingFunction": "{primitive.motion.easing.linear}"
+          },
+          "$description": "Deslocamento único, sem flashes ou texto distorcido."
+        }
+      }
+    },
+    "distance": {
+      "enter": {
+        "$type": "dimension",
+        "$value": "{primitive.motion.distance.0}"
+      },
+      "exit": {
+        "$type": "dimension",
+        "$value": "{primitive.motion.distance.0}"
+      },
+      "sketch": {
+        "$type": "dimension",
+        "$value": "{primitive.motion.distance.0}"
+      },
+      "collage": {
+        "$type": "dimension",
+        "$value": "{primitive.motion.distance.0}"
+      },
+      "glitch": {
+        "$type": "dimension",
+        "$value": "{primitive.motion.distance.0}"
+      }
+    },
+    "scale": {
+      "press": {
+        "$type": "number",
+        "$value": "{primitive.motion.scale.rest}"
+      },
+      "accent": {
+        "$type": "number",
+        "$value": "{primitive.motion.scale.rest}"
+      }
+    }
+  }
+}

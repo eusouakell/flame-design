@@ -1,0 +1,14 @@
+/* Tailwind v4: import after flame-elevation.css */
+@theme inline {
+  --shadow-functional-none: var(--flame-shadow-functional-none);
+  --shadow-functional-low: var(--flame-shadow-functional-low);
+  --shadow-functional-card: var(--flame-shadow-functional-card);
+  --shadow-functional-raised: var(--flame-shadow-functional-raised);
+  --shadow-functional-floating: var(--flame-shadow-functional-floating);
+  --shadow-functional-panel: var(--flame-shadow-functional-panel);
+  --shadow-functional-dialog: var(--flame-shadow-functional-dialog);
+  --shadow-graphic-subtle: var(--flame-shadow-graphic-subtle);
+  --shadow-graphic-signature: var(--flame-shadow-graphic-signature);
+  --shadow-graphic-bold: var(--flame-shadow-graphic-bold);
+}
+/* For stacking, use z-[var(--flame-z-index-dialog)] etc. */

@@ -2,8 +2,6 @@
 
 **Status:** proposta para aprovação. AI-native · Human-first · Taste-driven.
 
-> Esta atualização reúne apenas a proposta, o [handoff](INTEGRATION.md) e o [Depth Lab](depth-lab.html). Os JSONs, as exportações e o `validation.json` descritos abaixo não vieram no envio e ainda não foram integrados. Os critérios de uso estão em [Taste](../../context/TASTE.md#profundidade-proposta-v01).
-
 ## Intenção
 A profundidade funcional comunica hierarquia; a profundidade gráfica comunica atitude; a colagem comunica repertório. Não confundir sombra com foco, estado, seleção ou ordem de leitura.
 
@@ -58,7 +56,7 @@ As três intensidades são independentes de tema e densidade.
 - Uma sombra decorativa não precisa atingir uma taxa de contraste específica; conteúdo e controles continuam sujeitos aos critérios WCAG aplicáveis.
 
 ## Exportação
-CSS e Tailwind v4 gerados com valores resolvidos. TypeScript é um patch parcial do tema React. CSV de efeitos Figma preserva cada camada, mais CSV de referência para valores numéricos. Mobile: mapeamento de especificação, não biblioteca executável. Efeitos compostos devem virar Effect Styles, com variantes por tema. Nenhum arquivo foi importado no Figma ou publicado no GitHub.
+CSS e Tailwind v4 gerados com valores resolvidos. TypeScript é um patch parcial do tema React. CSV de efeitos Figma preserva cada camada, mais CSV de referência para valores numéricos. Mobile: mapeamento de especificação, não biblioteca executável. Efeitos compostos devem virar Effect Styles, com variantes por tema. Os arquivos de exportação ainda não foram importados no Figma nem validados em componentes reais.
 
 ## Referências
 - https://fluent2.microsoft.design/elevation/

@@ -1,0 +1,7 @@
+fluent,flame,light,dark,high-contrast
+shadow2,shadow.functional.low,"0px 1px 2px 0px rgba(0,0,0,0.14), 0px 0px 2px 0px rgba(0,0,0,0.12)","0px 1px 2px 0px rgba(0,0,0,0.28), 0px 0px 2px 0px rgba(0,0,0,0.24)",none
+shadow4,shadow.functional.card,"0px 2px 4px 0px rgba(0,0,0,0.14), 0px 0px 2px 0px rgba(0,0,0,0.12)","0px 2px 4px 0px rgba(0,0,0,0.28), 0px 0px 2px 0px rgba(0,0,0,0.24)",none
+shadow8,shadow.functional.raised,"0px 4px 8px 0px rgba(0,0,0,0.14), 0px 0px 2px 0px rgba(0,0,0,0.12)","0px 4px 8px 0px rgba(0,0,0,0.28), 0px 0px 2px 0px rgba(0,0,0,0.24)",none
+shadow16,shadow.functional.floating,"0px 8px 16px 0px rgba(0,0,0,0.14), 0px 0px 2px 0px rgba(0,0,0,0.12)","0px 8px 16px 0px rgba(0,0,0,0.28), 0px 0px 2px 0px rgba(0,0,0,0.24)",none
+shadow28,shadow.functional.panel,"0px 14px 28px 0px rgba(0,0,0,0.24), 0px 0px 8px 0px rgba(0,0,0,0.2)","0px 14px 28px 0px rgba(0,0,0,0.28), 0px 0px 8px 0px rgba(0,0,0,0.24)",none
+shadow64,shadow.functional.dialog,"0px 32px 64px 0px rgba(0,0,0,0.24), 0px 0px 8px 0px rgba(0,0,0,0.2)","0px 32px 64px 0px rgba(0,0,0,0.28), 0px 0px 8px 0px rgba(0,0,0,0.24)",none
