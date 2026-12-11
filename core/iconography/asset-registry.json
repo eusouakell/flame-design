@@ -1,0 +1,123 @@
+[
+  {
+    "id": "flame/symbols/spark",
+    "path": "assets/symbols/spark.svg",
+    "intent": "Descoberta",
+    "category": "symbols",
+    "usage": "decorative-only",
+    "defaultSize": 48,
+    "viewBox": "0 0 32 32",
+    "rtl": "no-mirror",
+    "status": "draft"
+  },
+  {
+    "id": "flame/symbols/context",
+    "path": "assets/symbols/context.svg",
+    "intent": "Conexões e contexto",
+    "category": "symbols",
+    "usage": "decorative-only",
+    "defaultSize": 48,
+    "viewBox": "0 0 32 32",
+    "rtl": "no-mirror",
+    "status": "draft"
+  },
+  {
+    "id": "flame/symbols/signal",
+    "path": "assets/symbols/signal.svg",
+    "intent": "Sinais e tendências",
+    "category": "symbols",
+    "usage": "decorative-only",
+    "defaultSize": 48,
+    "viewBox": "0 0 32 32",
+    "rtl": "no-mirror",
+    "status": "draft"
+  },
+  {
+    "id": "flame/symbols/remix",
+    "path": "assets/symbols/remix.svg",
+    "intent": "Experimentação e remix",
+    "category": "symbols",
+    "usage": "decorative-only",
+    "defaultSize": 48,
+    "viewBox": "0 0 32 32",
+    "rtl": "no-mirror",
+    "status": "draft"
+  },
+  {
+    "id": "flame/symbols/curiosity",
+    "path": "assets/symbols/curiosity.svg",
+    "intent": "Curiosidade e questionamento",
+    "category": "symbols",
+    "usage": "decorative-only",
+    "defaultSize": 48,
+    "viewBox": "0 0 32 32",
+    "rtl": "no-mirror",
+    "status": "draft"
+  },
+  {
+    "id": "flame/symbols/human",
+    "path": "assets/symbols/human.svg",
+    "intent": "Autoria humana",
+    "category": "symbols",
+    "usage": "decorative-only",
+    "defaultSize": 48,
+    "viewBox": "0 0 32 32",
+    "rtl": "no-mirror",
+    "status": "draft"
+  },
+  {
+    "id": "flame/marks/underline",
+    "path": "assets/marks/underline.svg",
+    "intent": "Ênfase próxima ao texto",
+    "category": "marks",
+    "usage": "decorative-only",
+    "defaultSize": null,
+    "viewBox": "0 0 32 12",
+    "rtl": "no-mirror",
+    "status": "draft"
+  },
+  {
+    "id": "flame/marks/circle",
+    "path": "assets/marks/circle.svg",
+    "intent": "Direcionamento de atenção",
+    "category": "marks",
+    "usage": "decorative-only",
+    "defaultSize": null,
+    "viewBox": "0 0 32 32",
+    "rtl": "no-mirror",
+    "status": "draft"
+  },
+  {
+    "id": "flame/marks/arrow",
+    "path": "assets/marks/arrow.svg",
+    "intent": "Conectar ideias",
+    "category": "marks",
+    "usage": "decorative-only",
+    "defaultSize": null,
+    "viewBox": "0 0 32 32",
+    "rtl": "contextual",
+    "status": "draft"
+  },
+  {
+    "id": "flame/marks/highlight",
+    "path": "assets/marks/highlight.svg",
+    "intent": "Marca-texto editorial",
+    "category": "marks",
+    "usage": "decorative-only",
+    "defaultSize": null,
+    "viewBox": "0 0 32 12",
+    "rtl": "no-mirror",
+    "status": "draft"
+  },
+  {
+    "id": "flame/marks/spark",
+    "path": "assets/marks/spark.svg",
+    "intent": "Pequena reação gráfica",
+    "category": "marks",
+    "usage": "decorative-only",
+    "defaultSize": null,
+    "viewBox": "0 0 32 32",
+    "rtl": "no-mirror",
+    "status": "draft"
+  }
+]

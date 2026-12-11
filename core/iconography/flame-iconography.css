@@ -1,0 +1,34 @@
+:root, [data-flame-theme] {
+  --flame-primitive-icon-size-12: 12px;
+  --flame-primitive-icon-size-16: 16px;
+  --flame-primitive-icon-size-20: 20px;
+  --flame-primitive-icon-size-24: 24px;
+  --flame-primitive-icon-size-28: 28px;
+  --flame-primitive-icon-size-32: 32px;
+  --flame-primitive-icon-size-48: 48px;
+  --flame-primitive-icon-size-64: 64px;
+  --flame-icon-size-inline-small: var(--flame-primitive-icon-size-12);
+  --flame-icon-size-inline: var(--flame-primitive-icon-size-16);
+  --flame-icon-size-control: var(--flame-primitive-icon-size-20);
+  --flame-icon-size-navigation: var(--flame-primitive-icon-size-24);
+  --flame-icon-size-prominent: var(--flame-primitive-icon-size-28);
+  --flame-icon-size-feature: var(--flame-primitive-icon-size-32);
+  --flame-icon-size-expressive: var(--flame-primitive-icon-size-48);
+  --flame-icon-size-hero: var(--flame-primitive-icon-size-64);
+  --flame-icon-color-default: var(--flame-color-foreground-neutral-primary);
+  --flame-icon-color-secondary: var(--flame-color-foreground-neutral-secondary);
+  --flame-icon-color-disabled: var(--flame-color-foreground-neutral-disabled);
+  --flame-icon-color-brand: var(--flame-color-foreground-brand-rest);
+  --flame-icon-color-on-brand: var(--flame-color-foreground-on-brand);
+  --flame-icon-color-on-accent: var(--flame-color-foreground-on-accent);
+  --flame-icon-color-success: var(--flame-color-foreground-feedback-success);
+  --flame-icon-color-danger: var(--flame-color-foreground-feedback-danger);
+  --flame-icon-color-warning: var(--flame-color-foreground-feedback-warning);
+  --flame-icon-color-information: var(--flame-color-foreground-feedback-information);
+}
+
+.flame-icon { display:inline-block; inline-size:var(--flame-icon-size-control); block-size:var(--flame-icon-size-control); flex:none; color:var(--flame-icon-color-default); vertical-align:middle; }
+.flame-icon--inherit { color:inherit; }
+@media (forced-colors: active) {
+  .flame-icon { color:inherit; forced-color-adjust:auto; }
+}

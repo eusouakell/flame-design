@@ -1,0 +1,20 @@
+@theme inline {
+  --spacing-icon-inline-small: var(--flame-icon-size-inline-small);
+  --spacing-icon-inline: var(--flame-icon-size-inline);
+  --spacing-icon-control: var(--flame-icon-size-control);
+  --spacing-icon-navigation: var(--flame-icon-size-navigation);
+  --spacing-icon-prominent: var(--flame-icon-size-prominent);
+  --spacing-icon-feature: var(--flame-icon-size-feature);
+  --spacing-icon-expressive: var(--flame-icon-size-expressive);
+  --spacing-icon-hero: var(--flame-icon-size-hero);
+  --color-icon-default: var(--flame-icon-color-default);
+  --color-icon-secondary: var(--flame-icon-color-secondary);
+  --color-icon-disabled: var(--flame-icon-color-disabled);
+  --color-icon-brand: var(--flame-icon-color-brand);
+  --color-icon-on-brand: var(--flame-icon-color-on-brand);
+  --color-icon-on-accent: var(--flame-icon-color-on-accent);
+  --color-icon-success: var(--flame-icon-color-success);
+  --color-icon-danger: var(--flame-icon-color-danger);
+  --color-icon-warning: var(--flame-icon-color-warning);
+  --color-icon-information: var(--flame-icon-color-information);
+}

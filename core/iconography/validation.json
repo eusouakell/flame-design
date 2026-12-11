@@ -1,0 +1,14 @@
+{
+  "semantic_aliases_per_theme": 18,
+  "themes": 3,
+  "resolved_aliases": 54,
+  "contrast_pairs": 27,
+  "contrast_pass": 27,
+  "svg_xml_parsed": 11,
+  "limits": [
+    "no full DTCG schema validation",
+    "no package import compilation",
+    "no Figma or native runtime tests",
+    "no visual rendering verification"
+  ]
+}

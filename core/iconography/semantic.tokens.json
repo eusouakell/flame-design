@@ -1,0 +1,80 @@
+{
+  "icon": {
+    "size": {
+      "inline-small": {
+        "$type": "dimension",
+        "$value": "{primitive.icon.size.12}"
+      },
+      "inline": {
+        "$type": "dimension",
+        "$value": "{primitive.icon.size.16}"
+      },
+      "control": {
+        "$type": "dimension",
+        "$value": "{primitive.icon.size.20}"
+      },
+      "navigation": {
+        "$type": "dimension",
+        "$value": "{primitive.icon.size.24}"
+      },
+      "prominent": {
+        "$type": "dimension",
+        "$value": "{primitive.icon.size.28}"
+      },
+      "feature": {
+        "$type": "dimension",
+        "$value": "{primitive.icon.size.32}"
+      },
+      "expressive": {
+        "$type": "dimension",
+        "$value": "{primitive.icon.size.48}"
+      },
+      "hero": {
+        "$type": "dimension",
+        "$value": "{primitive.icon.size.64}"
+      }
+    },
+    "color": {
+      "default": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.secondary}"
+      },
+      "disabled": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.disabled}"
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{color.foreground.brand.rest}"
+      },
+      "on-brand": {
+        "$type": "color",
+        "$value": "{color.foreground.on-brand}"
+      },
+      "on-accent": {
+        "$type": "color",
+        "$value": "{color.foreground.on-accent}"
+      },
+      "success": {
+        "$type": "color",
+        "$value": "{color.foreground.feedback.success}"
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "{color.foreground.feedback.danger}"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{color.foreground.feedback.warning}"
+      },
+      "information": {
+        "$type": "color",
+        "$value": "{color.foreground.feedback.information}"
+      }
+    }
+  }
+}

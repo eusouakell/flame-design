@@ -15,3 +15,10 @@ Prefira uma composição clara e um gesto autoral forte a muitas decorações co
 - Não aplicar automaticamente sombra sólida a todos os botões do Fluent.
 - Clean/Spark/Wild modulam recursos expressivos, não controles funcionais.
 - High Contrast e preferências do usuário prevalecem sobre efeitos decorativos.
+
+## Iconography (proposta v0.1)
+
+- Clean: ícones funcionais e gestos raros; Spark: símbolo editorial ou marca manual como foco; Wild: composição mais livre sem transformar controles em cartazes.
+- Símbolos editoriais reforçam uma ideia; não substituem rótulos nem feedback. Rabiscos ficam próximos ao conteúdo e preservam a leitura.
+- Não redesenhar ícones funcionais para parecerem mais autorais; não usar sparkles como significado universal de IA. Faísca não é botão nem alerta por si só.
+- A proposta e seus vetores candidatos estão em [core/iconography](../core/iconography/README.md); aguardam aprovação visual.

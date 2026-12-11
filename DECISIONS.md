@@ -7,3 +7,4 @@
 - Spacing v0.1: proposta, não congelada. Valores de sketch 2–4 px são referência proposta.
 - [Elevation & Depth v0.1](core/elevation/README.md): proposta em revisão. Profundidade funcional, gráfica e colagem têm papéis distintos. A proposta de High Contrast suprime sombras e usa contorno quando necessário. Tokens e integração pendentes.
 - [Motion Foundations v0.1](core/motion/README.md): proposta para revisão; movimento funcional e expressivo com política de reduced motion; tokens e integração pendentes.
+- [Iconography Foundations v0.1](core/iconography/README.md): proposta para revisão. Fluent System Icons permanece a referência para ícones funcionais; os 11 vetores autorais são rascunhos editoriais decorativos, não controles nem feedback. Aprovação visual e integração pendentes.
