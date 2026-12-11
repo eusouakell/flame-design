@@ -10,3 +10,7 @@
 - Layout & Responsive v0.1 (proposta): receitas responsivas, tokens, mapeamentos e Layout Lab adicionados. Os testes registrados cobrem larguras e overflow na prévia; schema DTCG integral, zoom real, tecnologias assistivas, RTL, Tailwind, Fluent, Figma e builds nativos continuam pendentes.
 - Component Foundations v0.1 (proposta): catálogo Core, Expressive e Intelligence, receitas, mapeamentos, checklist e laboratório offline adicionados em `ui/foundations/`. Implementação Fluent, integração, Figma, testes reais de acessibilidade e aprovação visual continuam pendentes.
 - PRs #2 (Elevation + Motion) e #3 (Iconography) mergeados após OK operacional; status de proposta permanece até aprovação visual explícita.
+
+## Aprovações registradas pela direção criativa
+- Spacing & Density, Shape & Stroke, Elevation & Depth, Motion, Iconography, Layout & Responsive e Component Foundations v0.1: aprovados no design. Testes e implementação permanecem pendentes; esta aprovação prevalece sobre notas anteriores de proposta.
+- Data Visualization v0.1: proposta para aprovação; aliases de gráficos, três linguagens e regras de integridade e acessibilidade.
