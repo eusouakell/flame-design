@@ -13,6 +13,7 @@ Base Fluent 2, multiplataforma, AI-native.
 | [Elevation & Depth](core/elevation/README.md) | 0.1 | Proposta: documentação, tokens e exportações; validação e integração pendentes |
 | [Motion Foundations](core/motion/README.md) | 0.1 | Proposta: tokens, receitas e mapeamentos; validação e integração pendentes |
 | [Iconography Foundations](core/iconography/README.md) | 0.1 | Proposta: ícones Fluent mapeados e vetores editoriais; aprovação visual, validação e integração pendentes |
+| [Layout & Responsive](core/layout/README.md) | 0.1 | Proposta: receitas responsivas e grid editorial; aprovação visual e validação de integração pendentes |
 | Flame Context | inicial | Arquitetura AI-native aprovada; documentos iniciais propostos |
 
 Os arquivos de cor e tipografia preservam as versões originais, inclusive suas notas de status de lançamento; a tabela acima e DECISIONS.md registram as aprovações posteriores.

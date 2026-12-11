@@ -1,0 +1,8 @@
+# Integração Codex — Layout & Responsive v0.1
+Destino: eusouakell/flame-design. Nenhum commit foi feito por Jina.
+1. Criar core/layout/ com os arquivos deste pacote. Mesclar os dois JSON com core/spacing/primitives.tokens.json por chave profunda; não sobrescrever grupos primitive ou layout existentes. Não importar outros temas em conjunto.
+2. Resolver e validar tipos, referências e schema DTCG. Usar responsive-recipes.json como regra de compilação; CSS contém snapshots resolvidos e media queries literais. Variáveis CSS não são suportadas diretamente em condições @media. Regerar quando tokens mudarem; não editar derivados à mão. Preservar ordem crescente. Importar CSS no app; Tailwind v4 fornece variantes próprias, sem modificar as existentes.
+3. Fluent: mapeamento é de diretrizes, não propriedades Theme. Usar componentes React existentes; adaptar shell e layout por CSS. Figma: criar 6 presets Stretch em frames de conteúdo; FLOAT para medidas/contagens; unidades registradas em documentação; grids podem exigir configuração manual conforme versão/plano. Mobile: valores candidatos, aplicar regras de janela e safe area, não fixar orientação.
+4. Executar testes de build, reflow, zoom real, tecnologias assistivas, RTL e conteúdo longo; validar integrações e documentar exceções.
+5. Atualizar DECISIONS.md e CHANGELOG.md: Shape & Stroke, Motion e Iconography aprovados; publicação de Iconography informada pela usuária, não verificada aqui. Layout v0.1 candidato, mudar status após aprovação. Não alterar fundações anteriores.
+Commit sugerido: feat(core): add responsive layout and editorial grid recipes

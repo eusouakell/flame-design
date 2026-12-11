@@ -1,0 +1,121 @@
+{
+  "version": "0.1",
+  "breakpointPolicy": {
+    "basis": "viewport CSS px",
+    "baseBelow320": "small",
+    "minInclusive": true
+  },
+  "sizeClasses": [
+    {
+      "name": "small",
+      "minWidth": 320,
+      "columns": 4,
+      "margin": 16,
+      "gutter": 12
+    },
+    {
+      "name": "medium",
+      "minWidth": 480,
+      "columns": 4,
+      "margin": 20,
+      "gutter": 16
+    },
+    {
+      "name": "large",
+      "minWidth": 640,
+      "columns": 8,
+      "margin": 24,
+      "gutter": 16
+    },
+    {
+      "name": "x-large",
+      "minWidth": 1024,
+      "columns": 12,
+      "margin": 32,
+      "gutter": 24
+    },
+    {
+      "name": "xx-large",
+      "minWidth": 1366,
+      "columns": 12,
+      "margin": 40,
+      "gutter": 24
+    },
+    {
+      "name": "xxx-large",
+      "minWidth": 1920,
+      "columns": 12,
+      "margin": 48,
+      "gutter": 32
+    }
+  ],
+  "recipes": {
+    "functional-split": {
+      "small": [
+        4,
+        4
+      ],
+      "medium": [
+        4,
+        4
+      ],
+      "large": [
+        5,
+        3
+      ],
+      "x-large": [
+        8,
+        4
+      ],
+      "xx-large": [
+        8,
+        4
+      ],
+      "xxx-large": [
+        8,
+        4
+      ]
+    },
+    "editorial-split": {
+      "small": [
+        4,
+        4
+      ],
+      "medium": [
+        4,
+        4
+      ],
+      "large": [
+        5,
+        3
+      ],
+      "x-large": [
+        8,
+        4
+      ],
+      "xx-large": [
+        8,
+        4
+      ],
+      "xxx-large": [
+        8,
+        4
+      ],
+      "decorativeOverlapOnly": true
+    },
+    "reading": {
+      "maxInlineSize": "68ch",
+      "note": "CSS recipe, not a dimension token"
+    },
+    "auto-grid": {
+      "minTrack": "16rem",
+      "maxTrack": "1fr",
+      "capMinAtAvailableWidth": true
+    }
+  },
+  "accessibility": {
+    "preserveMeaningfulDomOrder": true,
+    "noEssentialContentHiddenAtBreakpoint": true,
+    "reflowTestCssPx": 320
+  }
+}

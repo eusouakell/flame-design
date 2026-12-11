@@ -1,0 +1,7 @@
+preset,reference_frame_width,columns,type,margin_each_side,gutter,notes
+small,320,4,Stretch,16,12,"Aplicar ao shell; quando limitado, centralizar frame interno com largura máxima."
+medium,480,4,Stretch,20,16,"Aplicar ao shell; quando limitado, centralizar frame interno com largura máxima."
+large,640,8,Stretch,24,16,"Aplicar ao shell; quando limitado, centralizar frame interno com largura máxima."
+x-large,1024,12,Stretch,32,24,"Aplicar ao shell; quando limitado, centralizar frame interno com largura máxima."
+xx-large,1366,12,Stretch,40,24,"Aplicar ao shell; quando limitado, centralizar frame interno com largura máxima."
+xxx-large,1920,12,Stretch,48,32,"Aplicar ao shell; quando limitado, centralizar frame interno com largura máxima."
