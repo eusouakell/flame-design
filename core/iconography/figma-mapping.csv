@@ -1,0 +1,27 @@
+collection,variable,type,reference,resolved-size-px
+Flame / Primitives,primitive/icon/size/12,FLOAT,,12
+Flame / Primitives,primitive/icon/size/16,FLOAT,,16
+Flame / Primitives,primitive/icon/size/20,FLOAT,,20
+Flame / Primitives,primitive/icon/size/24,FLOAT,,24
+Flame / Primitives,primitive/icon/size/28,FLOAT,,28
+Flame / Primitives,primitive/icon/size/32,FLOAT,,32
+Flame / Primitives,primitive/icon/size/48,FLOAT,,48
+Flame / Primitives,primitive/icon/size/64,FLOAT,,64
+Flame / Iconography,icon/size/inline-small,FLOAT,{primitive.icon.size.12},12
+Flame / Iconography,icon/size/inline,FLOAT,{primitive.icon.size.16},16
+Flame / Iconography,icon/size/control,FLOAT,{primitive.icon.size.20},20
+Flame / Iconography,icon/size/navigation,FLOAT,{primitive.icon.size.24},24
+Flame / Iconography,icon/size/prominent,FLOAT,{primitive.icon.size.28},28
+Flame / Iconography,icon/size/feature,FLOAT,{primitive.icon.size.32},32
+Flame / Iconography,icon/size/expressive,FLOAT,{primitive.icon.size.48},48
+Flame / Iconography,icon/size/hero,FLOAT,{primitive.icon.size.64},64
+Flame / Iconography,icon/color/default,COLOR,{color.foreground.neutral.primary},
+Flame / Iconography,icon/color/secondary,COLOR,{color.foreground.neutral.secondary},
+Flame / Iconography,icon/color/disabled,COLOR,{color.foreground.neutral.disabled},
+Flame / Iconography,icon/color/brand,COLOR,{color.foreground.brand.rest},
+Flame / Iconography,icon/color/on-brand,COLOR,{color.foreground.on-brand},
+Flame / Iconography,icon/color/on-accent,COLOR,{color.foreground.on-accent},
+Flame / Iconography,icon/color/success,COLOR,{color.foreground.feedback.success},
+Flame / Iconography,icon/color/danger,COLOR,{color.foreground.feedback.danger},
+Flame / Iconography,icon/color/warning,COLOR,{color.foreground.feedback.warning},
+Flame / Iconography,icon/color/information,COLOR,{color.foreground.feedback.information},

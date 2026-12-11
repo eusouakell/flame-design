@@ -1,0 +1,16 @@
+intent-id,react-regular-candidate,react-filled-candidate,visible-label-example,accessible-name-example,notes
+search,Search24Regular,Search24Filled,Pesquisar,Pesquisar,Verificar export e variante na versão instalada; usar RTL quando aplicável
+add,Add24Regular,Add24Filled,Adicionar,Adicionar,Verificar export e variante na versão instalada; usar RTL quando aplicável
+dismiss,Dismiss24Regular,Dismiss24Filled,Fechar,Fechar,Verificar export e variante na versão instalada; usar RTL quando aplicável
+settings,Settings24Regular,Settings24Filled,Configurações,Abrir configurações,Verificar export e variante na versão instalada; usar RTL quando aplicável
+checkmark,Checkmark24Regular,Checkmark24Filled,Confirmação,Confirmar,Verificar export e variante na versão instalada; usar RTL quando aplicável
+delete,Delete24Regular,Delete24Filled,Excluir,Excluir item,Verificar export e variante na versão instalada; usar RTL quando aplicável
+arrow-left,ArrowLeft24Regular,ArrowLeft24Filled,Voltar,Voltar,Verificar export e variante na versão instalada; usar RTL quando aplicável
+arrow-right,ArrowRight24Regular,ArrowRight24Filled,Avançar,Avançar,Verificar export e variante na versão instalada; usar RTL quando aplicável
+info,Info24Regular,Info24Filled,Informação,Mais informações,Verificar export e variante na versão instalada; usar RTL quando aplicável
+warning,Warning24Regular,Warning24Filled,Atenção,Ver aviso,Verificar export e variante na versão instalada; usar RTL quando aplicável
+filter,Filter24Regular,Filter24Filled,Filtros,Filtrar,Verificar export e variante na versão instalada; usar RTL quando aplicável
+calendar,Calendar24Regular,Calendar24Filled,Calendário,Abrir calendário,Verificar export e variante na versão instalada; usar RTL quando aplicável
+heart,Heart24Regular,Heart24Filled,Favoritos,Adicionar aos favoritos,Verificar export e variante na versão instalada; usar RTL quando aplicável
+home,Home24Regular,Home24Filled,Início,Ir para início,Verificar export e variante na versão instalada; usar RTL quando aplicável
+more-horizontal,MoreHorizontal24Regular,MoreHorizontal24Filled,Mais opções,Mais opções,Verificar export e variante na versão instalada; usar RTL quando aplicável

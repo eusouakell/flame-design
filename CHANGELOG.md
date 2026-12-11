@@ -6,3 +6,4 @@
 - Elevation & Depth v0.1 (proposta): documentação, Depth Lab e critérios de profundidade em Taste; tokens e exportações ainda não integrados.
 - Elevation & Depth v0.1: tokens JSON, exportações de referência e relatório de validação adicionados para revisão. Schema oficial DTCG, compilação TypeScript, importação Figma, renderização mobile e validação de acessibilidade ponta a ponta continuam pendentes.
 - Motion Foundations v0.1 (proposta): pacote de tokens, receitas, laboratório e mapeamentos adicionado para revisão. Testes completos de schema, runtime Fluent, binding Figma, navegador, assistive tech e builds nativos continuam pendentes.
+- Iconography Foundations v0.1 (proposta): escala nominal, aliases semânticos, mapeamentos Fluent, 11 vetores editoriais candidatos, laboratório offline e auditoria preliminar de contraste. Aprovação visual, schema DTCG integral, imports, Figma, builds nativos e testes de acessibilidade em contexto continuam pendentes.

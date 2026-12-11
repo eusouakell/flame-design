@@ -1,0 +1,9 @@
+role,web-css-px,ios-pt-nominal,android-dp-nominal,note
+inline-small,12,12,12,Escolher asset óptico disponível; não confundir glifo com área de toque
+inline,16,16,16,Escolher asset óptico disponível; não confundir glifo com área de toque
+control,20,20,20,Escolher asset óptico disponível; não confundir glifo com área de toque
+navigation,24,24,24,Escolher asset óptico disponível; não confundir glifo com área de toque
+prominent,28,28,28,Escolher asset óptico disponível; não confundir glifo com área de toque
+feature,32,32,32,Escolher asset óptico disponível; não confundir glifo com área de toque
+expressive,48,48,48,Escolher asset óptico disponível; não confundir glifo com área de toque
+hero,64,64,64,Escolher asset óptico disponível; não confundir glifo com área de toque
