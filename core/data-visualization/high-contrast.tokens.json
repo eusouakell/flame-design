@@ -1,0 +1,86 @@
+{
+  "chart": {
+    "surface": {
+      "$type": "color",
+      "$value": "{color.background.neutral.primary}"
+    },
+    "label": {
+      "$type": "color",
+      "$value": "{color.foreground.neutral.primary}"
+    },
+    "axis": {
+      "$type": "color",
+      "$value": "{color.stroke.neutral.accessible}"
+    },
+    "category": {
+      "cherry": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "violet": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "cyan": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "orange": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "lime": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "magenta": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      }
+    },
+    "sequential": {
+      "1": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      }
+    },
+    "diverging": {
+      "negative-strong": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "negative-weak": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "midpoint": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "positive-weak": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      },
+      "positive-strong": {
+        "$type": "color",
+        "$value": "{color.foreground.neutral.primary}"
+      }
+    }
+  }
+}
