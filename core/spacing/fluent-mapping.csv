@@ -1,0 +1,12 @@
+﻿primitive,px,fluent-horizontal,fluent-vertical
+primitive.space.0,0,spacingHorizontalNone,spacingVerticalNone
+primitive.space.2,2,spacingHorizontalXXS,spacingVerticalXXS
+primitive.space.4,4,spacingHorizontalXS,spacingVerticalXS
+primitive.space.6,6,spacingHorizontalSNudge,spacingVerticalSNudge
+primitive.space.8,8,spacingHorizontalS,spacingVerticalS
+primitive.space.10,10,spacingHorizontalMNudge,spacingVerticalMNudge
+primitive.space.12,12,spacingHorizontalM,spacingVerticalM
+primitive.space.16,16,spacingHorizontalL,spacingVerticalL
+primitive.space.20,20,spacingHorizontalXL,spacingVerticalXL
+primitive.space.24,24,spacingHorizontalXXL,spacingVerticalXXL
+primitive.space.32,32,spacingHorizontalXXXL,spacingVerticalXXXL

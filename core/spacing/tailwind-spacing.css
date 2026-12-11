@@ -1,0 +1,19 @@
+/* Import flame-spacing.css first. Tailwind v4 */
+@theme inline {
+  --spacing-flame-gap-icon-label: var(--flame-space-gap-icon-label);
+  --spacing-flame-gap-related: var(--flame-space-gap-related);
+  --spacing-flame-gap-group: var(--flame-space-gap-group);
+  --spacing-flame-gap-section: var(--flame-space-gap-section);
+  --spacing-flame-inset-card: var(--flame-space-inset-card);
+  --spacing-flame-inset-panel: var(--flame-space-inset-panel);
+  --spacing-flame-layout-gutter: var(--flame-space-layout-gutter);
+  --spacing-flame-layout-section: var(--flame-space-layout-section);
+  --spacing-flame-editorial-section: var(--flame-space-editorial-section);
+  --spacing-flame-editorial-cluster: var(--flame-space-editorial-cluster);
+  --spacing-flame-sketch-offset: var(--flame-space-sketch-offset);
+  --spacing-flame-sketch-offset-maximum: var(--flame-space-sketch-offset-maximum);
+  --spacing-flame-density-control-block: var(--flame-space-density-control-block);
+  --spacing-flame-density-control-inline: var(--flame-space-density-control-inline);
+  --spacing-flame-density-item-gap: var(--flame-space-density-item-gap);
+  --spacing-flame-density-row-gap: var(--flame-space-density-row-gap);
+}

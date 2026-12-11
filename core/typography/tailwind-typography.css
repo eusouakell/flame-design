@@ -1,0 +1,6 @@
+/* Tailwind CSS v4 — import flame-typography.css as well */
+@theme inline {
+  --font-flame-display: var(--flame-font-family-display);
+  --font-flame-ui: var(--flame-font-family-ui);
+  --font-flame-mono: var(--flame-font-family-mono);
+}

@@ -1,0 +1,180 @@
+{
+  "typography": {
+    "hero-xl": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.display}",
+        "fontSize": "{primitive.font.size.88}",
+        "fontWeight": "{primitive.font.weight.900}",
+        "lineHeight": "{primitive.font.line-height.108}",
+        "letterSpacing": "{primitive.font.letter-spacing.negative-200}"
+      }
+    },
+    "hero-lg": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.display}",
+        "fontSize": "{primitive.font.size.64}",
+        "fontWeight": "{primitive.font.weight.900}",
+        "lineHeight": "{primitive.font.line-height.110}",
+        "letterSpacing": "{primitive.font.letter-spacing.negative-150}"
+      }
+    },
+    "display-lg": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.display}",
+        "fontSize": "{primitive.font.size.48}",
+        "fontWeight": "{primitive.font.weight.900}",
+        "lineHeight": "{primitive.font.line-height.115}",
+        "letterSpacing": "{primitive.font.letter-spacing.negative-100}"
+      }
+    },
+    "display-md": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.display}",
+        "fontSize": "{primitive.font.size.36}",
+        "fontWeight": "{primitive.font.weight.800}",
+        "lineHeight": "{primitive.font.line-height.120}",
+        "letterSpacing": "{primitive.font.letter-spacing.negative-50}"
+      }
+    },
+    "heading-lg": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.display}",
+        "fontSize": "{primitive.font.size.28}",
+        "fontWeight": "{primitive.font.weight.800}",
+        "lineHeight": "{primitive.font.line-height.125}",
+        "letterSpacing": "{primitive.font.letter-spacing.negative-25}"
+      }
+    },
+    "heading-md": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.display}",
+        "fontSize": "{primitive.font.size.24}",
+        "fontWeight": "{primitive.font.weight.700}",
+        "lineHeight": "{primitive.font.line-height.130}",
+        "letterSpacing": "{primitive.font.letter-spacing.zero}"
+      }
+    },
+    "heading-sm": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.ui}",
+        "fontSize": "{primitive.font.size.20}",
+        "fontWeight": "{primitive.font.weight.600}",
+        "lineHeight": "{primitive.font.line-height.140}",
+        "letterSpacing": "{primitive.font.letter-spacing.zero}"
+      }
+    },
+    "body-lg": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.ui}",
+        "fontSize": "{primitive.font.size.18}",
+        "fontWeight": "{primitive.font.weight.400}",
+        "lineHeight": "{primitive.font.line-height.150}",
+        "letterSpacing": "{primitive.font.letter-spacing.zero}"
+      }
+    },
+    "body-md": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.ui}",
+        "fontSize": "{primitive.font.size.16}",
+        "fontWeight": "{primitive.font.weight.400}",
+        "lineHeight": "{primitive.font.line-height.150}",
+        "letterSpacing": "{primitive.font.letter-spacing.zero}"
+      }
+    },
+    "body-sm": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.ui}",
+        "fontSize": "{primitive.font.size.14}",
+        "fontWeight": "{primitive.font.weight.400}",
+        "lineHeight": "{primitive.font.line-height.150}",
+        "letterSpacing": "{primitive.font.letter-spacing.zero}"
+      }
+    },
+    "label-lg": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.ui}",
+        "fontSize": "{primitive.font.size.16}",
+        "fontWeight": "{primitive.font.weight.600}",
+        "lineHeight": "{primitive.font.line-height.150}",
+        "letterSpacing": "{primitive.font.letter-spacing.zero}"
+      }
+    },
+    "label-md": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.ui}",
+        "fontSize": "{primitive.font.size.14}",
+        "fontWeight": "{primitive.font.weight.600}",
+        "lineHeight": "{primitive.font.line-height.150}",
+        "letterSpacing": "{primitive.font.letter-spacing.zero}"
+      }
+    },
+    "label-sm": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.ui}",
+        "fontSize": "{primitive.font.size.12}",
+        "fontWeight": "{primitive.font.weight.600}",
+        "lineHeight": "{primitive.font.line-height.150}",
+        "letterSpacing": "{primitive.font.letter-spacing.zero}"
+      }
+    },
+    "caption": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.ui}",
+        "fontSize": "{primitive.font.size.12}",
+        "fontWeight": "{primitive.font.weight.400}",
+        "lineHeight": "{primitive.font.line-height.150}",
+        "letterSpacing": "{primitive.font.letter-spacing.zero}"
+      }
+    },
+    "code": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.mono}",
+        "fontSize": "{primitive.font.size.14}",
+        "fontWeight": "{primitive.font.weight.400}",
+        "lineHeight": "{primitive.font.line-height.150}",
+        "letterSpacing": "{primitive.font.letter-spacing.zero}"
+      }
+    },
+    "metadata": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{primitive.font.family.mono}",
+        "fontSize": "{primitive.font.size.12}",
+        "fontWeight": "{primitive.font.weight.400}",
+        "lineHeight": "{primitive.font.line-height.150}",
+        "letterSpacing": "{primitive.font.letter-spacing.zero}"
+      }
+    }
+  },
+  "font": {
+    "width": {
+      "compact": {
+        "$type": "number",
+        "$value": "{primitive.font.width.75}"
+      },
+      "regular": {
+        "$type": "number",
+        "$value": "{primitive.font.width.100}"
+      },
+      "wide": {
+        "$type": "number",
+        "$value": "{primitive.font.width.125}"
+      }
+    }
+  }
+}

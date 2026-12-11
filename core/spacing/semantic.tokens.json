@@ -1,0 +1,78 @@
+{
+  "space": {
+    "gap": {
+      "icon-label": {
+        "$type": "dimension",
+        "$value": "{primitive.space.8}"
+      },
+      "related": {
+        "$type": "dimension",
+        "$value": "{primitive.space.8}"
+      },
+      "group": {
+        "$type": "dimension",
+        "$value": "{primitive.space.16}"
+      },
+      "section": {
+        "$type": "dimension",
+        "$value": "{primitive.space.32}"
+      }
+    },
+    "inset": {
+      "card": {
+        "$type": "dimension",
+        "$value": "{primitive.space.16}"
+      },
+      "panel": {
+        "$type": "dimension",
+        "$value": "{primitive.space.24}"
+      }
+    },
+    "layout": {
+      "gutter": {
+        "$type": "dimension",
+        "$value": "{primitive.space.24}"
+      },
+      "section": {
+        "$type": "dimension",
+        "$value": "{primitive.space.64}"
+      }
+    },
+    "editorial": {
+      "section": {
+        "$type": "dimension",
+        "$value": "{primitive.space.80}"
+      },
+      "cluster": {
+        "$type": "dimension",
+        "$value": "{primitive.space.12}"
+      }
+    },
+    "sketch": {
+      "offset": {
+        "$type": "dimension",
+        "$value": "{primitive.space.2}"
+      },
+      "offset-maximum": {
+        "$type": "dimension",
+        "$value": "{primitive.space.4}"
+      }
+    }
+  },
+  "size": {
+    "target": {
+      "web-minimum": {
+        "$type": "dimension",
+        "$value": "{primitive.space.24}"
+      },
+      "comfortable": {
+        "$type": "dimension",
+        "$value": "{primitive.space.44}"
+      },
+      "android-comfortable": {
+        "$type": "dimension",
+        "$value": "{primitive.space.48}"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "space": {
+    "density": {
+      "control": {
+        "block": {
+          "$type": "dimension",
+          "$value": "{primitive.space.12}"
+        },
+        "inline": {
+          "$type": "dimension",
+          "$value": "{primitive.space.16}"
+        }
+      },
+      "item-gap": {
+        "$type": "dimension",
+        "$value": "{primitive.space.12}"
+      },
+      "row-gap": {
+        "$type": "dimension",
+        "$value": "{primitive.space.16}"
+      }
+    }
+  }
+}

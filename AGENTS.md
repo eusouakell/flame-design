@@ -1,0 +1,8 @@
+# Flame Design — instruções para agentes
+- Leia README.md, DECISIONS.md, context/PRINCIPLES.md, context/TASTE.md, context/ANTI-PATTERNS.md e accessibility/ACCESSIBILITY.md.
+- Use aliases semânticos em UI; primitivos são fundação. Não invente valores aprovados nem altere tokens sem documentar impacto.
+- Preserve compatibilidade Fluent 2 e a mesma estrutura semântica entre Light, Dark e High Contrast. Densidade e expressão são dimensões independentes.
+- Escolha Clean, Spark ou Wild conforme o contexto. A experiência funcional permanece previsível e acessível.
+- Separe fatos, propostas e decisões aprovadas. Cite testes realmente executados e pendências; não alegue certificação WCAG por contraste isolado.
+- Para alterações, descreva intenção, alternativas, arquivos afetados, riscos, validação e migração em pull request.
+- Não publique assets de referência sem verificar direitos; não inclua credenciais ou fontes sem licença.

@@ -1,0 +1,217 @@
+﻿theme,context,foreground,background,foreground_hex,background_hex,ratio,minimum,result
+light,texto neutro,color.foreground.neutral.primary,color.background.neutral.primary,#18181B,#FFFFFF,17.7168,4.5,PASS
+light,texto neutro,color.foreground.neutral.primary,color.background.neutral.secondary,#18181B,#F4F4F5,16.1184,4.5,PASS
+light,texto neutro,color.foreground.neutral.primary,color.background.neutral.hover,#18181B,#EEEEF0,15.29,4.5,PASS
+light,texto neutro,color.foreground.neutral.primary,color.background.neutral.pressed,#18181B,#E4E4E7,13.9626,4.5,PASS
+light,texto neutro,color.foreground.neutral.primary,color.background.neutral.selected,#18181B,#E4E4E7,13.9626,4.5,PASS
+light,texto neutro,color.foreground.neutral.secondary,color.background.neutral.primary,#52525B,#FFFFFF,7.7298,4.5,PASS
+light,texto neutro,color.foreground.neutral.secondary,color.background.neutral.secondary,#52525B,#F4F4F5,7.0324,4.5,PASS
+light,texto neutro,color.foreground.neutral.secondary,color.background.neutral.hover,#52525B,#EEEEF0,6.671,4.5,PASS
+light,texto neutro,color.foreground.neutral.secondary,color.background.neutral.pressed,#52525B,#E4E4E7,6.0919,4.5,PASS
+light,texto neutro,color.foreground.neutral.secondary,color.background.neutral.selected,#52525B,#E4E4E7,6.0919,4.5,PASS
+light,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.primary,#62626B,#FFFFFF,6.0367,4.5,PASS
+light,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.secondary,#62626B,#F4F4F5,5.4921,4.5,PASS
+light,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.hover,#62626B,#EEEEF0,5.2098,4.5,PASS
+light,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.pressed,#62626B,#E4E4E7,4.7575,4.5,PASS
+light,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.selected,#62626B,#E4E4E7,4.7575,4.5,PASS
+light,texto/link de marca,color.foreground.brand.rest,color.background.neutral.primary,#B80E35,#FFFFFF,6.6618,4.5,PASS
+light,texto/link de marca,color.foreground.brand.hover,color.background.neutral.primary,#AA0D33,#FFFFFF,7.4611,4.5,PASS
+light,texto/link de marca,color.foreground.brand.pressed,color.background.neutral.primary,#6D0923,#FFFFFF,12.255,4.5,PASS
+light,texto/link de marca,color.foreground.brand.selected,color.background.neutral.primary,#9C0C30,#FFFFFF,8.3704,4.5,PASS
+light,borda funcional,color.stroke.neutral.accessible,color.background.neutral.primary,#62626B,#FFFFFF,6.0367,3,PASS
+light,borda funcional,color.stroke.neutral.accessible-hover,color.background.neutral.primary,#52525B,#FFFFFF,7.7298,3,PASS
+light,borda funcional,color.stroke.neutral.accessible-pressed,color.background.neutral.primary,#3F3F46,#FFFFFF,10.4436,3,PASS
+light,limite botão primário,color.background.brand.rest,color.background.neutral.primary,#B80E35,#FFFFFF,6.6618,3,PASS
+light,limite botão primário,color.background.brand.hover,color.background.neutral.primary,#AA0D33,#FFFFFF,7.4611,3,PASS
+light,limite botão primário,color.background.brand.pressed,color.background.neutral.primary,#6D0923,#FFFFFF,12.255,3,PASS
+light,limite botão primário,color.background.brand.selected,color.background.neutral.primary,#9C0C30,#FFFFFF,8.3704,3,PASS
+light,texto/link de marca,color.foreground.brand.rest,color.background.neutral.secondary,#B80E35,#F4F4F5,6.0608,4.5,PASS
+light,texto/link de marca,color.foreground.brand.hover,color.background.neutral.secondary,#AA0D33,#F4F4F5,6.788,4.5,PASS
+light,texto/link de marca,color.foreground.brand.pressed,color.background.neutral.secondary,#6D0923,#F4F4F5,11.1494,4.5,PASS
+light,texto/link de marca,color.foreground.brand.selected,color.background.neutral.secondary,#9C0C30,#F4F4F5,7.6152,4.5,PASS
+light,borda funcional,color.stroke.neutral.accessible,color.background.neutral.secondary,#62626B,#F4F4F5,5.4921,3,PASS
+light,borda funcional,color.stroke.neutral.accessible-hover,color.background.neutral.secondary,#52525B,#F4F4F5,7.0324,3,PASS
+light,borda funcional,color.stroke.neutral.accessible-pressed,color.background.neutral.secondary,#3F3F46,#F4F4F5,9.5014,3,PASS
+light,limite botão primário,color.background.brand.rest,color.background.neutral.secondary,#B80E35,#F4F4F5,6.0608,3,PASS
+light,limite botão primário,color.background.brand.hover,color.background.neutral.secondary,#AA0D33,#F4F4F5,6.788,3,PASS
+light,limite botão primário,color.background.brand.pressed,color.background.neutral.secondary,#6D0923,#F4F4F5,11.1494,3,PASS
+light,limite botão primário,color.background.brand.selected,color.background.neutral.secondary,#9C0C30,#F4F4F5,7.6152,3,PASS
+light,texto em ação,color.foreground.on-brand,color.background.brand.rest,#FFFFFF,#B80E35,6.6618,4.5,PASS
+light,texto em ação,color.foreground.on-brand,color.background.brand.hover,#FFFFFF,#AA0D33,7.4611,4.5,PASS
+light,texto em ação,color.foreground.on-brand,color.background.brand.pressed,#FFFFFF,#6D0923,12.255,4.5,PASS
+light,texto em ação,color.foreground.on-brand,color.background.brand.selected,#FFFFFF,#9C0C30,8.3704,4.5,PASS
+light,texto em ação,color.foreground.on-accent,color.background.accent.rest,#18181B,#D3E25B,12.4856,4.5,PASS
+light,texto em ação,color.foreground.on-accent,color.background.accent.hover,#18181B,#E0EC85,13.9257,4.5,PASS
+light,texto em ação,color.foreground.on-accent,color.background.accent.pressed,#18181B,#BCD549,10.7584,4.5,PASS
+light,texto sobre fundo sutil,color.foreground.brand.on-subtle,color.background.brand.subtle,#AA0D33,#FFF1F4,6.8005,4.5,PASS
+light,feedback,color.foreground.feedback.success,color.background.feedback.success,#166534,#DCFCE7,6.4924,4.5,PASS
+light,borda feedback,color.stroke.feedback.success,color.background.neutral.primary,#166534,#FFFFFF,7.1303,3,PASS
+light,borda feedback,color.stroke.feedback.success,color.background.neutral.secondary,#166534,#F4F4F5,6.487,3,PASS
+light,feedback,color.foreground.feedback.danger,color.background.feedback.danger,#991B1B,#FEE2E2,6.8027,4.5,PASS
+light,borda feedback,color.stroke.feedback.danger,color.background.neutral.primary,#991B1B,#FFFFFF,8.3101,3,PASS
+light,borda feedback,color.stroke.feedback.danger,color.background.neutral.secondary,#991B1B,#F4F4F5,7.5603,3,PASS
+light,feedback,color.foreground.feedback.warning,color.background.feedback.warning,#854D0E,#FEF3C7,6.1526,4.5,PASS
+light,borda feedback,color.stroke.feedback.warning,color.background.neutral.primary,#854D0E,#FFFFFF,6.8511,3,PASS
+light,borda feedback,color.stroke.feedback.warning,color.background.neutral.secondary,#854D0E,#F4F4F5,6.233,3,PASS
+light,feedback,color.foreground.feedback.information,color.background.feedback.information,#1E40AF,#DBEAFE,7.1492,4.5,PASS
+light,borda feedback,color.stroke.feedback.information,color.background.neutral.primary,#1E40AF,#FFFFFF,8.7224,3,PASS
+light,borda feedback,color.stroke.feedback.information,color.background.neutral.secondary,#1E40AF,#F4F4F5,7.9355,3,PASS
+light,contraste entre anéis de foco,color.stroke.focus.inner,color.stroke.focus.outer,#FFFFFF,#000000,21.0,3,PASS
+dark,texto neutro,color.foreground.neutral.primary,color.background.neutral.primary,#FFFFFF,#18181B,17.7168,4.5,PASS
+dark,texto neutro,color.foreground.neutral.primary,color.background.neutral.secondary,#FFFFFF,#27272A,14.8946,4.5,PASS
+dark,texto neutro,color.foreground.neutral.primary,color.background.neutral.hover,#FFFFFF,#3F3F46,10.4436,4.5,PASS
+dark,texto neutro,color.foreground.neutral.primary,color.background.neutral.pressed,#FFFFFF,#52525B,7.7298,4.5,PASS
+dark,texto neutro,color.foreground.neutral.primary,color.background.neutral.selected,#FFFFFF,#3F3F46,10.4436,4.5,PASS
+dark,texto neutro,color.foreground.neutral.secondary,color.background.neutral.primary,#E4E4E7,#18181B,13.9626,4.5,PASS
+dark,texto neutro,color.foreground.neutral.secondary,color.background.neutral.secondary,#E4E4E7,#27272A,11.7384,4.5,PASS
+dark,texto neutro,color.foreground.neutral.secondary,color.background.neutral.hover,#E4E4E7,#3F3F46,8.2306,4.5,PASS
+dark,texto neutro,color.foreground.neutral.secondary,color.background.neutral.pressed,#E4E4E7,#52525B,6.0919,4.5,PASS
+dark,texto neutro,color.foreground.neutral.secondary,color.background.neutral.selected,#E4E4E7,#3F3F46,8.2306,4.5,PASS
+dark,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.primary,#D4D4D8,#18181B,11.987,4.5,PASS
+dark,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.secondary,#D4D4D8,#27272A,10.0775,4.5,PASS
+dark,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.hover,#D4D4D8,#3F3F46,7.0661,4.5,PASS
+dark,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.pressed,#D4D4D8,#52525B,5.2299,4.5,PASS
+dark,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.selected,#D4D4D8,#3F3F46,7.0661,4.5,PASS
+dark,texto/link de marca,color.foreground.brand.rest,color.background.neutral.primary,#FF7895,#18181B,7.0636,4.5,PASS
+dark,texto/link de marca,color.foreground.brand.hover,color.background.neutral.primary,#FFA0B4,#18181B,9.2291,4.5,PASS
+dark,texto/link de marca,color.foreground.brand.pressed,color.background.neutral.primary,#FF7895,#18181B,7.0636,4.5,PASS
+dark,texto/link de marca,color.foreground.brand.selected,color.background.neutral.primary,#FF7895,#18181B,7.0636,4.5,PASS
+dark,borda funcional,color.stroke.neutral.accessible,color.background.neutral.primary,#A1A1AA,#18181B,6.9128,3,PASS
+dark,borda funcional,color.stroke.neutral.accessible-hover,color.background.neutral.primary,#B4B4BC,#18181B,8.6013,3,PASS
+dark,borda funcional,color.stroke.neutral.accessible-pressed,color.background.neutral.primary,#C4C4CC,#18181B,10.2209,3,PASS
+dark,limite botão primário,color.background.brand.rest,color.background.neutral.primary,#FF7895,#18181B,7.0636,3,PASS
+dark,limite botão primário,color.background.brand.hover,color.background.neutral.primary,#FFA0B4,#18181B,9.2291,3,PASS
+dark,limite botão primário,color.background.brand.pressed,color.background.neutral.primary,#F94B70,#18181B,5.2883,3,PASS
+dark,limite botão primário,color.background.brand.selected,color.background.neutral.primary,#FF7895,#18181B,7.0636,3,PASS
+dark,texto/link de marca,color.foreground.brand.rest,color.background.neutral.secondary,#FF7895,#27272A,5.9384,4.5,PASS
+dark,texto/link de marca,color.foreground.brand.hover,color.background.neutral.secondary,#FFA0B4,#27272A,7.7589,4.5,PASS
+dark,texto/link de marca,color.foreground.brand.pressed,color.background.neutral.secondary,#FF7895,#27272A,5.9384,4.5,PASS
+dark,texto/link de marca,color.foreground.brand.selected,color.background.neutral.secondary,#FF7895,#27272A,5.9384,4.5,PASS
+dark,borda funcional,color.stroke.neutral.accessible,color.background.neutral.secondary,#A1A1AA,#27272A,5.8116,3,PASS
+dark,borda funcional,color.stroke.neutral.accessible-hover,color.background.neutral.secondary,#B4B4BC,#27272A,7.2312,3,PASS
+dark,borda funcional,color.stroke.neutral.accessible-pressed,color.background.neutral.secondary,#C4C4CC,#27272A,8.5928,3,PASS
+dark,limite botão primário,color.background.brand.rest,color.background.neutral.secondary,#FF7895,#27272A,5.9384,3,PASS
+dark,limite botão primário,color.background.brand.hover,color.background.neutral.secondary,#FFA0B4,#27272A,7.7589,3,PASS
+dark,limite botão primário,color.background.brand.pressed,color.background.neutral.secondary,#F94B70,#27272A,4.4459,3,PASS
+dark,limite botão primário,color.background.brand.selected,color.background.neutral.secondary,#FF7895,#27272A,5.9384,3,PASS
+dark,texto em ação,color.foreground.on-brand,color.background.brand.rest,#18181B,#FF7895,7.0636,4.5,PASS
+dark,texto em ação,color.foreground.on-brand,color.background.brand.hover,#18181B,#FFA0B4,9.2291,4.5,PASS
+dark,texto em ação,color.foreground.on-brand,color.background.brand.pressed,#18181B,#F94B70,5.2883,4.5,PASS
+dark,texto em ação,color.foreground.on-brand,color.background.brand.selected,#18181B,#FF7895,7.0636,4.5,PASS
+dark,texto em ação,color.foreground.on-accent,color.background.accent.rest,#18181B,#D3E25B,12.4856,4.5,PASS
+dark,texto em ação,color.foreground.on-accent,color.background.accent.hover,#18181B,#E0EC85,13.9257,4.5,PASS
+dark,texto em ação,color.foreground.on-accent,color.background.accent.pressed,#18181B,#BCD549,10.7584,4.5,PASS
+dark,texto sobre fundo sutil,color.foreground.brand.on-subtle,color.background.brand.subtle,#FFC2CE,#55071B,9.6755,4.5,PASS
+dark,feedback,color.foreground.feedback.success,color.background.feedback.success,#86EFAC,#142F21,10.2557,4.5,PASS
+dark,borda feedback,color.stroke.feedback.success,color.background.neutral.primary,#86EFAC,#18181B,12.6177,3,PASS
+dark,borda feedback,color.stroke.feedback.success,color.background.neutral.secondary,#86EFAC,#27272A,10.6078,3,PASS
+dark,feedback,color.foreground.feedback.danger,color.background.feedback.danger,#FCA5A5,#3B161B,8.4041,4.5,PASS
+dark,borda feedback,color.stroke.feedback.danger,color.background.neutral.primary,#FCA5A5,#18181B,9.3346,3,PASS
+dark,borda feedback,color.stroke.feedback.danger,color.background.neutral.secondary,#FCA5A5,#27272A,7.8477,3,PASS
+dark,feedback,color.foreground.feedback.warning,color.background.feedback.warning,#FDE68A,#372A0C,11.2495,4.5,PASS
+dark,borda feedback,color.stroke.feedback.warning,color.background.neutral.primary,#FDE68A,#18181B,14.2259,3,PASS
+dark,borda feedback,color.stroke.feedback.warning,color.background.neutral.secondary,#FDE68A,#27272A,11.9598,3,PASS
+dark,feedback,color.foreground.feedback.information,color.background.feedback.information,#93C5FD,#172744,8.2586,4.5,PASS
+dark,borda feedback,color.stroke.feedback.information,color.background.neutral.primary,#93C5FD,#18181B,9.8248,3,PASS
+dark,borda feedback,color.stroke.feedback.information,color.background.neutral.secondary,#93C5FD,#27272A,8.2597,3,PASS
+dark,contraste entre anéis de foco,color.stroke.focus.inner,color.stroke.focus.outer,#000000,#FFFFFF,21.0,3,PASS
+high-contrast,texto neutro,color.foreground.neutral.primary,color.background.neutral.primary,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.primary,color.background.neutral.secondary,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.primary,color.background.neutral.hover,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.primary,color.background.neutral.pressed,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.primary,color.background.neutral.selected,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.secondary,color.background.neutral.primary,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.secondary,color.background.neutral.secondary,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.secondary,color.background.neutral.hover,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.secondary,color.background.neutral.pressed,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.secondary,color.background.neutral.selected,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.primary,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.secondary,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.hover,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.pressed,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto neutro,color.foreground.neutral.tertiary,color.background.neutral.selected,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto/link de marca,color.foreground.brand.rest,color.background.neutral.primary,#FFFF00,#000000,19.556,4.5,PASS
+high-contrast,texto/link de marca,color.foreground.brand.hover,color.background.neutral.primary,#00FFFF,#000000,16.748,4.5,PASS
+high-contrast,texto/link de marca,color.foreground.brand.pressed,color.background.neutral.primary,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto/link de marca,color.foreground.brand.selected,color.background.neutral.primary,#FFFF00,#000000,19.556,4.5,PASS
+high-contrast,borda funcional,color.stroke.neutral.accessible,color.background.neutral.primary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,borda funcional,color.stroke.neutral.accessible-hover,color.background.neutral.primary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,borda funcional,color.stroke.neutral.accessible-pressed,color.background.neutral.primary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,limite botão primário,color.background.brand.rest,color.background.neutral.primary,#FFFF00,#000000,19.556,3,PASS
+high-contrast,limite botão primário,color.background.brand.hover,color.background.neutral.primary,#00FFFF,#000000,16.748,3,PASS
+high-contrast,limite botão primário,color.background.brand.pressed,color.background.neutral.primary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,limite botão primário,color.background.brand.selected,color.background.neutral.primary,#FFFF00,#000000,19.556,3,PASS
+high-contrast,texto/link de marca,color.foreground.brand.rest,color.background.neutral.secondary,#FFFF00,#000000,19.556,4.5,PASS
+high-contrast,texto/link de marca,color.foreground.brand.hover,color.background.neutral.secondary,#00FFFF,#000000,16.748,4.5,PASS
+high-contrast,texto/link de marca,color.foreground.brand.pressed,color.background.neutral.secondary,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,texto/link de marca,color.foreground.brand.selected,color.background.neutral.secondary,#FFFF00,#000000,19.556,4.5,PASS
+high-contrast,borda funcional,color.stroke.neutral.accessible,color.background.neutral.secondary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,borda funcional,color.stroke.neutral.accessible-hover,color.background.neutral.secondary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,borda funcional,color.stroke.neutral.accessible-pressed,color.background.neutral.secondary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,limite botão primário,color.background.brand.rest,color.background.neutral.secondary,#FFFF00,#000000,19.556,3,PASS
+high-contrast,limite botão primário,color.background.brand.hover,color.background.neutral.secondary,#00FFFF,#000000,16.748,3,PASS
+high-contrast,limite botão primário,color.background.brand.pressed,color.background.neutral.secondary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,limite botão primário,color.background.brand.selected,color.background.neutral.secondary,#FFFF00,#000000,19.556,3,PASS
+high-contrast,texto em ação,color.foreground.on-brand,color.background.brand.rest,#000000,#FFFF00,19.556,4.5,PASS
+high-contrast,texto em ação,color.foreground.on-brand,color.background.brand.hover,#000000,#00FFFF,16.748,4.5,PASS
+high-contrast,texto em ação,color.foreground.on-brand,color.background.brand.pressed,#000000,#FFFFFF,21.0,4.5,PASS
+high-contrast,texto em ação,color.foreground.on-brand,color.background.brand.selected,#000000,#FFFF00,19.556,4.5,PASS
+high-contrast,texto em ação,color.foreground.on-accent,color.background.accent.rest,#000000,#00FFFF,16.748,4.5,PASS
+high-contrast,texto em ação,color.foreground.on-accent,color.background.accent.hover,#000000,#FFFF00,19.556,4.5,PASS
+high-contrast,texto em ação,color.foreground.on-accent,color.background.accent.pressed,#000000,#FFFFFF,21.0,4.5,PASS
+high-contrast,texto sobre fundo sutil,color.foreground.brand.on-subtle,color.background.brand.subtle,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,feedback,color.foreground.feedback.success,color.background.feedback.success,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,borda feedback,color.stroke.feedback.success,color.background.neutral.primary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,borda feedback,color.stroke.feedback.success,color.background.neutral.secondary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,feedback,color.foreground.feedback.danger,color.background.feedback.danger,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,borda feedback,color.stroke.feedback.danger,color.background.neutral.primary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,borda feedback,color.stroke.feedback.danger,color.background.neutral.secondary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,feedback,color.foreground.feedback.warning,color.background.feedback.warning,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,borda feedback,color.stroke.feedback.warning,color.background.neutral.primary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,borda feedback,color.stroke.feedback.warning,color.background.neutral.secondary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,feedback,color.foreground.feedback.information,color.background.feedback.information,#FFFFFF,#000000,21.0,4.5,PASS
+high-contrast,borda feedback,color.stroke.feedback.information,color.background.neutral.primary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,borda feedback,color.stroke.feedback.information,color.background.neutral.secondary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,contraste entre anéis de foco,color.stroke.focus.inner,color.stroke.focus.outer,#000000,#FFFF00,19.556,3,PASS
+light,borda ação accent,color.stroke.accent.rest,color.background.neutral.primary,#405009,#FFFFFF,8.863,3,PASS
+light,borda ação accent,color.stroke.accent.rest,color.background.neutral.secondary,#405009,#F4F4F5,8.0634,3,PASS
+dark,borda ação accent,color.stroke.accent.rest,color.background.neutral.primary,#D3E25B,#18181B,12.4856,3,PASS
+dark,borda ação accent,color.stroke.accent.rest,color.background.neutral.secondary,#D3E25B,#27272A,10.4967,3,PASS
+high-contrast,borda ação accent,color.stroke.accent.rest,color.background.neutral.primary,#FFFFFF,#000000,21.0,3,PASS
+high-contrast,borda ação accent,color.stroke.accent.rest,color.background.neutral.secondary,#FFFFFF,#000000,21.0,3,PASS
+light,texto editorial expressivo,color.foreground.expressive.cyan.on-solid,color.background.expressive.cyan.solid,#18181B,#00C9E8,8.8752,4.5,PASS
+light,texto editorial expressivo,color.foreground.expressive.cyan.on-subtle,color.background.expressive.cyan.subtle,#18181B,#B0EEF8,13.8624,4.5,PASS
+light,texto editorial expressivo,color.foreground.expressive.magenta.on-solid,color.background.expressive.magenta.solid,#000000,#E92A96,5.2363,4.5,PASS
+light,texto editorial expressivo,color.foreground.expressive.magenta.on-subtle,color.background.expressive.magenta.subtle,#18181B,#FACDE7,12.6137,4.5,PASS
+light,texto editorial expressivo,color.foreground.expressive.yellow.on-solid,color.background.expressive.yellow.solid,#18181B,#FFEA00,14.3600,4.5,PASS
+light,texto editorial expressivo,color.foreground.expressive.yellow.on-subtle,color.background.expressive.yellow.subtle,#18181B,#FFF476,15.5687,4.5,PASS
+light,texto editorial expressivo,color.foreground.expressive.orange.on-solid,color.background.expressive.orange.solid,#18181B,#FF6800,6.1014,4.5,PASS
+light,texto editorial expressivo,color.foreground.expressive.orange.on-subtle,color.background.expressive.orange.subtle,#18181B,#FFD7BC,13.2440,4.5,PASS
+light,texto editorial expressivo,color.foreground.expressive.violet.on-solid,color.background.expressive.violet.solid,#000000,#8B5CF6,4.9594,4.5,PASS
+light,texto editorial expressivo,color.foreground.expressive.violet.on-subtle,color.background.expressive.violet.subtle,#18181B,#E8E3FA,14.1728,4.5,PASS
+light,texto editorial expressivo,color.foreground.expressive.pink.on-solid,color.background.expressive.pink.solid,#18181B,#FF7895,7.0636,4.5,PASS
+light,texto editorial expressivo,color.foreground.expressive.pink.on-subtle,color.background.expressive.pink.subtle,#18181B,#FFD5DE,13.3504,4.5,PASS
+dark,texto editorial expressivo,color.foreground.expressive.cyan.on-solid,color.background.expressive.cyan.solid,#18181B,#00C9E8,8.8752,4.5,PASS
+dark,texto editorial expressivo,color.foreground.expressive.cyan.on-subtle,color.background.expressive.cyan.subtle,#B0EEF8,#003F48,9.1053,4.5,PASS
+dark,texto editorial expressivo,color.foreground.expressive.magenta.on-solid,color.background.expressive.magenta.solid,#000000,#E92A96,5.2363,4.5,PASS
+dark,texto editorial expressivo,color.foreground.expressive.magenta.on-subtle,color.background.expressive.magenta.subtle,#FACDE7,#510F34,10.1863,4.5,PASS
+dark,texto editorial expressivo,color.foreground.expressive.yellow.on-solid,color.background.expressive.yellow.solid,#18181B,#FFEA00,14.3600,4.5,PASS
+dark,texto editorial expressivo,color.foreground.expressive.yellow.on-subtle,color.background.expressive.yellow.subtle,#FFF476,#4A4300,8.8126,4.5,PASS
+dark,texto editorial expressivo,color.foreground.expressive.orange.on-solid,color.background.expressive.orange.solid,#18181B,#FF6800,6.1014,4.5,PASS
+dark,texto editorial expressivo,color.foreground.expressive.orange.on-subtle,color.background.expressive.orange.subtle,#FFD7BC,#542200,9.7762,4.5,PASS
+dark,texto editorial expressivo,color.foreground.expressive.violet.on-solid,color.background.expressive.violet.solid,#000000,#8B5CF6,4.9594,4.5,PASS
+dark,texto editorial expressivo,color.foreground.expressive.violet.on-subtle,color.background.expressive.violet.subtle,#E8E3FA,#302055,11.4791,4.5,PASS
+dark,texto editorial expressivo,color.foreground.expressive.pink.on-solid,color.background.expressive.pink.solid,#18181B,#FF7895,7.0636,4.5,PASS
+dark,texto editorial expressivo,color.foreground.expressive.pink.on-subtle,color.background.expressive.pink.subtle,#FFD5DE,#50252F,9.6094,4.5,PASS
+high-contrast,texto editorial expressivo,color.foreground.expressive.cyan.on-solid,color.background.expressive.cyan.solid,#FFFFFF,#000000,21.0000,4.5,PASS
+high-contrast,texto editorial expressivo,color.foreground.expressive.cyan.on-subtle,color.background.expressive.cyan.subtle,#FFFFFF,#000000,21.0000,4.5,PASS
+high-contrast,texto editorial expressivo,color.foreground.expressive.magenta.on-solid,color.background.expressive.magenta.solid,#FFFFFF,#000000,21.0000,4.5,PASS
+high-contrast,texto editorial expressivo,color.foreground.expressive.magenta.on-subtle,color.background.expressive.magenta.subtle,#FFFFFF,#000000,21.0000,4.5,PASS
+high-contrast,texto editorial expressivo,color.foreground.expressive.yellow.on-solid,color.background.expressive.yellow.solid,#FFFFFF,#000000,21.0000,4.5,PASS
+high-contrast,texto editorial expressivo,color.foreground.expressive.yellow.on-subtle,color.background.expressive.yellow.subtle,#FFFFFF,#000000,21.0000,4.5,PASS
+high-contrast,texto editorial expressivo,color.foreground.expressive.orange.on-solid,color.background.expressive.orange.solid,#FFFFFF,#000000,21.0000,4.5,PASS
+high-contrast,texto editorial expressivo,color.foreground.expressive.orange.on-subtle,color.background.expressive.orange.subtle,#FFFFFF,#000000,21.0000,4.5,PASS
+high-contrast,texto editorial expressivo,color.foreground.expressive.violet.on-solid,color.background.expressive.violet.solid,#FFFFFF,#000000,21.0000,4.5,PASS
+high-contrast,texto editorial expressivo,color.foreground.expressive.violet.on-subtle,color.background.expressive.violet.subtle,#FFFFFF,#000000,21.0000,4.5,PASS
+high-contrast,texto editorial expressivo,color.foreground.expressive.pink.on-solid,color.background.expressive.pink.solid,#FFFFFF,#000000,21.0000,4.5,PASS
+high-contrast,texto editorial expressivo,color.foreground.expressive.pink.on-subtle,color.background.expressive.pink.subtle,#FFFFFF,#000000,21.0000,4.5,PASS

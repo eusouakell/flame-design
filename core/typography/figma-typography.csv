@@ -1,0 +1,17 @@
+text_style,family,weight,size_px,line_height_percent,letter_spacing_px,width_percent
+Flame/Type/hero-xl,Anybody,900,88,108,-2,100
+Flame/Type/hero-lg,Anybody,900,64,110,-1.5,100
+Flame/Type/display-lg,Anybody,900,48,115,-1,100
+Flame/Type/display-md,Anybody,800,36,120,-0.5,100
+Flame/Type/heading-lg,Anybody,800,28,125,-0.25,100
+Flame/Type/heading-md,Anybody,700,24,130,0,100
+Flame/Type/heading-sm,Inter,600,20,140,0,100
+Flame/Type/body-lg,Inter,400,18,150,0,100
+Flame/Type/body-md,Inter,400,16,150,0,100
+Flame/Type/body-sm,Inter,400,14,150,0,100
+Flame/Type/label-lg,Inter,600,16,150,0,100
+Flame/Type/label-md,Inter,600,14,150,0,100
+Flame/Type/label-sm,Inter,600,12,150,0,100
+Flame/Type/caption,Inter,400,12,150,0,100
+Flame/Type/code,Space Mono,400,14,150,0,100
+Flame/Type/metadata,Space Mono,400,12,150,0,100
