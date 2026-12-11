@@ -1,0 +1,72 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Flame Layout Lab</title><style>*{box-sizing:border-box}body{font:16px/1.5 system-ui;margin:0;background:#f4f4f5;color:#18181b}header{padding:20px;background:#18181b;color:white}h1{margin:0;font-size:clamp(1.8rem,5vw,3rem);line-height:1.1}p{margin:8px 0}.controls{display:flex;gap:16px;flex-wrap:wrap;padding:16px;align-items:center}label{display:flex;flex-wrap:wrap;gap:8px;align-items:center}select{font:inherit;padding:8px}output{font:700 14px monospace}.preview{overflow:auto;padding:12px;border-top:2px solid #18181b}iframe{display:block;border:1px solid #62626b;background:white;height:950px;max-width:none}small{display:block;padding:0 16px 12px}</style><header><p>FLAME CORE / 007</p><h1>Layout with intent.</h1><p>Laboratório responsivo • v0.1</p></header><div class="controls"><label>Viewport <select id="width"><option>320</option><option>480</option><option>640</option><option selected>1024</option><option>1366</option><option>1920</option></select></label><label>Tema <select id="theme"><option value="light">Light</option><option value="dark">Dark</option><option value="contrast">High Contrast (simulação)</option></select></label><output id="info" aria-live="polite"></output></div><small>O quadro tem a largura selecionada em CSS px; role a área de prévia quando necessário. Tipografia de sistema e cores ilustrativas. A página simulada deve manter seu próprio reflow.</small><div class="preview" role="region" tabindex="0" aria-label="Prévia com rolagem"><iframe title="Prévia do layout Flame" id="frame" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;pt-BR&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;title&gt;Flame — layout preview&lt;/title&gt;&lt;style&gt;/* Generated from layout tokens. Breakpoint media rules are literal build outputs. */
+:root {
+  --flame-layout-breakpoint-small: 320px;
+  --flame-layout-breakpoint-medium: 480px;
+  --flame-layout-breakpoint-large: 640px;
+  --flame-layout-breakpoint-x-large: 1024px;
+  --flame-layout-breakpoint-xx-large: 1366px;
+  --flame-layout-breakpoint-xxx-large: 1920px;
+  --flame-layout-grid-small-columns: 4;
+  --flame-layout-grid-small-margin: 16px;
+  --flame-layout-grid-small-gutter: 12px;
+  --flame-layout-grid-medium-columns: 4;
+  --flame-layout-grid-medium-margin: 20px;
+  --flame-layout-grid-medium-gutter: 16px;
+  --flame-layout-grid-large-columns: 8;
+  --flame-layout-grid-large-margin: 24px;
+  --flame-layout-grid-large-gutter: 16px;
+  --flame-layout-grid-x-large-columns: 12;
+  --flame-layout-grid-x-large-margin: 32px;
+  --flame-layout-grid-x-large-gutter: 24px;
+  --flame-layout-grid-xx-large-columns: 12;
+  --flame-layout-grid-xx-large-margin: 40px;
+  --flame-layout-grid-xx-large-gutter: 24px;
+  --flame-layout-grid-xxx-large-columns: 12;
+  --flame-layout-grid-xxx-large-margin: 48px;
+  --flame-layout-grid-xxx-large-gutter: 32px;
+  --flame-layout-container-application: 1600px;
+  --flame-layout-container-editorial: 1280px;
+  --flame-grid-columns: var(--flame-layout-grid-small-columns);
+  --flame-grid-margin: var(--flame-layout-grid-small-margin);
+  --flame-grid-gutter: var(--flame-layout-grid-small-gutter);
+}
+@media (min-width: 480px) { :root {
+  --flame-grid-columns: var(--flame-layout-grid-medium-columns);
+  --flame-grid-margin: var(--flame-layout-grid-medium-margin);
+  --flame-grid-gutter: var(--flame-layout-grid-medium-gutter);
+} }
+@media (min-width: 640px) { :root {
+  --flame-grid-columns: var(--flame-layout-grid-large-columns);
+  --flame-grid-margin: var(--flame-layout-grid-large-margin);
+  --flame-grid-gutter: var(--flame-layout-grid-large-gutter);
+} }
+@media (min-width: 1024px) { :root {
+  --flame-grid-columns: var(--flame-layout-grid-x-large-columns);
+  --flame-grid-margin: var(--flame-layout-grid-x-large-margin);
+  --flame-grid-gutter: var(--flame-layout-grid-x-large-gutter);
+} }
+@media (min-width: 1366px) { :root {
+  --flame-grid-columns: var(--flame-layout-grid-xx-large-columns);
+  --flame-grid-margin: var(--flame-layout-grid-xx-large-margin);
+  --flame-grid-gutter: var(--flame-layout-grid-xx-large-gutter);
+} }
+@media (min-width: 1920px) { :root {
+  --flame-grid-columns: var(--flame-layout-grid-xxx-large-columns);
+  --flame-grid-margin: var(--flame-layout-grid-xxx-large-margin);
+  --flame-grid-gutter: var(--flame-layout-grid-xxx-large-gutter);
+} }
+
+.flame-shell { box-sizing: border-box; width: 100%; max-width: var(--flame-layout-container-application); margin-inline: auto; padding-inline: var(--flame-grid-margin); }
+.flame-shell--editorial { max-width: var(--flame-layout-container-editorial); }
+.flame-grid { display: grid; grid-template-columns: repeat(var(--flame-grid-columns), minmax(0, 1fr)); gap: var(--flame-grid-gutter); }
+.flame-grid &gt; * { min-width: 0; overflow-wrap: anywhere; }
+.flame-span-full { grid-column: 1 / -1; }
+.flame-span-half, .flame-span-main, .flame-span-aside { grid-column: 1 / -1; }
+.flame-reading { max-inline-size: 68ch; overflow-wrap: anywhere; }
+.flame-auto-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--flame-grid-gutter); }
+@media (min-width: 640px) { .flame-span-half { grid-column: span 4; } .flame-span-main { grid-column: span 5; } .flame-span-aside { grid-column: span 3; } }
+@media (min-width: 1024px) { .flame-span-half { grid-column: span 6; } .flame-span-main { grid-column: span 8; } .flame-span-aside { grid-column: span 4; } }
+@media (forced-colors: active) { .flame-decorative { display: none; } }
+
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#18181b;font:16px/1.5 system-ui,sans-serif}main{padding-block:24px 40px}h1,h2,p{margin:0}h1{font-size:clamp(2rem,6vw,5rem);line-height:1.05;letter-spacing:-.04em;font-weight:900;overflow-wrap:anywhere}h2{font-size:1.3rem;line-height:1.2}p{margin-block:8px}.label{font:700 .75rem/1.4 monospace;text-transform:uppercase;letter-spacing:.04em}.block{border:1px solid #62626b;padding:16px;min-width:0}.hero{background:#d3e25b;border:2px solid #18181b;box-shadow:4px 4px #18181b;padding:clamp(16px,3vw,40px)}.hero span{position:relative;display:inline-block}.hero svg{position:absolute;inset-inline:0;bottom:-4px;width:100%;height:8px;pointer-events:none}.aside{background:#bca7ff;border:2px solid #18181b;align-self:start;min-width:0}.grid-guide{display:grid;grid-template-columns:repeat(var(--flame-grid-columns),minmax(0,1fr));gap:var(--flame-grid-gutter);margin-block:20px}.grid-guide span{background:#f4f4f5;border:1px dashed #62626b;height:24px}.section{margin-block:32px}.meta{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;border-bottom:2px solid;padding-bottom:12px}.tag{background:#18181b;color:white;padding:4px 8px}.cards&gt;*{border:1px solid #62626b;padding:16px;min-width:0;overflow-wrap:anywhere}.cards strong{font-size:1.5rem}.flame-decorative{pointer-events:none}body[data-theme=dark]{background:#18181b;color:#fff}body[data-theme=dark] .block,body[data-theme=dark] .cards&gt;*{border-color:#a1a1aa}body[data-theme=dark] .hero,body[data-theme=dark] .aside{color:#18181b;box-shadow:4px 4px #fff}body[data-theme=dark] .grid-guide span{background:#27272a;border-color:#a1a1aa}body[data-theme=contrast]{background:#000;color:#fff}body[data-theme=contrast] .hero,body[data-theme=contrast] .aside,body[data-theme=contrast] .tag{background:#000;color:#fff;border:2px solid #fff;box-shadow:none}body[data-theme=contrast] .flame-decorative{display:none}body[data-theme=contrast] .block,body[data-theme=contrast] .cards&gt;*{border-color:#fff}@media(forced-colors:active){.hero,.aside,.block,.cards&gt;*{border:2px solid CanvasText;box-shadow:none}}
+&lt;/style&gt;&lt;body&gt;&lt;main class=&quot;flame-shell&quot;&gt;&lt;header class=&quot;meta&quot;&gt;&lt;span class=&quot;label&quot;&gt;Flame / Layout 007&lt;/span&gt;&lt;span class=&quot;label&quot;&gt;Human-first / Taste-driven&lt;/span&gt;&lt;/header&gt;&lt;div class=&quot;grid-guide&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;&lt;section class=&quot;flame-grid&quot; aria-label=&quot;Composição editorial&quot;&gt;&lt;article class=&quot;hero flame-span-main&quot;&gt;&lt;p class=&quot;label&quot;&gt;Creative Glitch / 001&lt;/p&gt;&lt;h1&gt;O futuro é &lt;span&gt;estranho.&lt;svg class=&quot;flame-decorative&quot; viewBox=&quot;0 0 200 8&quot; preserveAspectRatio=&quot;none&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M2 3 Q90 10 198 1 M15 5 Q108 9 180 4&quot; fill=&quot;none&quot; stroke=&quot;#B80E35&quot; stroke-width=&quot;2&quot;/&gt;&lt;/svg&gt;&lt;/span&gt;&lt;/h1&gt;&lt;p class=&quot;flame-reading&quot;&gt;E isso é incrível. Contexto, repertório e curiosidade para conectar novas perspectivas.&lt;/p&gt;&lt;/article&gt;&lt;aside class=&quot;aside block flame-span-aside&quot;&gt;&lt;p class=&quot;label&quot;&gt;Signal detected_&lt;/p&gt;&lt;h2&gt;Menos hype. Mais contexto.&lt;/h2&gt;&lt;p&gt;Uma intervenção editorial, sem mudar a ordem de leitura.&lt;/p&gt;&lt;/aside&gt;&lt;/section&gt;&lt;section class=&quot;section&quot;&gt;&lt;p class=&quot;label&quot;&gt;Functional grid / 002&lt;/p&gt;&lt;h2&gt;Radar de tendências&lt;/h2&gt;&lt;div class=&quot;flame-auto-grid cards&quot;&gt;&lt;article&gt;&lt;strong&gt;01&lt;/strong&gt;&lt;p&gt;Context engineering&lt;/p&gt;&lt;/article&gt;&lt;article&gt;&lt;strong&gt;02&lt;/strong&gt;&lt;p&gt;Inteligência artificial&lt;/p&gt;&lt;/article&gt;&lt;article&gt;&lt;strong&gt;03&lt;/strong&gt;&lt;p&gt;Cultura e comportamento&lt;/p&gt;&lt;/article&gt;&lt;/div&gt;&lt;/section&gt;&lt;section class=&quot;section flame-grid&quot;&gt;&lt;article class=&quot;block flame-span-half&quot;&gt;&lt;h2&gt;Insights&lt;/h2&gt;&lt;p&gt;Blocos com a mesma importância ocupam metade do grid nas telas maiores.&lt;/p&gt;&lt;/article&gt;&lt;article class=&quot;block flame-span-half&quot;&gt;&lt;h2&gt;Próximos sinais&lt;/h2&gt;&lt;p&gt;Em telas pequenas, eles se empilham mantendo a sequência.&lt;/p&gt;&lt;/article&gt;&lt;/section&gt;&lt;/main&gt;&lt;script&gt;function update(){let n=+getComputedStyle(document.documentElement).getPropertyValue(&#x27;--flame-grid-columns&#x27;).trim();document.querySelector(&#x27;.grid-guide&#x27;).replaceChildren(...Array.from({length:n},()=&gt;document.createElement(&#x27;span&#x27;)))}addEventListener(&#x27;resize&#x27;,update);update();addEventListener(&#x27;message&#x27;,e=&gt;{if([&#x27;light&#x27;,&#x27;dark&#x27;,&#x27;contrast&#x27;].includes(e.data))document.body.dataset.theme=e.data})&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe></div><script>const w=document.querySelector('#width'),t=document.querySelector('#theme'),f=document.querySelector('#frame'),o=document.querySelector('#info');const config={"320": ["small", 4, 16, 12], "480": ["medium", 4, 20, 16], "640": ["large", 8, 24, 16], "1024": ["x-large", 12, 32, 24], "1366": ["xx-large", 12, 40, 24], "1920": ["xxx-large", 12, 48, 32]};function update(){let n=+w.value;f.style.width=n+'px';let [k,c,m,g]=config[n];o.textContent=k+' / '+c+' col / '+m+'px margem / '+g+'px gutter';f.contentWindow?.postMessage(t.value,'*')}w.onchange=t.onchange=update;f.onload=update;update()</script></html>

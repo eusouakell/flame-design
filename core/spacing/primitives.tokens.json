@@ -134,6 +134,82 @@
           "unit": "px"
         }
       }
+    },
+    "layout": {
+      "breakpoint": {
+        "small": {
+          "$type": "dimension",
+          "$value": {
+            "value": 320,
+            "unit": "px"
+          }
+        },
+        "medium": {
+          "$type": "dimension",
+          "$value": {
+            "value": 480,
+            "unit": "px"
+          }
+        },
+        "large": {
+          "$type": "dimension",
+          "$value": {
+            "value": 640,
+            "unit": "px"
+          }
+        },
+        "x-large": {
+          "$type": "dimension",
+          "$value": {
+            "value": 1024,
+            "unit": "px"
+          }
+        },
+        "xx-large": {
+          "$type": "dimension",
+          "$value": {
+            "value": 1366,
+            "unit": "px"
+          }
+        },
+        "xxx-large": {
+          "$type": "dimension",
+          "$value": {
+            "value": 1920,
+            "unit": "px"
+          }
+        }
+      },
+      "columns": {
+        "4": {
+          "$type": "number",
+          "$value": 4
+        },
+        "8": {
+          "$type": "number",
+          "$value": 8
+        },
+        "12": {
+          "$type": "number",
+          "$value": 12
+        }
+      },
+      "max-width": {
+        "1280": {
+          "$type": "dimension",
+          "$value": {
+            "value": 1280,
+            "unit": "px"
+          }
+        },
+        "1600": {
+          "$type": "dimension",
+          "$value": {
+            "value": 1600,
+            "unit": "px"
+          }
+        }
+      }
     }
   }
 }

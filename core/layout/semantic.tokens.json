@@ -1,0 +1,126 @@
+{
+  "layout": {
+    "breakpoint": {
+      "small": {
+        "$type": "dimension",
+        "$value": "{primitive.layout.breakpoint.small}"
+      },
+      "medium": {
+        "$type": "dimension",
+        "$value": "{primitive.layout.breakpoint.medium}"
+      },
+      "large": {
+        "$type": "dimension",
+        "$value": "{primitive.layout.breakpoint.large}"
+      },
+      "x-large": {
+        "$type": "dimension",
+        "$value": "{primitive.layout.breakpoint.x-large}"
+      },
+      "xx-large": {
+        "$type": "dimension",
+        "$value": "{primitive.layout.breakpoint.xx-large}"
+      },
+      "xxx-large": {
+        "$type": "dimension",
+        "$value": "{primitive.layout.breakpoint.xxx-large}"
+      }
+    },
+    "grid": {
+      "small": {
+        "columns": {
+          "$type": "number",
+          "$value": "{primitive.layout.columns.4}"
+        },
+        "margin": {
+          "$type": "dimension",
+          "$value": "{primitive.space.16}"
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": "{primitive.space.12}"
+        }
+      },
+      "medium": {
+        "columns": {
+          "$type": "number",
+          "$value": "{primitive.layout.columns.4}"
+        },
+        "margin": {
+          "$type": "dimension",
+          "$value": "{primitive.space.20}"
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": "{primitive.space.16}"
+        }
+      },
+      "large": {
+        "columns": {
+          "$type": "number",
+          "$value": "{primitive.layout.columns.8}"
+        },
+        "margin": {
+          "$type": "dimension",
+          "$value": "{primitive.space.24}"
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": "{primitive.space.16}"
+        }
+      },
+      "x-large": {
+        "columns": {
+          "$type": "number",
+          "$value": "{primitive.layout.columns.12}"
+        },
+        "margin": {
+          "$type": "dimension",
+          "$value": "{primitive.space.32}"
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": "{primitive.space.24}"
+        }
+      },
+      "xx-large": {
+        "columns": {
+          "$type": "number",
+          "$value": "{primitive.layout.columns.12}"
+        },
+        "margin": {
+          "$type": "dimension",
+          "$value": "{primitive.space.40}"
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": "{primitive.space.24}"
+        }
+      },
+      "xxx-large": {
+        "columns": {
+          "$type": "number",
+          "$value": "{primitive.layout.columns.12}"
+        },
+        "margin": {
+          "$type": "dimension",
+          "$value": "{primitive.space.48}"
+        },
+        "gutter": {
+          "$type": "dimension",
+          "$value": "{primitive.space.32}"
+        }
+      }
+    },
+    "container": {
+      "application": {
+        "$type": "dimension",
+        "$value": "{primitive.layout.max-width.1600}"
+      },
+      "editorial": {
+        "$type": "dimension",
+        "$value": "{primitive.layout.max-width.1280}"
+      }
+    }
+  }
+}

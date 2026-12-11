@@ -1,0 +1,7 @@
+size_class,web_min_css_px,ios_candidate_pt,android_candidate_dp,columns,margin_nominal,gutter_nominal,note
+small,320,320,320,4,16,12,"Referência nominal; adaptar à janela, área segura/insets, classes nativas e fonte ampliada; não converter pixels físicos."
+medium,480,480,480,4,20,16,"Referência nominal; adaptar à janela, área segura/insets, classes nativas e fonte ampliada; não converter pixels físicos."
+large,640,640,640,8,24,16,"Referência nominal; adaptar à janela, área segura/insets, classes nativas e fonte ampliada; não converter pixels físicos."
+x-large,1024,1024,1024,12,32,24,"Referência nominal; adaptar à janela, área segura/insets, classes nativas e fonte ampliada; não converter pixels físicos."
+xx-large,1366,1366,1366,12,40,24,"Referência nominal; adaptar à janela, área segura/insets, classes nativas e fonte ampliada; não converter pixels físicos."
+xxx-large,1920,1920,1920,12,48,32,"Referência nominal; adaptar à janela, área segura/insets, classes nativas e fonte ampliada; não converter pixels físicos."

@@ -1,0 +1,6 @@
+/* Tailwind v4: custom variants, without replacing existing breakpoints. */
+@custom-variant flame-medium { @media (min-width: 480px) { @slot; } }
+@custom-variant flame-large { @media (min-width: 640px) { @slot; } }
+@custom-variant flame-x-large { @media (min-width: 1024px) { @slot; } }
+@custom-variant flame-xx-large { @media (min-width: 1366px) { @slot; } }
+@custom-variant flame-xxx-large { @media (min-width: 1920px) { @slot; } }

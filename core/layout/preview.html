@@ -1,0 +1,72 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Flame — layout preview</title><style>/* Generated from layout tokens. Breakpoint media rules are literal build outputs. */
+:root {
+  --flame-layout-breakpoint-small: 320px;
+  --flame-layout-breakpoint-medium: 480px;
+  --flame-layout-breakpoint-large: 640px;
+  --flame-layout-breakpoint-x-large: 1024px;
+  --flame-layout-breakpoint-xx-large: 1366px;
+  --flame-layout-breakpoint-xxx-large: 1920px;
+  --flame-layout-grid-small-columns: 4;
+  --flame-layout-grid-small-margin: 16px;
+  --flame-layout-grid-small-gutter: 12px;
+  --flame-layout-grid-medium-columns: 4;
+  --flame-layout-grid-medium-margin: 20px;
+  --flame-layout-grid-medium-gutter: 16px;
+  --flame-layout-grid-large-columns: 8;
+  --flame-layout-grid-large-margin: 24px;
+  --flame-layout-grid-large-gutter: 16px;
+  --flame-layout-grid-x-large-columns: 12;
+  --flame-layout-grid-x-large-margin: 32px;
+  --flame-layout-grid-x-large-gutter: 24px;
+  --flame-layout-grid-xx-large-columns: 12;
+  --flame-layout-grid-xx-large-margin: 40px;
+  --flame-layout-grid-xx-large-gutter: 24px;
+  --flame-layout-grid-xxx-large-columns: 12;
+  --flame-layout-grid-xxx-large-margin: 48px;
+  --flame-layout-grid-xxx-large-gutter: 32px;
+  --flame-layout-container-application: 1600px;
+  --flame-layout-container-editorial: 1280px;
+  --flame-grid-columns: var(--flame-layout-grid-small-columns);
+  --flame-grid-margin: var(--flame-layout-grid-small-margin);
+  --flame-grid-gutter: var(--flame-layout-grid-small-gutter);
+}
+@media (min-width: 480px) { :root {
+  --flame-grid-columns: var(--flame-layout-grid-medium-columns);
+  --flame-grid-margin: var(--flame-layout-grid-medium-margin);
+  --flame-grid-gutter: var(--flame-layout-grid-medium-gutter);
+} }
+@media (min-width: 640px) { :root {
+  --flame-grid-columns: var(--flame-layout-grid-large-columns);
+  --flame-grid-margin: var(--flame-layout-grid-large-margin);
+  --flame-grid-gutter: var(--flame-layout-grid-large-gutter);
+} }
+@media (min-width: 1024px) { :root {
+  --flame-grid-columns: var(--flame-layout-grid-x-large-columns);
+  --flame-grid-margin: var(--flame-layout-grid-x-large-margin);
+  --flame-grid-gutter: var(--flame-layout-grid-x-large-gutter);
+} }
+@media (min-width: 1366px) { :root {
+  --flame-grid-columns: var(--flame-layout-grid-xx-large-columns);
+  --flame-grid-margin: var(--flame-layout-grid-xx-large-margin);
+  --flame-grid-gutter: var(--flame-layout-grid-xx-large-gutter);
+} }
+@media (min-width: 1920px) { :root {
+  --flame-grid-columns: var(--flame-layout-grid-xxx-large-columns);
+  --flame-grid-margin: var(--flame-layout-grid-xxx-large-margin);
+  --flame-grid-gutter: var(--flame-layout-grid-xxx-large-gutter);
+} }
+
+.flame-shell { box-sizing: border-box; width: 100%; max-width: var(--flame-layout-container-application); margin-inline: auto; padding-inline: var(--flame-grid-margin); }
+.flame-shell--editorial { max-width: var(--flame-layout-container-editorial); }
+.flame-grid { display: grid; grid-template-columns: repeat(var(--flame-grid-columns), minmax(0, 1fr)); gap: var(--flame-grid-gutter); }
+.flame-grid > * { min-width: 0; overflow-wrap: anywhere; }
+.flame-span-full { grid-column: 1 / -1; }
+.flame-span-half, .flame-span-main, .flame-span-aside { grid-column: 1 / -1; }
+.flame-reading { max-inline-size: 68ch; overflow-wrap: anywhere; }
+.flame-auto-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--flame-grid-gutter); }
+@media (min-width: 640px) { .flame-span-half { grid-column: span 4; } .flame-span-main { grid-column: span 5; } .flame-span-aside { grid-column: span 3; } }
+@media (min-width: 1024px) { .flame-span-half { grid-column: span 6; } .flame-span-main { grid-column: span 8; } .flame-span-aside { grid-column: span 4; } }
+@media (forced-colors: active) { .flame-decorative { display: none; } }
+
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#18181b;font:16px/1.5 system-ui,sans-serif}main{padding-block:24px 40px}h1,h2,p{margin:0}h1{font-size:clamp(2rem,6vw,5rem);line-height:1.05;letter-spacing:-.04em;font-weight:900;overflow-wrap:anywhere}h2{font-size:1.3rem;line-height:1.2}p{margin-block:8px}.label{font:700 .75rem/1.4 monospace;text-transform:uppercase;letter-spacing:.04em}.block{border:1px solid #62626b;padding:16px;min-width:0}.hero{background:#d3e25b;border:2px solid #18181b;box-shadow:4px 4px #18181b;padding:clamp(16px,3vw,40px)}.hero span{position:relative;display:inline-block}.hero svg{position:absolute;inset-inline:0;bottom:-4px;width:100%;height:8px;pointer-events:none}.aside{background:#bca7ff;border:2px solid #18181b;align-self:start;min-width:0}.grid-guide{display:grid;grid-template-columns:repeat(var(--flame-grid-columns),minmax(0,1fr));gap:var(--flame-grid-gutter);margin-block:20px}.grid-guide span{background:#f4f4f5;border:1px dashed #62626b;height:24px}.section{margin-block:32px}.meta{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;border-bottom:2px solid;padding-bottom:12px}.tag{background:#18181b;color:white;padding:4px 8px}.cards>*{border:1px solid #62626b;padding:16px;min-width:0;overflow-wrap:anywhere}.cards strong{font-size:1.5rem}.flame-decorative{pointer-events:none}body[data-theme=dark]{background:#18181b;color:#fff}body[data-theme=dark] .block,body[data-theme=dark] .cards>*{border-color:#a1a1aa}body[data-theme=dark] .hero,body[data-theme=dark] .aside{color:#18181b;box-shadow:4px 4px #fff}body[data-theme=dark] .grid-guide span{background:#27272a;border-color:#a1a1aa}body[data-theme=contrast]{background:#000;color:#fff}body[data-theme=contrast] .hero,body[data-theme=contrast] .aside,body[data-theme=contrast] .tag{background:#000;color:#fff;border:2px solid #fff;box-shadow:none}body[data-theme=contrast] .flame-decorative{display:none}body[data-theme=contrast] .block,body[data-theme=contrast] .cards>*{border-color:#fff}@media(forced-colors:active){.hero,.aside,.block,.cards>*{border:2px solid CanvasText;box-shadow:none}}
+</style><body><main class="flame-shell"><header class="meta"><span class="label">Flame / Layout 007</span><span class="label">Human-first / Taste-driven</span></header><div class="grid-guide" aria-hidden="true"></div><section class="flame-grid" aria-label="Composição editorial"><article class="hero flame-span-main"><p class="label">Creative Glitch / 001</p><h1>O futuro é <span>estranho.<svg class="flame-decorative" viewBox="0 0 200 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 3 Q90 10 198 1 M15 5 Q108 9 180 4" fill="none" stroke="#B80E35" stroke-width="2"/></svg></span></h1><p class="flame-reading">E isso é incrível. Contexto, repertório e curiosidade para conectar novas perspectivas.</p></article><aside class="aside block flame-span-aside"><p class="label">Signal detected_</p><h2>Menos hype. Mais contexto.</h2><p>Uma intervenção editorial, sem mudar a ordem de leitura.</p></aside></section><section class="section"><p class="label">Functional grid / 002</p><h2>Radar de tendências</h2><div class="flame-auto-grid cards"><article><strong>01</strong><p>Context engineering</p></article><article><strong>02</strong><p>Inteligência artificial</p></article><article><strong>03</strong><p>Cultura e comportamento</p></article></div></section><section class="section flame-grid"><article class="block flame-span-half"><h2>Insights</h2><p>Blocos com a mesma importância ocupam metade do grid nas telas maiores.</p></article><article class="block flame-span-half"><h2>Próximos sinais</h2><p>Em telas pequenas, eles se empilham mantendo a sequência.</p></article></section></main><script>function update(){let n=+getComputedStyle(document.documentElement).getPropertyValue('--flame-grid-columns').trim();document.querySelector('.grid-guide').replaceChildren(...Array.from({length:n},()=>document.createElement('span')))}addEventListener('resize',update);update();addEventListener('message',e=>{if(['light','dark','contrast'].includes(e.data))document.body.dataset.theme=e.data})</script></body></html>
