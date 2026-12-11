@@ -1,0 +1,46 @@
+{
+  "version": "0.1.0",
+  "component_count": 29,
+  "families": {
+    "core": 17,
+    "expressive": 4,
+    "intelligence": 8
+  },
+  "recipe_count": 28,
+  "reference_bindings_per_combination": 239,
+  "scenario_count": 18,
+  "reference_failures": 0,
+  "contrast_pairs": 156,
+  "contrast_failures": 0,
+  "lab": {
+    "browser": "Chromium via Playwright, loaded HTML content with set_content (file URL blocked by environment)",
+    "layout_checks": 81,
+    "layout_failures": 0,
+    "interaction_and_environment_checks": {
+      "dialog_open": true,
+      "dialog_escape_focus": true,
+      "form_invalid": true,
+      "form_valid": true,
+      "suggestion_draft": true,
+      "stop_partial": true,
+      "retry_complete": true,
+      "reduced_duration": true,
+      "forced_colors_active": true
+    },
+    "javascript_errors": []
+  },
+  "local_sources_sha256": {
+    "Flame_Core_Elevation_Depth_v0.1.zip": "93d3613ea7a178d7be7c6ccebe3b5cfb3b681754ac819fe44f82deb07a56dd9a",
+    "Flame_Core_Iconography_Foundations_v0.1.zip": "599342e74b0d7ba9637acaee572626fab72d5d61598b38778f2d424771617885",
+    "Flame_Core_Layout_Responsive_v0.1.zip": "0776219d959e380f3b204a87f47ccafc31af984abaf91acb46f37cc2cf8be8fb",
+    "Flame_Core_Motion_Foundations_v0.1.zip": "89b8e8d2c68fd27ba66902ad0053bf0c7c40f6ce98e4c91477e2ce5ff5b15c10",
+    "Flame_Core_Shape_Stroke_v0.1.zip": "aeaa4e77395400847f91e5aa6ac19cc0b6d62cc36f100d79561f34d1836089c9",
+    "Flame_Repository_Starter.zip": "f306ca4b14b10050c8a04612e548a66cbf241f68429a6998aca6b1b7b95d516e"
+  },
+  "limitations": [
+    "No live repo access",
+    "No actual Fluent React compilation, Figma editing, mobile execution or screen reader testing",
+    "Static pair checks are not accessibility certification",
+    "Lab uses native HTML and simulated IA, not production components"
+  ]
+}

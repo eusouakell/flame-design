@@ -1,0 +1,1296 @@
+{
+  "version": "0.1.0",
+  "status": "proposal",
+  "source": "Flame Design approved foundations; local packages, not repository HEAD",
+  "families": [
+    "core",
+    "expressive",
+    "intelligence"
+  ],
+  "components": [
+    {
+      "id": "button",
+      "family": "core",
+      "title": "Button",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Button",
+        "ToggleButton"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "primary-action",
+        "secondary-action",
+        "accent-action"
+      ],
+      "anatomy": [
+        "label",
+        "icon opcional",
+        "container"
+      ],
+      "variants": [
+        "primary",
+        "secondary",
+        "subtle",
+        "transparent",
+        "accent-custom"
+      ],
+      "states": [
+        "rest",
+        "hover",
+        "pressed",
+        "focus-visible",
+        "disabled",
+        "loading"
+      ],
+      "use": "Ações explícitas; uma primária por grupo lógico.",
+      "avoid": "Usar botão para navegação; utilizar lime em todos os CTAs.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Enter/Espaço para ação; loading mantém nome e bloqueia repetição; toggle usa estado pressionado.",
+        "A ação de exclusão usa texto explícito e feedback de perigo; nunca apenas cor."
+      ],
+      "events": [
+        "activate",
+        "toggle"
+      ],
+      "nativeGuidance": "Button nativo; alvo preferencial 44pt iOS / 48dp Android."
+    },
+    {
+      "id": "icon-button",
+      "family": "core",
+      "title": "Icon Button",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Button"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "secondary-action"
+      ],
+      "anatomy": [
+        "icon",
+        "accessible-name",
+        "tooltip opcional"
+      ],
+      "variants": [
+        "regular",
+        "subtle"
+      ],
+      "states": [
+        "rest",
+        "hover",
+        "pressed",
+        "focus-visible",
+        "disabled"
+      ],
+      "use": "Ação familiar com pouco espaço.",
+      "avoid": "Símbolo autoral sem rótulo ou tooltip como único nome.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Nome acessível descreve ação; tooltip complementar."
+      ],
+      "events": [
+        "activate"
+      ],
+      "nativeGuidance": "Botão nativo com descrição; manter área de toque."
+    },
+    {
+      "id": "link",
+      "family": "core",
+      "title": "Link",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Link"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "link"
+      ],
+      "anatomy": [
+        "text",
+        "href",
+        "icon opcional"
+      ],
+      "variants": [
+        "inline",
+        "standalone"
+      ],
+      "states": [
+        "rest",
+        "hover",
+        "focus-visible",
+        "pressed",
+        "visited-quando-aplicável"
+      ],
+      "use": "Navegação e referências.",
+      "avoid": "Disparar ações destrutivas.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Sublinhar links em prosa; informar destinos e aberturas novas quando necessário."
+      ],
+      "events": [
+        "navigate"
+      ],
+      "nativeGuidance": "Link ou navegação nativa."
+    },
+    {
+      "id": "text-field",
+      "family": "core",
+      "title": "Text Field",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Field",
+        "Input"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "field"
+      ],
+      "anatomy": [
+        "label",
+        "input",
+        "helper",
+        "error",
+        "optional indicator"
+      ],
+      "variants": [
+        "text",
+        "email",
+        "password",
+        "search"
+      ],
+      "states": [
+        "empty",
+        "filled",
+        "focus-visible",
+        "invalid",
+        "disabled",
+        "read-only"
+      ],
+      "use": "Entrada curta.",
+      "avoid": "Placeholder substituindo label.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Associar label, ajuda e erro; aria-invalid quando inválido; manter valor após erro."
+      ],
+      "events": [
+        "change",
+        "blur",
+        "submit"
+      ],
+      "nativeGuidance": "Campo nativo com label e teclado apropriado."
+    },
+    {
+      "id": "textarea",
+      "family": "core",
+      "title": "Textarea",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Field",
+        "Textarea"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "field"
+      ],
+      "anatomy": [
+        "label",
+        "textarea",
+        "helper",
+        "error"
+      ],
+      "variants": [
+        "fixed-minimum",
+        "auto-grow"
+      ],
+      "states": [
+        "empty",
+        "filled",
+        "focus-visible",
+        "invalid",
+        "disabled",
+        "read-only"
+      ],
+      "use": "Texto longo e composição de conteúdo.",
+      "avoid": "Altura rígida que corta texto.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Preservar seleção e redimensionamento; contador não anunciado a cada tecla."
+      ],
+      "events": [
+        "change",
+        "blur"
+      ],
+      "nativeGuidance": "Editor multilinha nativo."
+    },
+    {
+      "id": "select",
+      "family": "core",
+      "title": "Select / Combobox",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Select",
+        "Dropdown",
+        "Combobox",
+        "Field"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "field",
+        "floating-surface"
+      ],
+      "anatomy": [
+        "label",
+        "trigger",
+        "list",
+        "option",
+        "helper"
+      ],
+      "variants": [
+        "single",
+        "searchable",
+        "multi-combobox"
+      ],
+      "states": [
+        "empty",
+        "filled",
+        "focus-visible",
+        "invalid",
+        "disabled",
+        "read-only",
+        "expanded",
+        "loading",
+        "no-results"
+      ],
+      "use": "Escolha de opções; pesquisa quando útil.",
+      "avoid": "Reimplementar teclado de combobox sem necessidade.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Preservar semântica e navegação de teclado Fluent; nome e seleção anunciados."
+      ],
+      "events": [
+        "open",
+        "close",
+        "select",
+        "filter"
+      ],
+      "nativeGuidance": "Picker nativo ou lista acessível; respeitar opções longas."
+    },
+    {
+      "id": "checkbox",
+      "family": "core",
+      "title": "Checkbox",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Checkbox"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "selection"
+      ],
+      "anatomy": [
+        "box",
+        "mark",
+        "label"
+      ],
+      "variants": [
+        "single",
+        "group",
+        "mixed"
+      ],
+      "states": [
+        "unchecked",
+        "checked",
+        "mixed",
+        "focus-visible",
+        "disabled"
+      ],
+      "use": "Escolhas independentes.",
+      "avoid": "Ação imediata sem relação com seleção.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Rótulo clicável; estado misto somente quando relevante."
+      ],
+      "events": [
+        "change"
+      ],
+      "nativeGuidance": "Checkbox nativo ou controle acessível equivalente."
+    },
+    {
+      "id": "radio",
+      "family": "core",
+      "title": "Radio Group",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "RadioGroup",
+        "Radio"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "selection"
+      ],
+      "anatomy": [
+        "group-label",
+        "option",
+        "indicator"
+      ],
+      "variants": [
+        "vertical",
+        "horizontal"
+      ],
+      "states": [
+        "unselected",
+        "selected",
+        "focus-visible",
+        "disabled"
+      ],
+      "use": "Escolha exclusiva.",
+      "avoid": "Múltiplas seleções.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Nome de grupo; teclas de seta na Web; opção única."
+      ],
+      "events": [
+        "change"
+      ],
+      "nativeGuidance": "Grupo de opções nativo."
+    },
+    {
+      "id": "switch",
+      "family": "core",
+      "title": "Switch",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Switch"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "selection"
+      ],
+      "anatomy": [
+        "track",
+        "thumb",
+        "label"
+      ],
+      "variants": [
+        "default"
+      ],
+      "states": [
+        "on",
+        "off",
+        "focus-visible",
+        "disabled"
+      ],
+      "use": "Configuração binária com efeito imediato.",
+      "avoid": "Confirmação destrutiva ou envio de formulário.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Rótulo estável; estado on/off acessível."
+      ],
+      "events": [
+        "change"
+      ],
+      "nativeGuidance": "Switch nativo."
+    },
+    {
+      "id": "tabs",
+      "family": "core",
+      "title": "Tabs",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "TabList",
+        "Tab"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "selection"
+      ],
+      "anatomy": [
+        "tablist",
+        "tab",
+        "indicator",
+        "tabpanel"
+      ],
+      "variants": [
+        "horizontal",
+        "vertical"
+      ],
+      "states": [
+        "selected",
+        "unselected",
+        "focus-visible",
+        "disabled"
+      ],
+      "use": "Troca entre painéis relacionados.",
+      "avoid": "Navegação por etapas irreversíveis.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Manter foco e estado selecionado; setas conforme orientação; ativação manual se carregamento lento."
+      ],
+      "events": [
+        "select"
+      ],
+      "nativeGuidance": "Controle segmentado ou navegação acessível."
+    },
+    {
+      "id": "menu",
+      "family": "core",
+      "title": "Menu",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Menu",
+        "MenuTrigger",
+        "MenuPopover",
+        "MenuList",
+        "MenuItem"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "floating-surface",
+        "selection"
+      ],
+      "anatomy": [
+        "trigger",
+        "popover",
+        "items"
+      ],
+      "variants": [
+        "action",
+        "contextual"
+      ],
+      "states": [
+        "closed",
+        "open",
+        "item-focused",
+        "item-disabled"
+      ],
+      "use": "Lista compacta de ações.",
+      "avoid": "Formulário complexo dentro do menu.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Escape fecha; foco retorna ao trigger; manter setas."
+      ],
+      "events": [
+        "open",
+        "dismiss",
+        "activate"
+      ],
+      "nativeGuidance": "Menu contextual nativo."
+    },
+    {
+      "id": "dialog",
+      "family": "core",
+      "title": "Dialog / Drawer",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Dialog",
+        "DialogSurface",
+        "Drawer"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "modal"
+      ],
+      "anatomy": [
+        "title",
+        "body",
+        "actions",
+        "dismiss"
+      ],
+      "variants": [
+        "modal",
+        "alert",
+        "drawer"
+      ],
+      "states": [
+        "closed",
+        "open",
+        "busy"
+      ],
+      "use": "Decisão bloqueante ou painel de tarefa.",
+      "avoid": "Exibir diálogo para toda mensagem simples.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Modal contém foco; Escape quando seguro; retorno ao trigger ou destino lógico; ação perigosa explícita."
+      ],
+      "events": [
+        "open",
+        "confirm",
+        "cancel"
+      ],
+      "nativeGuidance": "Sheet/dialog nativo com foco e fechamento previsível."
+    },
+    {
+      "id": "toast",
+      "family": "core",
+      "title": "Toast / Message Bar",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Toast",
+        "MessageBar"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "feedback",
+        "feedback-success",
+        "feedback-danger",
+        "feedback-warning"
+      ],
+      "anatomy": [
+        "status",
+        "title",
+        "message",
+        "optional action"
+      ],
+      "variants": [
+        "inline",
+        "toast"
+      ],
+      "states": [
+        "information",
+        "success",
+        "warning",
+        "danger"
+      ],
+      "use": "Feedback de operação.",
+      "avoid": "Erro crítico somente em toast temporário.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Mensagens de status anunciadas sem mover foco; erro persistente até resolução; não duplicar anúncios."
+      ],
+      "events": [
+        "announce",
+        "dismiss",
+        "retry"
+      ],
+      "nativeGuidance": "Banner ou anúncio nativo; duração adequada."
+    },
+    {
+      "id": "card",
+      "family": "core",
+      "title": "Card",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Card"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "surface"
+      ],
+      "anatomy": [
+        "heading",
+        "content",
+        "optional actions"
+      ],
+      "variants": [
+        "static",
+        "actionable"
+      ],
+      "states": [
+        "rest",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "use": "Agrupar informação coerente.",
+      "avoid": "Aninhar ações dentro de link de card inteiro.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Card estático não entra no tab order; ações independentes e nomes contextualizados."
+      ],
+      "events": [
+        "activate-action"
+      ],
+      "nativeGuidance": "Contêiner nativo com ordem de leitura."
+    },
+    {
+      "id": "table",
+      "family": "core",
+      "title": "Table / DataGrid",
+      "priority": "P1",
+      "fluentReactCandidates": [
+        "Table",
+        "DataGrid"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "surface",
+        "selection"
+      ],
+      "anatomy": [
+        "caption",
+        "headers",
+        "rows",
+        "cells",
+        "toolbar opcional"
+      ],
+      "variants": [
+        "read-only",
+        "interactive-grid"
+      ],
+      "states": [
+        "loading",
+        "empty",
+        "error",
+        "sorted",
+        "selected"
+      ],
+      "use": "Dados tabulares; DataGrid somente se interação rica.",
+      "avoid": "Transformar tabela de leitura em grid de teclado sem motivo.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Cabeçalhos associados; anunciar ordenação e seleção; scroll localizado se necessário."
+      ],
+      "events": [
+        "sort",
+        "select",
+        "paginate"
+      ],
+      "nativeGuidance": "Tabela/lista acessível; rótulos de colunas mantidos."
+    },
+    {
+      "id": "navigation",
+      "family": "core",
+      "title": "Navigation",
+      "priority": "P1",
+      "fluentReactCandidates": [
+        "Nav",
+        "NavItem",
+        "Breadcrumb",
+        "Link"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "surface",
+        "link",
+        "selection"
+      ],
+      "anatomy": [
+        "landmark",
+        "links",
+        "current-item"
+      ],
+      "variants": [
+        "sidebar",
+        "breadcrumb",
+        "top"
+      ],
+      "states": [
+        "current",
+        "rest",
+        "focus-visible",
+        "collapsed"
+      ],
+      "use": "Orientação e acesso a destinos.",
+      "avoid": "Usar tabs para destinos de navegação independentes.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Landmark com nome; aria-current para destino atual; não ocultar foco ao recolher."
+      ],
+      "events": [
+        "navigate",
+        "collapse"
+      ],
+      "nativeGuidance": "Navigation stack/bar nativos."
+    },
+    {
+      "id": "progress",
+      "family": "core",
+      "title": "Progress / Spinner",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "ProgressBar",
+        "Spinner"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "surface",
+        "feedback"
+      ],
+      "anatomy": [
+        "label",
+        "indicator",
+        "optional value"
+      ],
+      "variants": [
+        "determinate",
+        "indeterminate"
+      ],
+      "states": [
+        "idle",
+        "running",
+        "complete",
+        "error"
+      ],
+      "use": "Comunicar progresso real ou espera indeterminada.",
+      "avoid": "Inventar porcentagem.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Nome acessível; anunciar mudanças relevantes; reduced motion mantém estado."
+      ],
+      "events": [
+        "progress",
+        "complete",
+        "error"
+      ],
+      "nativeGuidance": "Indicador nativo e texto de status."
+    },
+    {
+      "id": "editorial-card",
+      "family": "expressive",
+      "title": "Editorial Card",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Card"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "editorial",
+        "surface",
+        "link"
+      ],
+      "anatomy": [
+        "eyebrow",
+        "title",
+        "copy",
+        "image opcional",
+        "action"
+      ],
+      "variants": [
+        "solid",
+        "subtle",
+        "collage"
+      ],
+      "states": [
+        "static",
+        "actionable"
+      ],
+      "use": "Conteúdo editorial, tendências e campanhas.",
+      "avoid": "Usar fundo expressivo em formulário inteiro.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Cor editorial não codifica status; título real, texto legível; ação independente."
+      ],
+      "events": [
+        "navigate"
+      ],
+      "nativeGuidance": "Contêiner nativo; asset decorativo separado."
+    },
+    {
+      "id": "sticker",
+      "family": "expressive",
+      "title": "Sticker / Stamp",
+      "priority": "P0",
+      "fluentReactCandidates": [],
+      "implementation": "custom",
+      "recipes": [
+        "editorial"
+      ],
+      "anatomy": [
+        "shape",
+        "lettering",
+        "optional mark"
+      ],
+      "variants": [
+        "solid",
+        "outline",
+        "graphic"
+      ],
+      "states": [
+        "static"
+      ],
+      "use": "Selo conceitual e assinatura.",
+      "avoid": "Confundir adesivo decorativo com botão.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Sem foco ou role interativo; se texto contém informação, manter texto acessível."
+      ],
+      "events": [],
+      "nativeGuidance": "Imagem decorativa ou texto nativo."
+    },
+    {
+      "id": "sketch-heading",
+      "family": "expressive",
+      "title": "Sketch Heading",
+      "priority": "P0",
+      "fluentReactCandidates": [],
+      "implementation": "custom",
+      "recipes": [
+        "editorial"
+      ],
+      "anatomy": [
+        "heading",
+        "mark SVG"
+      ],
+      "variants": [
+        "underline",
+        "circle",
+        "arrow",
+        "highlight"
+      ],
+      "states": [
+        "static"
+      ],
+      "use": "Intervenção próxima à palavra.",
+      "avoid": "Cobrir letras, foco ou usar marca como único significado.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Heading permanece texto; SVG decorativo aria-hidden; distância 2–4px ajustável."
+      ],
+      "events": [],
+      "nativeGuidance": "Texto nativo + asset decorativo."
+    },
+    {
+      "id": "faisca-state",
+      "family": "expressive",
+      "title": "Faísca State",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Button"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "surface",
+        "feedback"
+      ],
+      "anatomy": [
+        "illustration",
+        "title",
+        "description",
+        "optional action"
+      ],
+      "variants": [
+        "empty",
+        "success",
+        "error",
+        "onboarding"
+      ],
+      "states": [
+        "static",
+        "reduced-motion"
+      ],
+      "use": "Humanizar um estado contextual.",
+      "avoid": "Substituir texto ou ícone funcional pela mascote.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Não anunciar decoração; descrever ilustração apenas se acrescenta significado; sem loop obrigatório."
+      ],
+      "events": [
+        "activate-action"
+      ],
+      "nativeGuidance": "Imagem ou animação com alternativa estática."
+    },
+    {
+      "id": "prompt-composer",
+      "family": "intelligence",
+      "title": "Prompt Composer",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Textarea",
+        "Field",
+        "Button"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "field",
+        "primary-action",
+        "secondary-action"
+      ],
+      "anatomy": [
+        "label",
+        "text",
+        "attachments",
+        "context summary",
+        "send",
+        "stop"
+      ],
+      "variants": [
+        "chat",
+        "task"
+      ],
+      "states": [
+        "empty",
+        "ready",
+        "submitting",
+        "generating",
+        "blocked",
+        "error"
+      ],
+      "use": "Entrada para pergunta ou tarefa; contexto visível.",
+      "avoid": "Enviar ao digitar ou enviar arquivo sem confirmar.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Enter para nova linha por padrão; atalho opcional explícito; Stop disponível durante geração."
+      ],
+      "events": [
+        "draft",
+        "attach",
+        "remove",
+        "submit",
+        "stop"
+      ],
+      "nativeGuidance": "Editor nativo e controles de envio."
+    },
+    {
+      "id": "context-tray",
+      "family": "intelligence",
+      "title": "Context Tray",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Drawer",
+        "Button",
+        "Checkbox"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "intelligence",
+        "selection"
+      ],
+      "anatomy": [
+        "scope",
+        "source list",
+        "permission status",
+        "remove",
+        "manage"
+      ],
+      "variants": [
+        "inline",
+        "drawer"
+      ],
+      "states": [
+        "empty",
+        "ready",
+        "unavailable",
+        "stale",
+        "restricted"
+      ],
+      "use": "Mostrar e editar contexto que será usado.",
+      "avoid": "Incluir dados de fontes não autorizadas ou ocultar escopo.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Lista e nomes claros; remoção por teclado; explicar indisponibilidade sem expor conteúdo restrito."
+      ],
+      "events": [
+        "include",
+        "exclude",
+        "refresh",
+        "manage"
+      ],
+      "nativeGuidance": "Lista/folha nativa com seleção."
+    },
+    {
+      "id": "ai-response",
+      "family": "intelligence",
+      "title": "AI Response",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Card",
+        "Button"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "intelligence",
+        "link",
+        "feedback-warning"
+      ],
+      "anatomy": [
+        "generated label",
+        "body",
+        "sources",
+        "limitations",
+        "actions",
+        "status"
+      ],
+      "variants": [
+        "text",
+        "structured",
+        "partial"
+      ],
+      "states": [
+        "queued",
+        "generating",
+        "complete",
+        "stopped",
+        "error"
+      ],
+      "use": "Resposta gerada, revisável, identificada como IA.",
+      "avoid": "Apresentar inferência como fato; confiança inventada; anunciar cada token.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Status separado da resposta; aria-busy só na área em geração; anúncio agregado; fontes navegáveis; sem mover foco."
+      ],
+      "events": [
+        "start",
+        "chunk",
+        "finish",
+        "stop",
+        "retry",
+        "copy"
+      ],
+      "nativeGuidance": "Texto nativo selecionável; anúncios de mudanças agregadas."
+    },
+    {
+      "id": "source-reference",
+      "family": "intelligence",
+      "title": "Source Reference",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Link",
+        "Card"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "intelligence",
+        "link"
+      ],
+      "anatomy": [
+        "title",
+        "source",
+        "date opcional",
+        "locator opcional",
+        "access status"
+      ],
+      "variants": [
+        "inline",
+        "source-card"
+      ],
+      "states": [
+        "available",
+        "unavailable",
+        "restricted",
+        "unverified"
+      ],
+      "use": "Proveniência de afirmações e contexto.",
+      "avoid": "Fabricar citações ou confundir fonte com prova.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Rótulos distintos; destino claro; mostrar indisponibilidade em texto."
+      ],
+      "events": [
+        "open",
+        "inspect"
+      ],
+      "nativeGuidance": "Link/lista nativa."
+    },
+    {
+      "id": "agent-run",
+      "family": "intelligence",
+      "title": "Agent Run Status",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "ProgressBar",
+        "MessageBar",
+        "Button"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "intelligence",
+        "feedback",
+        "secondary-action"
+      ],
+      "anatomy": [
+        "task",
+        "phase",
+        "progress",
+        "log summary",
+        "controls"
+      ],
+      "variants": [
+        "inline",
+        "detail"
+      ],
+      "states": [
+        "queued",
+        "running",
+        "needs-approval",
+        "succeeded",
+        "failed",
+        "cancelled",
+        "unknown"
+      ],
+      "use": "Expor andamento real de tarefas com agentes.",
+      "avoid": "Simular progresso ou afirmar cancelamento antes de confirmação.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Status textuais, mudanças agregadas; ação de cancelar acessível; indicar quando resultado é parcial."
+      ],
+      "events": [
+        "start",
+        "update",
+        "request-approval",
+        "approve",
+        "deny",
+        "cancel",
+        "finish",
+        "fail"
+      ],
+      "nativeGuidance": "Status e controles nativos."
+    },
+    {
+      "id": "action-review",
+      "family": "intelligence",
+      "title": "Action Review",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Dialog",
+        "Button",
+        "MessageBar"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "modal",
+        "primary-action",
+        "secondary-action",
+        "feedback-warning"
+      ],
+      "anatomy": [
+        "action summary",
+        "destination",
+        "data scope",
+        "impact",
+        "confirm",
+        "cancel"
+      ],
+      "variants": [
+        "inline",
+        "modal"
+      ],
+      "states": [
+        "pending",
+        "approved",
+        "declined",
+        "expired",
+        "executing",
+        "failed",
+        "succeeded"
+      ],
+      "use": "Revisar ação externa relevante, publicação ou alteração.",
+      "avoid": "Confirmar previamente marcado; executar após edição sem nova revisão.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Foco inicial seguro; resumo antes da confirmação; escopo e consequências em texto."
+      ],
+      "events": [
+        "review",
+        "confirm",
+        "cancel",
+        "expire",
+        "execute",
+        "result"
+      ],
+      "nativeGuidance": "Modal/folha nativa; autorização no backend."
+    },
+    {
+      "id": "ai-feedback",
+      "family": "intelligence",
+      "title": "AI Feedback",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Button",
+        "Textarea"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "secondary-action",
+        "field",
+        "feedback"
+      ],
+      "anatomy": [
+        "helpful controls",
+        "reason optional",
+        "submit",
+        "privacy note"
+      ],
+      "variants": [
+        "quick",
+        "detailed"
+      ],
+      "states": [
+        "idle",
+        "selected",
+        "submitting",
+        "sent",
+        "error"
+      ],
+      "use": "Feedback voluntário e correção.",
+      "avoid": "Enviar conversa inteira sem informar; bloquear uso após recusa.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Rótulos de ação claros e estado de seleção; envio anunciado; motivo opcional."
+      ],
+      "events": [
+        "select",
+        "submit",
+        "undo"
+      ],
+      "nativeGuidance": "Controles nativos acessíveis."
+    },
+    {
+      "id": "suggestion-chips",
+      "family": "intelligence",
+      "title": "Suggestion Chips",
+      "priority": "P0",
+      "fluentReactCandidates": [
+        "Button"
+      ],
+      "implementation": "compose-fluent",
+      "recipes": [
+        "secondary-action"
+      ],
+      "anatomy": [
+        "suggestion text",
+        "optional category"
+      ],
+      "variants": [
+        "starter",
+        "follow-up"
+      ],
+      "states": [
+        "rest",
+        "focus-visible",
+        "pressed",
+        "disabled"
+      ],
+      "use": "Sugestões editáveis de próximos passos.",
+      "avoid": "Enviar automaticamente conteúdo sensível ou apresentar sugestão como obrigação.",
+      "accessibility": [
+        "Nome acessível e foco visível; não ocultar foco sob elementos fixos.",
+        "Estados não dependem apenas da cor; preservar teclado, reflow e preferências nativas.",
+        "Cada sugestão é botão; inserir no editor por padrão; confirmar envio separado."
+      ],
+      "events": [
+        "insert"
+      ],
+      "nativeGuidance": "Botões em layout fluido."
+    }
+  ]
+}

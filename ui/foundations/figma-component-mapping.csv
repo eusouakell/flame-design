@@ -1,0 +1,30 @@
+﻿id,component_set,variants,states,properties,recipes,priority,implementation
+button,Flame / Core / Button,primary | secondary | subtle | transparent | accent-custom,rest | hover | pressed | focus-visible | disabled | loading,label | icon opcional | container,primary-action | secondary-action | accent-action,P0,compose-fluent
+icon-button,Flame / Core / Icon Button,regular | subtle,rest | hover | pressed | focus-visible | disabled,icon | accessible-name | tooltip opcional,secondary-action,P0,compose-fluent
+link,Flame / Core / Link,inline | standalone,rest | hover | focus-visible | pressed | visited-quando-aplicável,text | href | icon opcional,link,P0,compose-fluent
+text-field,Flame / Core / Text Field,text | email | password | search,empty | filled | focus-visible | invalid | disabled | read-only,label | input | helper | error | optional indicator,field,P0,compose-fluent
+textarea,Flame / Core / Textarea,fixed-minimum | auto-grow,empty | filled | focus-visible | invalid | disabled | read-only,label | textarea | helper | error,field,P0,compose-fluent
+select,Flame / Core / Select / Combobox,single | searchable | multi-combobox,empty | filled | focus-visible | invalid | disabled | read-only | expanded | loading | no-results,label | trigger | list | option | helper,field | floating-surface,P0,compose-fluent
+checkbox,Flame / Core / Checkbox,single | group | mixed,unchecked | checked | mixed | focus-visible | disabled,box | mark | label,selection,P0,compose-fluent
+radio,Flame / Core / Radio Group,vertical | horizontal,unselected | selected | focus-visible | disabled,group-label | option | indicator,selection,P0,compose-fluent
+switch,Flame / Core / Switch,default,on | off | focus-visible | disabled,track | thumb | label,selection,P0,compose-fluent
+tabs,Flame / Core / Tabs,horizontal | vertical,selected | unselected | focus-visible | disabled,tablist | tab | indicator | tabpanel,selection,P0,compose-fluent
+menu,Flame / Core / Menu,action | contextual,closed | open | item-focused | item-disabled,trigger | popover | items,floating-surface | selection,P0,compose-fluent
+dialog,Flame / Core / Dialog / Drawer,modal | alert | drawer,closed | open | busy,title | body | actions | dismiss,modal,P0,compose-fluent
+toast,Flame / Core / Toast / Message Bar,inline | toast,information | success | warning | danger,status | title | message | optional action,feedback | feedback-success | feedback-danger | feedback-warning,P0,compose-fluent
+card,Flame / Core / Card,static | actionable,rest | loading | empty | error,heading | content | optional actions,surface,P0,compose-fluent
+table,Flame / Core / Table / DataGrid,read-only | interactive-grid,loading | empty | error | sorted | selected,caption | headers | rows | cells | toolbar opcional,surface | selection,P1,compose-fluent
+navigation,Flame / Core / Navigation,sidebar | breadcrumb | top,current | rest | focus-visible | collapsed,landmark | links | current-item,surface | link | selection,P1,compose-fluent
+progress,Flame / Core / Progress / Spinner,determinate | indeterminate,idle | running | complete | error,label | indicator | optional value,surface | feedback,P0,compose-fluent
+editorial-card,Flame / Expressive / Editorial Card,solid | subtle | collage,static | actionable,eyebrow | title | copy | image opcional | action,editorial | surface | link,P0,compose-fluent
+sticker,Flame / Expressive / Sticker / Stamp,solid | outline | graphic,static,shape | lettering | optional mark,editorial,P0,custom
+sketch-heading,Flame / Expressive / Sketch Heading,underline | circle | arrow | highlight,static,heading | mark SVG,editorial,P0,custom
+faisca-state,Flame / Expressive / Faísca State,empty | success | error | onboarding,static | reduced-motion,illustration | title | description | optional action,surface | feedback,P0,compose-fluent
+prompt-composer,Flame / Intelligence / Prompt Composer,chat | task,empty | ready | submitting | generating | blocked | error,label | text | attachments | context summary | send | stop,field | primary-action | secondary-action,P0,compose-fluent
+context-tray,Flame / Intelligence / Context Tray,inline | drawer,empty | ready | unavailable | stale | restricted,scope | source list | permission status | remove | manage,intelligence | selection,P0,compose-fluent
+ai-response,Flame / Intelligence / AI Response,text | structured | partial,queued | generating | complete | stopped | error,generated label | body | sources | limitations | actions | status,intelligence | link | feedback-warning,P0,compose-fluent
+source-reference,Flame / Intelligence / Source Reference,inline | source-card,available | unavailable | restricted | unverified,title | source | date opcional | locator opcional | access status,intelligence | link,P0,compose-fluent
+agent-run,Flame / Intelligence / Agent Run Status,inline | detail,queued | running | needs-approval | succeeded | failed | cancelled | unknown,task | phase | progress | log summary | controls,intelligence | feedback | secondary-action,P0,compose-fluent
+action-review,Flame / Intelligence / Action Review,inline | modal,pending | approved | declined | expired | executing | failed | succeeded,action summary | destination | data scope | impact | confirm | cancel,modal | primary-action | secondary-action | feedback-warning,P0,compose-fluent
+ai-feedback,Flame / Intelligence / AI Feedback,quick | detailed,idle | selected | submitting | sent | error,helpful controls | reason optional | submit | privacy note,secondary-action | field | feedback,P0,compose-fluent
+suggestion-chips,Flame / Intelligence / Suggestion Chips,starter | follow-up,rest | focus-visible | pressed | disabled,suggestion text | optional category,secondary-action,P0,compose-fluent
