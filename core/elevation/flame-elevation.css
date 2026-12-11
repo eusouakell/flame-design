@@ -1,0 +1,74 @@
+/* Flame Elevation v0.1 — derived from token sources */
+:root, [data-theme="light"] {
+  --flame-z-index-base: 0;
+  --flame-z-index-sticky: 10;
+  --flame-z-index-dropdown: 20;
+  --flame-z-index-overlay: 30;
+  --flame-z-index-dialog: 40;
+  --flame-z-index-toast: 50;
+  --flame-z-index-tooltip: 60;
+  --flame-space-collage-offset-subtle: 4px;
+  --flame-space-collage-offset-bold: 8px;
+  --flame-space-collage-offset-wild: 16px;
+  --flame-shadow-functional-none: none;
+  --flame-shadow-functional-low: 0px 1px 2px 0px rgba(0,0,0,0.14), 0px 0px 2px 0px rgba(0,0,0,0.12);
+  --flame-shadow-functional-card: 0px 2px 4px 0px rgba(0,0,0,0.14), 0px 0px 2px 0px rgba(0,0,0,0.12);
+  --flame-shadow-functional-raised: 0px 4px 8px 0px rgba(0,0,0,0.14), 0px 0px 2px 0px rgba(0,0,0,0.12);
+  --flame-shadow-functional-floating: 0px 8px 16px 0px rgba(0,0,0,0.14), 0px 0px 2px 0px rgba(0,0,0,0.12);
+  --flame-shadow-functional-panel: 0px 14px 28px 0px rgba(0,0,0,0.24), 0px 0px 8px 0px rgba(0,0,0,0.2);
+  --flame-shadow-functional-dialog: 0px 32px 64px 0px rgba(0,0,0,0.24), 0px 0px 8px 0px rgba(0,0,0,0.2);
+  --flame-shadow-graphic-subtle: 2px 2px 0px 0px rgba(24,24,27,1);
+  --flame-shadow-graphic-signature: 4px 4px 0px 0px rgba(24,24,27,1);
+  --flame-shadow-graphic-bold: 8px 8px 0px 0px rgba(24,24,27,1);
+}
+[data-theme="dark"] {
+  --flame-z-index-base: 0;
+  --flame-z-index-sticky: 10;
+  --flame-z-index-dropdown: 20;
+  --flame-z-index-overlay: 30;
+  --flame-z-index-dialog: 40;
+  --flame-z-index-toast: 50;
+  --flame-z-index-tooltip: 60;
+  --flame-space-collage-offset-subtle: 4px;
+  --flame-space-collage-offset-bold: 8px;
+  --flame-space-collage-offset-wild: 16px;
+  --flame-shadow-functional-none: none;
+  --flame-shadow-functional-low: 0px 1px 2px 0px rgba(0,0,0,0.28), 0px 0px 2px 0px rgba(0,0,0,0.24);
+  --flame-shadow-functional-card: 0px 2px 4px 0px rgba(0,0,0,0.28), 0px 0px 2px 0px rgba(0,0,0,0.24);
+  --flame-shadow-functional-raised: 0px 4px 8px 0px rgba(0,0,0,0.28), 0px 0px 2px 0px rgba(0,0,0,0.24);
+  --flame-shadow-functional-floating: 0px 8px 16px 0px rgba(0,0,0,0.28), 0px 0px 2px 0px rgba(0,0,0,0.24);
+  --flame-shadow-functional-panel: 0px 14px 28px 0px rgba(0,0,0,0.28), 0px 0px 8px 0px rgba(0,0,0,0.24);
+  --flame-shadow-functional-dialog: 0px 32px 64px 0px rgba(0,0,0,0.28), 0px 0px 8px 0px rgba(0,0,0,0.24);
+  --flame-shadow-graphic-subtle: 2px 2px 0px 0px rgba(228,228,231,1);
+  --flame-shadow-graphic-signature: 4px 4px 0px 0px rgba(228,228,231,1);
+  --flame-shadow-graphic-bold: 8px 8px 0px 0px rgba(228,228,231,1);
+}
+[data-theme="high-contrast"] {
+  --flame-z-index-base: 0;
+  --flame-z-index-sticky: 10;
+  --flame-z-index-dropdown: 20;
+  --flame-z-index-overlay: 30;
+  --flame-z-index-dialog: 40;
+  --flame-z-index-toast: 50;
+  --flame-z-index-tooltip: 60;
+  --flame-space-collage-offset-subtle: 4px;
+  --flame-space-collage-offset-bold: 8px;
+  --flame-space-collage-offset-wild: 16px;
+  --flame-shadow-functional-none: none;
+  --flame-shadow-functional-low: none;
+  --flame-shadow-functional-card: none;
+  --flame-shadow-functional-raised: none;
+  --flame-shadow-functional-floating: none;
+  --flame-shadow-functional-panel: none;
+  --flame-shadow-functional-dialog: none;
+  --flame-shadow-graphic-subtle: none;
+  --flame-shadow-graphic-signature: none;
+  --flame-shadow-graphic-bold: none;
+}
+/* Apply to elevated surfaces that require a visible boundary, not all cards. */
+.flame-depth-surface { border: 1px solid transparent; }
+[data-theme="high-contrast"] .flame-depth-surface,
+[data-theme="high-contrast"].flame-depth-surface { border-color: var(--flame-color-stroke-neutral-accessible, #fff); }
+@media (forced-colors: active) {
+  .flame-depth-surface { border-color: CanvasText; box-shadow: none; }
+}

@@ -1,0 +1,14 @@
+fluent-theme-token,flame-primitive,value,policy
+durationUltraFast,primitive.motion.duration.50,50ms,preserve upstream
+durationFaster,primitive.motion.duration.100,100ms,preserve upstream
+durationFast,primitive.motion.duration.150,150ms,preserve upstream
+durationNormal,primitive.motion.duration.200,200ms,preserve upstream
+durationGentle,primitive.motion.duration.250,250ms,preserve upstream
+durationSlow,primitive.motion.duration.300,300ms,preserve upstream
+durationSlower,primitive.motion.duration.400,400ms,preserve upstream
+durationUltraSlow,primitive.motion.duration.500,500ms,preserve upstream
+curveEasyEase,primitive.motion.easing.standard,"cubic-bezier(0.33, 0, 0.67, 1)",preserve upstream
+curveDecelerateMax,primitive.motion.easing.enter,"cubic-bezier(0.1, 0.9, 0.2, 1)",preserve upstream
+curveAccelerateMin,primitive.motion.easing.exit,"cubic-bezier(0.8, 0, 0.78, 1)",preserve upstream
+curveEasyEaseMax,primitive.motion.easing.emphasis,"cubic-bezier(0.8, 0, 0.2, 1)",preserve upstream
+curveLinear,primitive.motion.easing.linear,"cubic-bezier(0, 0, 1, 1)",preserve upstream

@@ -1,0 +1,25 @@
+{
+  "version": "0.1",
+  "themes": [
+    "light",
+    "dark",
+    "high-contrast"
+  ],
+  "primitive_count": 26,
+  "shared_semantic_count": 10,
+  "themed_shadow_count": 10,
+  "resolved_count": 60,
+  "checks": [
+    "All semantic aliases recursively resolved against Color v0.2 and Spacing v0.1 plus local primitives",
+    "Identical semantic keys in all three themes",
+    "All shadow layer fields present; nonnegative blur, valid alpha, px geometry",
+    "High Contrast shadows resolve to none in CSS"
+  ],
+  "not_run": [
+    "Official DTCG schema validation",
+    "TypeScript compilation",
+    "Figma import",
+    "Mobile rendering",
+    "Accessibility end-to-end"
+  ]
+}

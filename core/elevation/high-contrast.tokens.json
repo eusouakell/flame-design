@@ -1,0 +1,118 @@
+{
+  "shadow": {
+    "functional": {
+      "none": {
+        "$type": "shadow",
+        "$value": {
+          "color": "{primitive.shadow.ink.transparent}",
+          "offsetX": "{primitive.shadow.dimension.0}",
+          "offsetY": "{primitive.shadow.dimension.0}",
+          "blur": "{primitive.shadow.dimension.0}",
+          "spread": "{primitive.shadow.dimension.0}"
+        },
+        "$description": "Sem elevação."
+      },
+      "low": {
+        "$type": "shadow",
+        "$value": {
+          "color": "{primitive.shadow.ink.transparent}",
+          "offsetX": "{primitive.shadow.dimension.0}",
+          "offsetY": "{primitive.shadow.dimension.0}",
+          "blur": "{primitive.shadow.dimension.0}",
+          "spread": "{primitive.shadow.dimension.0}"
+        },
+        "$description": "Superfície discretamente elevada."
+      },
+      "card": {
+        "$type": "shadow",
+        "$value": {
+          "color": "{primitive.shadow.ink.transparent}",
+          "offsetX": "{primitive.shadow.dimension.0}",
+          "offsetY": "{primitive.shadow.dimension.0}",
+          "blur": "{primitive.shadow.dimension.0}",
+          "spread": "{primitive.shadow.dimension.0}"
+        },
+        "$description": "Card elevado quando necessário."
+      },
+      "raised": {
+        "$type": "shadow",
+        "$value": {
+          "color": "{primitive.shadow.ink.transparent}",
+          "offsetX": "{primitive.shadow.dimension.0}",
+          "offsetY": "{primitive.shadow.dimension.0}",
+          "blur": "{primitive.shadow.dimension.0}",
+          "spread": "{primitive.shadow.dimension.0}"
+        },
+        "$description": "Superfície elevada, toolbar."
+      },
+      "floating": {
+        "$type": "shadow",
+        "$value": {
+          "color": "{primitive.shadow.ink.transparent}",
+          "offsetX": "{primitive.shadow.dimension.0}",
+          "offsetY": "{primitive.shadow.dimension.0}",
+          "blur": "{primitive.shadow.dimension.0}",
+          "spread": "{primitive.shadow.dimension.0}"
+        },
+        "$description": "Popover, menu, tooltip conforme contexto."
+      },
+      "panel": {
+        "$type": "shadow",
+        "$value": {
+          "color": "{primitive.shadow.ink.transparent}",
+          "offsetX": "{primitive.shadow.dimension.0}",
+          "offsetY": "{primitive.shadow.dimension.0}",
+          "blur": "{primitive.shadow.dimension.0}",
+          "spread": "{primitive.shadow.dimension.0}"
+        },
+        "$description": "Painel flutuante."
+      },
+      "dialog": {
+        "$type": "shadow",
+        "$value": {
+          "color": "{primitive.shadow.ink.transparent}",
+          "offsetX": "{primitive.shadow.dimension.0}",
+          "offsetY": "{primitive.shadow.dimension.0}",
+          "blur": "{primitive.shadow.dimension.0}",
+          "spread": "{primitive.shadow.dimension.0}"
+        },
+        "$description": "Diálogo modal."
+      }
+    },
+    "graphic": {
+      "subtle": {
+        "$type": "shadow",
+        "$value": {
+          "color": "{primitive.shadow.ink.transparent}",
+          "offsetX": "{primitive.shadow.dimension.0}",
+          "offsetY": "{primitive.shadow.dimension.0}",
+          "blur": "{primitive.shadow.dimension.0}",
+          "spread": "{primitive.shadow.dimension.0}"
+        },
+        "$description": "Sombra sólida decorativa; não indica estado ou foco."
+      },
+      "signature": {
+        "$type": "shadow",
+        "$value": {
+          "color": "{primitive.shadow.ink.transparent}",
+          "offsetX": "{primitive.shadow.dimension.0}",
+          "offsetY": "{primitive.shadow.dimension.0}",
+          "blur": "{primitive.shadow.dimension.0}",
+          "spread": "{primitive.shadow.dimension.0}"
+        },
+        "$description": "Sombra sólida decorativa; não indica estado ou foco."
+      },
+      "bold": {
+        "$type": "shadow",
+        "$value": {
+          "color": "{primitive.shadow.ink.transparent}",
+          "offsetX": "{primitive.shadow.dimension.0}",
+          "offsetY": "{primitive.shadow.dimension.0}",
+          "blur": "{primitive.shadow.dimension.0}",
+          "spread": "{primitive.shadow.dimension.0}"
+        },
+        "$description": "Sombra sólida decorativa; não indica estado ou foco."
+      }
+    }
+  }
+}

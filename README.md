@@ -10,7 +10,8 @@ Base Fluent 2, multiplataforma, AI-native.
 | Color Foundations | 0.2 | Aprovado visualmente; integração pendente |
 | Typography Foundations | 0.1 | Aprovado visualmente; ajuste sketch documentado |
 | Spacing & Density | 0.1 | Proposta para aprovação |
-| [Elevation & Depth](core/elevation/README.md) | 0.1 | Proposta: documentação e protótipo; tokens pendentes |
+| [Elevation & Depth](core/elevation/README.md) | 0.1 | Proposta: documentação, tokens e exportações; validação e integração pendentes |
+| [Motion Foundations](core/motion/README.md) | 0.1 | Proposta: tokens, receitas e mapeamentos; validação e integração pendentes |
 | Flame Context | inicial | Arquitetura AI-native aprovada; documentos iniciais propostos |
 
 Os arquivos de cor e tipografia preservam as versões originais, inclusive suas notas de status de lançamento; a tabela acima e DECISIONS.md registram as aprovações posteriores.

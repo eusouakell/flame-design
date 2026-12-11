@@ -1,0 +1,185 @@
+{
+  "primitive": {
+    "motion": {
+      "duration": {
+        "0": {
+          "$type": "duration",
+          "$value": {
+            "value": 0,
+            "unit": "ms"
+          }
+        },
+        "50": {
+          "$type": "duration",
+          "$value": {
+            "value": 50,
+            "unit": "ms"
+          }
+        },
+        "100": {
+          "$type": "duration",
+          "$value": {
+            "value": 100,
+            "unit": "ms"
+          }
+        },
+        "150": {
+          "$type": "duration",
+          "$value": {
+            "value": 150,
+            "unit": "ms"
+          }
+        },
+        "200": {
+          "$type": "duration",
+          "$value": {
+            "value": 200,
+            "unit": "ms"
+          }
+        },
+        "250": {
+          "$type": "duration",
+          "$value": {
+            "value": 250,
+            "unit": "ms"
+          }
+        },
+        "300": {
+          "$type": "duration",
+          "$value": {
+            "value": 300,
+            "unit": "ms"
+          }
+        },
+        "400": {
+          "$type": "duration",
+          "$value": {
+            "value": 400,
+            "unit": "ms"
+          }
+        },
+        "500": {
+          "$type": "duration",
+          "$value": {
+            "value": 500,
+            "unit": "ms"
+          }
+        },
+        "600": {
+          "$type": "duration",
+          "$value": {
+            "value": 600,
+            "unit": "ms"
+          }
+        }
+      },
+      "easing": {
+        "linear": {
+          "$type": "cubicBezier",
+          "$value": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "standard": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.33,
+            0,
+            0.67,
+            1
+          ]
+        },
+        "enter": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.1,
+            0.9,
+            0.2,
+            1
+          ]
+        },
+        "exit": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.8,
+            0,
+            0.78,
+            1
+          ]
+        },
+        "emphasis": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.8,
+            0,
+            0.2,
+            1
+          ]
+        },
+        "expressive": {
+          "$type": "cubicBezier",
+          "$value": [
+            0.2,
+            0.8,
+            0.3,
+            1.12
+          ]
+        }
+      },
+      "distance": {
+        "0": {
+          "$type": "dimension",
+          "$value": {
+            "value": 0,
+            "unit": "px"
+          }
+        },
+        "2": {
+          "$type": "dimension",
+          "$value": {
+            "value": 2,
+            "unit": "px"
+          }
+        },
+        "4": {
+          "$type": "dimension",
+          "$value": {
+            "value": 4,
+            "unit": "px"
+          }
+        },
+        "8": {
+          "$type": "dimension",
+          "$value": {
+            "value": 8,
+            "unit": "px"
+          }
+        },
+        "16": {
+          "$type": "dimension",
+          "$value": {
+            "value": 16,
+            "unit": "px"
+          }
+        }
+      },
+      "scale": {
+        "rest": {
+          "$type": "number",
+          "$value": 1
+        },
+        "press": {
+          "$type": "number",
+          "$value": 0.98
+        },
+        "accent": {
+          "$type": "number",
+          "$value": 1.04
+        }
+      }
+    }
+  }
+}
