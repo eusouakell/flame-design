@@ -1,0 +1,145 @@
+{
+  "version": "0.1",
+  "charts": [
+    {
+      "id": "bar",
+      "intent": "Comparação e ranking",
+      "rules": "zero obrigatório; ordenar quando útil",
+      "requiredMetadata": [
+        "title",
+        "unit",
+        "period",
+        "source",
+        "method",
+        "missingPolicy"
+      ],
+      "accessibleAlternative": "summary + data table or equivalent relation list"
+    },
+    {
+      "id": "line",
+      "intent": "Evolução temporal",
+      "rules": "intervalos reais; lacunas explícitas",
+      "requiredMetadata": [
+        "title",
+        "unit",
+        "period",
+        "source",
+        "method",
+        "missingPolicy"
+      ],
+      "accessibleAlternative": "summary + data table or equivalent relation list"
+    },
+    {
+      "id": "stacked-bar",
+      "intent": "Composição",
+      "rules": "categorias aditivas; total definido",
+      "requiredMetadata": [
+        "title",
+        "unit",
+        "period",
+        "source",
+        "method",
+        "missingPolicy"
+      ],
+      "accessibleAlternative": "summary + data table or equivalent relation list"
+    },
+    {
+      "id": "scatter",
+      "intent": "Relação entre variáveis",
+      "rules": "não inferir causalidade",
+      "requiredMetadata": [
+        "title",
+        "unit",
+        "period",
+        "source",
+        "method",
+        "missingPolicy"
+      ],
+      "accessibleAlternative": "summary + data table or equivalent relation list"
+    },
+    {
+      "id": "histogram",
+      "intent": "Distribuição",
+      "rules": "bins explícitos; eixo de frequência",
+      "requiredMetadata": [
+        "title",
+        "unit",
+        "period",
+        "source",
+        "method",
+        "missingPolicy"
+      ],
+      "accessibleAlternative": "summary + data table or equivalent relation list"
+    },
+    {
+      "id": "heatmap",
+      "intent": "Intensidade em matriz",
+      "rules": "escala ordenada; valores e tabela",
+      "requiredMetadata": [
+        "title",
+        "unit",
+        "period",
+        "source",
+        "method",
+        "missingPolicy"
+      ],
+      "accessibleAlternative": "summary + data table or equivalent relation list"
+    },
+    {
+      "id": "diverging-bar",
+      "intent": "Desvio de referência",
+      "rules": "centro significativo; sinal e unidade",
+      "requiredMetadata": [
+        "title",
+        "unit",
+        "period",
+        "source",
+        "method",
+        "missingPolicy"
+      ],
+      "accessibleAlternative": "summary + data table or equivalent relation list"
+    },
+    {
+      "id": "kpi",
+      "intent": "Indicador",
+      "rules": "período, unidade, base de comparação",
+      "requiredMetadata": [
+        "title",
+        "unit",
+        "period",
+        "source",
+        "method",
+        "missingPolicy"
+      ],
+      "accessibleAlternative": "summary + data table or equivalent relation list"
+    },
+    {
+      "id": "trend-matrix",
+      "intent": "Mapa de tendências",
+      "rules": "eixos definidos; classificação e incerteza",
+      "requiredMetadata": [
+        "title",
+        "unit",
+        "period",
+        "source",
+        "method",
+        "missingPolicy"
+      ],
+      "accessibleAlternative": "summary + data table or equivalent relation list"
+    },
+    {
+      "id": "network",
+      "intent": "Relações exploratórias",
+      "rules": "arestas com significado; lista de relações alternativa",
+      "requiredMetadata": [
+        "title",
+        "unit",
+        "period",
+        "source",
+        "method",
+        "missingPolicy"
+      ],
+      "accessibleAlternative": "summary + data table or equivalent relation list"
+    }
+  ]
+}
