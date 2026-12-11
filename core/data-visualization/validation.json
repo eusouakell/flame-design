@@ -1,0 +1,12 @@
+{
+  "categoricalContrastPairs": 30,
+  "passed": 30,
+  "minimumRatio": 5.9313,
+  "sequentialLuminanceMonotonic": true,
+  "limits": [
+    "Exact primitive matches mapped in palette-alias-candidates.csv; aliases not yet substituted",
+    "No color vision deficiency simulation or perceptual uniformity test",
+    "No browser, Figma, native or assistive technology test",
+    "Sequential/diverging swatches not certified for adjacent contrast; use labels and table"
+  ]
+}

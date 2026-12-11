@@ -1,0 +1,17 @@
+collection,variable,light,dark,high_contrast
+Flame / Data,data/color/categorical/1,#B80E35,#FF7895,#FFFFFF
+Flame / Data,data/color/categorical/2,#5630A5,#BCA7FF,#FFFFFF
+Flame / Data,data/color/categorical/3,#A43B00,#FF994F,#FFFFFF
+Flame / Data,data/color/categorical/4,#00677A,#00C9E8,#FFFFFF
+Flame / Data,data/color/categorical/5,#405009,#D3E25B,#FFFFFF
+Flame / Data,data/color/categorical/6,#52525B,#D4D4D8,#FFFFFF
+Flame / Data,data/color/sequential/1,#F0EAFE,#30234D,#FFFFFF
+Flame / Data,data/color/sequential/2,#D5C6FA,#543B82,#FFFFFF
+Flame / Data,data/color/sequential/3,#A58AEF,#8969C9,#FFFFFF
+Flame / Data,data/color/sequential/4,#7651CA,#BCA7FF,#FFFFFF
+Flame / Data,data/color/sequential/5,#48238B,#E8E3FA,#FFFFFF
+Flame / Data,data/color/diverging/1,#00677A,#00C9E8,#FFFFFF
+Flame / Data,data/color/diverging/2,#63B5C5,#376D79,#FFFFFF
+Flame / Data,data/color/diverging/3,#E4E4E7,#52525B,#FFFFFF
+Flame / Data,data/color/diverging/4,#E99553,#98552F,#FFFFFF
+Flame / Data,data/color/diverging/5,#A43B00,#FF994F,#FFFFFF
