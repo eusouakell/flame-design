@@ -1,0 +1,91 @@
+{
+  "version": "0.1",
+  "status": "proposal",
+  "categories": [
+    {
+      "id": "cherry",
+      "token": "chart.category.cherry",
+      "pattern": "solid",
+      "marker": "circle"
+    },
+    {
+      "id": "violet",
+      "token": "chart.category.violet",
+      "pattern": "diagonal",
+      "marker": "square"
+    },
+    {
+      "id": "cyan",
+      "token": "chart.category.cyan",
+      "pattern": "dots",
+      "marker": "triangle"
+    },
+    {
+      "id": "orange",
+      "token": "chart.category.orange",
+      "pattern": "crosshatch",
+      "marker": "diamond"
+    },
+    {
+      "id": "lime",
+      "token": "chart.category.lime",
+      "pattern": "horizontal",
+      "marker": "plus"
+    },
+    {
+      "id": "magenta",
+      "token": "chart.category.magenta",
+      "pattern": "vertical",
+      "marker": "cross"
+    }
+  ],
+  "families": [
+    "analytical",
+    "editorial",
+    "exploratory"
+  ],
+  "recipes": [
+    {
+      "id": "bar",
+      "intent": "compare quantities",
+      "baseline": "zero",
+      "encoding": "length and direct label"
+    },
+    {
+      "id": "line",
+      "intent": "time trend",
+      "encoding": "line style, marker and direct label",
+      "missing": "gap"
+    },
+    {
+      "id": "scatter",
+      "intent": "relationship",
+      "encoding": "marker and label",
+      "caution": "association is not causation"
+    },
+    {
+      "id": "heatmap",
+      "intent": "ordered magnitude",
+      "encoding": "numeric cell labels and legend",
+      "missing": "explicit missing label"
+    },
+    {
+      "id": "diverging",
+      "intent": "signed deviation from meaningful reference",
+      "encoding": "signed values and zero line"
+    },
+    {
+      "id": "radar-map",
+      "intent": "exploratory signals",
+      "encoding": "labeled axes or nodes",
+      "caution": "do not imply quantitative distance without defined metric"
+    }
+  ],
+  "accessibility": {
+    "colorOnly": false,
+    "tableAlternative": true,
+    "highContrast": "monochrome with patterns, markers and labels",
+    "maxCategories": 6,
+    "uncertainty": "explicit intervals and source notes"
+  }
+}
