@@ -1,0 +1,102 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Flame — Depth Lab</title><style>
+/* Flame Elevation v0.1 — derived from token sources */
+:root, [data-theme="light"] {
+  --flame-z-index-base: 0;
+  --flame-z-index-sticky: 10;
+  --flame-z-index-dropdown: 20;
+  --flame-z-index-overlay: 30;
+  --flame-z-index-dialog: 40;
+  --flame-z-index-toast: 50;
+  --flame-z-index-tooltip: 60;
+  --flame-space-collage-offset-subtle: 4px;
+  --flame-space-collage-offset-bold: 8px;
+  --flame-space-collage-offset-wild: 16px;
+  --flame-shadow-functional-none: none;
+  --flame-shadow-functional-low: 0px 1px 2px 0px rgba(0,0,0,0.14), 0px 0px 2px 0px rgba(0,0,0,0.12);
+  --flame-shadow-functional-card: 0px 2px 4px 0px rgba(0,0,0,0.14), 0px 0px 2px 0px rgba(0,0,0,0.12);
+  --flame-shadow-functional-raised: 0px 4px 8px 0px rgba(0,0,0,0.14), 0px 0px 2px 0px rgba(0,0,0,0.12);
+  --flame-shadow-functional-floating: 0px 8px 16px 0px rgba(0,0,0,0.14), 0px 0px 2px 0px rgba(0,0,0,0.12);
+  --flame-shadow-functional-panel: 0px 14px 28px 0px rgba(0,0,0,0.24), 0px 0px 8px 0px rgba(0,0,0,0.2);
+  --flame-shadow-functional-dialog: 0px 32px 64px 0px rgba(0,0,0,0.24), 0px 0px 8px 0px rgba(0,0,0,0.2);
+  --flame-shadow-graphic-subtle: 2px 2px 0px 0px rgba(24,24,27,1);
+  --flame-shadow-graphic-signature: 4px 4px 0px 0px rgba(24,24,27,1);
+  --flame-shadow-graphic-bold: 8px 8px 0px 0px rgba(24,24,27,1);
+}
+[data-theme="dark"] {
+  --flame-z-index-base: 0;
+  --flame-z-index-sticky: 10;
+  --flame-z-index-dropdown: 20;
+  --flame-z-index-overlay: 30;
+  --flame-z-index-dialog: 40;
+  --flame-z-index-toast: 50;
+  --flame-z-index-tooltip: 60;
+  --flame-space-collage-offset-subtle: 4px;
+  --flame-space-collage-offset-bold: 8px;
+  --flame-space-collage-offset-wild: 16px;
+  --flame-shadow-functional-none: none;
+  --flame-shadow-functional-low: 0px 1px 2px 0px rgba(0,0,0,0.28), 0px 0px 2px 0px rgba(0,0,0,0.24);
+  --flame-shadow-functional-card: 0px 2px 4px 0px rgba(0,0,0,0.28), 0px 0px 2px 0px rgba(0,0,0,0.24);
+  --flame-shadow-functional-raised: 0px 4px 8px 0px rgba(0,0,0,0.28), 0px 0px 2px 0px rgba(0,0,0,0.24);
+  --flame-shadow-functional-floating: 0px 8px 16px 0px rgba(0,0,0,0.28), 0px 0px 2px 0px rgba(0,0,0,0.24);
+  --flame-shadow-functional-panel: 0px 14px 28px 0px rgba(0,0,0,0.28), 0px 0px 8px 0px rgba(0,0,0,0.24);
+  --flame-shadow-functional-dialog: 0px 32px 64px 0px rgba(0,0,0,0.28), 0px 0px 8px 0px rgba(0,0,0,0.24);
+  --flame-shadow-graphic-subtle: 2px 2px 0px 0px rgba(228,228,231,1);
+  --flame-shadow-graphic-signature: 4px 4px 0px 0px rgba(228,228,231,1);
+  --flame-shadow-graphic-bold: 8px 8px 0px 0px rgba(228,228,231,1);
+}
+[data-theme="high-contrast"] {
+  --flame-z-index-base: 0;
+  --flame-z-index-sticky: 10;
+  --flame-z-index-dropdown: 20;
+  --flame-z-index-overlay: 30;
+  --flame-z-index-dialog: 40;
+  --flame-z-index-toast: 50;
+  --flame-z-index-tooltip: 60;
+  --flame-space-collage-offset-subtle: 4px;
+  --flame-space-collage-offset-bold: 8px;
+  --flame-space-collage-offset-wild: 16px;
+  --flame-shadow-functional-none: none;
+  --flame-shadow-functional-low: none;
+  --flame-shadow-functional-card: none;
+  --flame-shadow-functional-raised: none;
+  --flame-shadow-functional-floating: none;
+  --flame-shadow-functional-panel: none;
+  --flame-shadow-functional-dialog: none;
+  --flame-shadow-graphic-subtle: none;
+  --flame-shadow-graphic-signature: none;
+  --flame-shadow-graphic-bold: none;
+}
+/* Apply to elevated surfaces that require a visible boundary, not all cards. */
+.flame-depth-surface { border: 1px solid transparent; }
+[data-theme="high-contrast"] .flame-depth-surface,
+[data-theme="high-contrast"].flame-depth-surface { border-color: var(--flame-color-stroke-neutral-accessible, #fff); }
+@media (forced-colors: active) {
+  .flame-depth-surface { border-color: CanvasText; box-shadow: none; }
+}
+
+*{box-sizing:border-box} body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+body{--page:#F4F4F5;--ink:#18181B;--surface:#FFFFFF;--line:#62626B;--accent:#D3E25B;--cherry:#B80E35}
+body[data-theme=dark]{--page:#18181B;--ink:#FFFFFF;--surface:#27272A;--line:#A1A1AA;--cherry:#FF7895}
+body[data-theme=high-contrast]{--page:#000;--surface:#000;--ink:#fff;--line:#fff;--accent:#000;--cherry:#fff}
+main{max-width:1060px;margin:auto;padding:32px 24px 64px} h1{font-size:clamp(38px,8vw,94px);line-height:1;letter-spacing:-.055em;margin:20px 0;font-weight:900}
+h2{font-size:clamp(24px,4vw,38px);line-height:1.12;letter-spacing:-.03em;margin:48px 0 12px} p{max-width:68ch}
+.mono{font:700 12px/1.5 monospace;letter-spacing:.05em} .eyebrow{color:var(--cherry)} label{font-weight:700} select{font:inherit;background:var(--surface);color:var(--ink);border:1px solid var(--line);padding:8px;min-height:44px;margin:8px}
+:focus-visible{outline:3px solid var(--cherry);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}
+.tile{background:var(--surface);padding:20px;min-height:132px;border-radius:4px}
+.tile strong{display:block;font-size:20px} .graphic{border:2px solid #18181B;color:#18181B;background:#D3E25B;border-radius:0;min-height:158px}
+.graphic:nth-child(2){background:#BCA7FF}.graphic:nth-child(3){background:#FF6800}
+[data-theme=dark] .graphic{border-color:#18181B}
+[data-theme=high-contrast] .graphic{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.collage{position:relative;isolation:isolate;margin:18px 16px 32px 0;max-width:570px}
+.collage::before{content:"";position:absolute;inset:0;transform:translate(var(--flame-space-collage-offset-bold),var(--flame-space-collage-offset-bold));background:#00C9E8;z-index:-1}
+.paper{background:#18181B;color:white;padding:24px 28px;border:2px solid #18181B;font-size:clamp(24px,4vw,48px);font-weight:900;line-height:1.1;letter-spacing:-.035em}
+.paper span{display:inline-block;text-decoration:underline;text-decoration-color:#D3E25B;text-underline-offset:3px}
+[data-theme=high-contrast] .collage::before{display:none}
+[data-theme=high-contrast] .paper{background:var(--surface);color:var(--ink);border-color:var(--line)}
+[data-theme=high-contrast] .paper span{text-decoration-color:currentColor}
+@media(forced-colors:active){.tile,.graphic,.paper{border:1px solid CanvasText;box-shadow:none!important}.collage::before{display:none}}
+</style></head><body data-theme="light"><main><div class="mono eyebrow">FLAME CORE / FOUNDATION 004 / 0.1</div>
+<h1>Depth with<br>intent.</h1><p>Precisão na hierarquia. Atitude na composição. A profundidade não precisa ser sempre uma sombra.</p>
+<label for="theme">Tema</label><select id="theme"><option value="light">Light</option><option value="dark">Dark</option><option value="high-contrast">High Contrast</option></select>
+<h2>01 / Functional</h2><p>Sombras difusas para comunicar elevação. Os cartões abaixo são amostras de efeitos, não componentes.</p><div class="grid"><div class="tile flame-depth-surface" style="box-shadow:var(--flame-shadow-functional-low)"><span class="mono">SHADOW 02</span><strong>Low</strong><span>Superfície discretamente elevada.</span></div><div class="tile flame-depth-surface" style="box-shadow:var(--flame-shadow-functional-card)"><span class="mono">SHADOW 04</span><strong>Card</strong><span>Card elevado quando necessário.</span></div><div class="tile flame-depth-surface" style="box-shadow:var(--flame-shadow-functional-raised)"><span class="mono">SHADOW 08</span><strong>Raised</strong><span>Superfície elevada, toolbar.</span></div><div class="tile flame-depth-surface" style="box-shadow:var(--flame-shadow-functional-floating)"><span class="mono">SHADOW 16</span><strong>Floating</strong><span>Popover, menu, tooltip conforme contexto.</span></div><div class="tile flame-depth-surface" style="box-shadow:var(--flame-shadow-functional-panel)"><span class="mono">SHADOW 28</span><strong>Panel</strong><span>Painel flutuante.</span></div><div class="tile flame-depth-surface" style="box-shadow:var(--flame-shadow-functional-dialog)"><span class="mono">SHADOW 64</span><strong>Dialog</strong><span>Diálogo modal.</span></div></div><h2>02 / Graphic</h2><p>Sombras sólidas como recortes gráficos. A variante signature é nossa aposta de assinatura.</p><div class="grid"><div class="tile graphic" style="box-shadow:var(--flame-shadow-graphic-subtle)"><span class="mono">SUBTLE / 2PX</span><strong>Stay curious.</strong></div><div class="tile graphic" style="box-shadow:var(--flame-shadow-graphic-signature)"><span class="mono">SIGNATURE / 4PX</span><strong>Taste matters.</strong></div><div class="tile graphic" style="box-shadow:var(--flame-shadow-graphic-bold)"><span class="mono">BOLD / 8PX</span><strong>Make it human.</strong></div></div><h2>03 / Collage</h2><p>Deslocamento decorativo, com conteúdo em primeiro plano.</p><div class="collage"><div class="paper">Menos hype.<br><span>Mais contexto.</span></div></div><p class="mono">O HIGH CONTRAST ESTÁTICO SUPRIME SOMBRAS E PRIORIZA CONTORNOS. TIPOGRAFIA DE SISTEMA NESTE PROTÓTIPO. NÃO SUBSTITUI TESTES DE COMPONENTES.</p></main><script>document.querySelector("#theme").addEventListener("change",e=>document.body.dataset.theme=e.target.value);</script></body></html>
