@@ -1,0 +1,19 @@
+/* Tailwind v4; load flame-data.css first */
+@theme inline {
+ --color-flame-data-categorical-1: var(--flame-data-color-categorical-1);
+ --color-flame-data-categorical-2: var(--flame-data-color-categorical-2);
+ --color-flame-data-categorical-3: var(--flame-data-color-categorical-3);
+ --color-flame-data-categorical-4: var(--flame-data-color-categorical-4);
+ --color-flame-data-categorical-5: var(--flame-data-color-categorical-5);
+ --color-flame-data-categorical-6: var(--flame-data-color-categorical-6);
+ --color-flame-data-sequential-1: var(--flame-data-color-sequential-1);
+ --color-flame-data-sequential-2: var(--flame-data-color-sequential-2);
+ --color-flame-data-sequential-3: var(--flame-data-color-sequential-3);
+ --color-flame-data-sequential-4: var(--flame-data-color-sequential-4);
+ --color-flame-data-sequential-5: var(--flame-data-color-sequential-5);
+ --color-flame-data-diverging-1: var(--flame-data-color-diverging-1);
+ --color-flame-data-diverging-2: var(--flame-data-color-diverging-2);
+ --color-flame-data-diverging-3: var(--flame-data-color-diverging-3);
+ --color-flame-data-diverging-4: var(--flame-data-color-diverging-4);
+ --color-flame-data-diverging-5: var(--flame-data-color-diverging-5);
+}
