@@ -1,0 +1,72 @@
+:root, [data-flame-theme="light"] {
+  --flame-data-color-categorical-1: #B80E35;
+  --flame-data-color-categorical-2: #5630A5;
+  --flame-data-color-categorical-3: #A43B00;
+  --flame-data-color-categorical-4: #00677A;
+  --flame-data-color-categorical-5: #405009;
+  --flame-data-color-categorical-6: #52525B;
+  --flame-data-color-sequential-1: #F0EAFE;
+  --flame-data-color-sequential-2: #D5C6FA;
+  --flame-data-color-sequential-3: #A58AEF;
+  --flame-data-color-sequential-4: #7651CA;
+  --flame-data-color-sequential-5: #48238B;
+  --flame-data-color-diverging-1: #00677A;
+  --flame-data-color-diverging-2: #63B5C5;
+  --flame-data-color-diverging-3: #E4E4E7;
+  --flame-data-color-diverging-4: #E99553;
+  --flame-data-color-diverging-5: #A43B00;
+}
+[data-flame-theme="dark"] {
+  --flame-data-color-categorical-1: #FF7895;
+  --flame-data-color-categorical-2: #BCA7FF;
+  --flame-data-color-categorical-3: #FF994F;
+  --flame-data-color-categorical-4: #00C9E8;
+  --flame-data-color-categorical-5: #D3E25B;
+  --flame-data-color-categorical-6: #D4D4D8;
+  --flame-data-color-sequential-1: #30234D;
+  --flame-data-color-sequential-2: #543B82;
+  --flame-data-color-sequential-3: #8969C9;
+  --flame-data-color-sequential-4: #BCA7FF;
+  --flame-data-color-sequential-5: #E8E3FA;
+  --flame-data-color-diverging-1: #00C9E8;
+  --flame-data-color-diverging-2: #376D79;
+  --flame-data-color-diverging-3: #52525B;
+  --flame-data-color-diverging-4: #98552F;
+  --flame-data-color-diverging-5: #FF994F;
+}
+[data-flame-theme="high-contrast"] {
+  --flame-data-color-categorical-1: #FFFFFF;
+  --flame-data-color-categorical-2: #FFFFFF;
+  --flame-data-color-categorical-3: #FFFFFF;
+  --flame-data-color-categorical-4: #FFFFFF;
+  --flame-data-color-categorical-5: #FFFFFF;
+  --flame-data-color-categorical-6: #FFFFFF;
+  --flame-data-color-sequential-1: #FFFFFF;
+  --flame-data-color-sequential-2: #FFFFFF;
+  --flame-data-color-sequential-3: #FFFFFF;
+  --flame-data-color-sequential-4: #FFFFFF;
+  --flame-data-color-sequential-5: #FFFFFF;
+  --flame-data-color-diverging-1: #FFFFFF;
+  --flame-data-color-diverging-2: #FFFFFF;
+  --flame-data-color-diverging-3: #FFFFFF;
+  --flame-data-color-diverging-4: #FFFFFF;
+  --flame-data-color-diverging-5: #FFFFFF;
+}
+@media (forced-colors: active) { :root, [data-flame-theme] {
+ --flame-data-color-categorical-1: CanvasText;
+ --flame-data-color-categorical-2: CanvasText;
+ --flame-data-color-categorical-3: CanvasText;
+ --flame-data-color-categorical-4: CanvasText;
+ --flame-data-color-categorical-5: CanvasText;
+ --flame-data-color-categorical-6: CanvasText;
+ --flame-data-color-sequential-1: CanvasText;
+ --flame-data-color-sequential-2: CanvasText;
+ --flame-data-color-sequential-3: CanvasText;
+ --flame-data-color-sequential-4: CanvasText;
+ --flame-data-color-sequential-5: CanvasText;
+ --flame-data-color-diverging-1: CanvasText;
+ --flame-data-color-diverging-2: CanvasText;
+ --flame-data-color-diverging-3: CanvasText;
+ --flame-data-color-diverging-4: CanvasText;
+ --flame-data-color-diverging-5: CanvasText;
+} }
