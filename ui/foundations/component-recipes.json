@@ -1,0 +1,301 @@
+{
+  "version": "0.1.0",
+  "description": "Recipes reference semantic tokens by dotted path. This is not a DTCG token file; no new token values.",
+  "recipes": {
+    "primary-action": {
+      "background": "color.background.brand.rest",
+      "foreground": "color.foreground.on-brand",
+      "hover": "color.background.brand.hover",
+      "pressed": "color.background.brand.pressed",
+      "disabledBackground": "color.background.neutral.disabled",
+      "disabledForeground": "color.foreground.neutral.disabled",
+      "focusInner": "color.stroke.focus.inner",
+      "focusOuter": "color.stroke.focus.outer",
+      "radius": "radius.medium",
+      "paddingBlock": "space.density.control.block",
+      "paddingInline": "space.density.control.inline",
+      "target": "size.target.web-minimum",
+      "touchTarget": "size.target.comfortable",
+      "type": "typography.label-md",
+      "motion": "motion.transition.feedback"
+    },
+    "secondary-action": {
+      "background": "color.background.neutral.primary",
+      "foreground": "color.foreground.neutral.primary",
+      "hover": "color.background.neutral.hover",
+      "pressed": "color.background.neutral.pressed",
+      "border": "color.stroke.neutral.accessible",
+      "borderWidth": "stroke.width.thin",
+      "radius": "radius.medium",
+      "paddingBlock": "space.density.control.block",
+      "paddingInline": "space.density.control.inline",
+      "target": "size.target.web-minimum",
+      "type": "typography.label-md"
+    },
+    "accent-action": {
+      "background": "color.background.accent.rest",
+      "foreground": "color.foreground.on-accent",
+      "hover": "color.background.accent.hover",
+      "pressed": "color.background.accent.pressed",
+      "border": "color.stroke.accent.rest",
+      "borderWidth": "stroke.width.thin",
+      "radius": "radius.medium",
+      "target": "size.target.comfortable",
+      "type": "typography.label-md"
+    },
+    "field": {
+      "background": "color.background.neutral.primary",
+      "foreground": "color.foreground.neutral.primary",
+      "border": "color.stroke.neutral.accessible",
+      "borderWidth": "stroke.width.thin",
+      "errorBorder": "color.stroke.feedback.danger",
+      "errorText": "color.foreground.feedback.danger",
+      "radius": "radius.medium",
+      "paddingBlock": "space.density.control.block",
+      "paddingInline": "space.density.control.inline",
+      "target": "size.target.web-minimum",
+      "type": "typography.body-md",
+      "label": "typography.label-md",
+      "gap": "space.gap.related"
+    },
+    "selection": {
+      "background": "color.background.neutral.primary",
+      "foreground": "color.foreground.neutral.primary",
+      "selectedBackground": "color.background.neutral.selected",
+      "markBackground": "color.background.brand.rest",
+      "markForeground": "color.foreground.on-brand",
+      "border": "color.stroke.neutral.accessible",
+      "target": "size.target.web-minimum",
+      "gap": "space.gap.icon-label",
+      "type": "typography.label-md"
+    },
+    "surface": {
+      "background": "color.background.neutral.primary",
+      "foreground": "color.foreground.neutral.primary",
+      "secondaryText": "color.foreground.neutral.secondary",
+      "border": "color.stroke.neutral.subtle",
+      "radius": "radius.large",
+      "padding": "space.inset.card",
+      "gap": "space.gap.group",
+      "type": "typography.body-md"
+    },
+    "floating-surface": {
+      "background": "color.background.neutral.primary",
+      "foreground": "color.foreground.neutral.primary",
+      "border": "color.stroke.neutral.accessible",
+      "radius": "radius.large",
+      "padding": "space.inset.panel",
+      "shadow": "shadow.functional.floating",
+      "motion": "motion.transition.enter"
+    },
+    "modal": {
+      "background": "color.background.neutral.primary",
+      "foreground": "color.foreground.neutral.primary",
+      "border": "color.stroke.neutral.accessible",
+      "radius": "radius.large",
+      "padding": "space.inset.panel",
+      "shadow": "shadow.functional.dialog",
+      "motion": "motion.transition.enter"
+    },
+    "editorial": {
+      "background": "color.background.expressive.violet.solid",
+      "foreground": "color.foreground.expressive.violet.on-solid",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "feedback": {
+      "background": "color.background.feedback.information",
+      "foreground": "color.foreground.feedback.information",
+      "border": "color.stroke.feedback.information",
+      "padding": "space.inset.card",
+      "radius": "radius.medium",
+      "type": "typography.body-sm"
+    },
+    "intelligence": {
+      "background": "color.background.neutral.primary",
+      "foreground": "color.foreground.neutral.primary",
+      "secondaryText": "color.foreground.neutral.secondary",
+      "border": "color.stroke.neutral.accessible",
+      "radius": "radius.large",
+      "padding": "space.inset.card",
+      "gap": "space.gap.related",
+      "type": "typography.body-md",
+      "metadata": "typography.metadata"
+    },
+    "link": {
+      "foreground": "color.foreground.brand.rest",
+      "hover": "color.foreground.brand.hover",
+      "pressed": "color.foreground.brand.pressed",
+      "type": "typography.body-md"
+    },
+    "editorial-cyan-solid": {
+      "background": "color.background.expressive.cyan.solid",
+      "foreground": "color.foreground.expressive.cyan.on-solid",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "editorial-cyan-subtle": {
+      "background": "color.background.expressive.cyan.subtle",
+      "foreground": "color.foreground.expressive.cyan.on-subtle",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "editorial-magenta-solid": {
+      "background": "color.background.expressive.magenta.solid",
+      "foreground": "color.foreground.expressive.magenta.on-solid",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "editorial-magenta-subtle": {
+      "background": "color.background.expressive.magenta.subtle",
+      "foreground": "color.foreground.expressive.magenta.on-subtle",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "editorial-yellow-solid": {
+      "background": "color.background.expressive.yellow.solid",
+      "foreground": "color.foreground.expressive.yellow.on-solid",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "editorial-yellow-subtle": {
+      "background": "color.background.expressive.yellow.subtle",
+      "foreground": "color.foreground.expressive.yellow.on-subtle",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "editorial-orange-solid": {
+      "background": "color.background.expressive.orange.solid",
+      "foreground": "color.foreground.expressive.orange.on-solid",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "editorial-orange-subtle": {
+      "background": "color.background.expressive.orange.subtle",
+      "foreground": "color.foreground.expressive.orange.on-subtle",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "editorial-violet-solid": {
+      "background": "color.background.expressive.violet.solid",
+      "foreground": "color.foreground.expressive.violet.on-solid",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "editorial-violet-subtle": {
+      "background": "color.background.expressive.violet.subtle",
+      "foreground": "color.foreground.expressive.violet.on-subtle",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "editorial-pink-solid": {
+      "background": "color.background.expressive.pink.solid",
+      "foreground": "color.foreground.expressive.pink.on-solid",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "editorial-pink-subtle": {
+      "background": "color.background.expressive.pink.subtle",
+      "foreground": "color.foreground.expressive.pink.on-subtle",
+      "radius": "radius.expressive.sharp",
+      "borderWidth": "stroke.width.expressive",
+      "shadow": "shadow.graphic.signature",
+      "padding": "space.inset.panel",
+      "type": "typography.display-md",
+      "metadata": "typography.metadata",
+      "sketchOffset": "space.sketch.offset"
+    },
+    "feedback-success": {
+      "background": "color.background.feedback.success",
+      "foreground": "color.foreground.feedback.success",
+      "border": "color.stroke.feedback.success",
+      "padding": "space.inset.card",
+      "radius": "radius.medium",
+      "type": "typography.body-sm"
+    },
+    "feedback-danger": {
+      "background": "color.background.feedback.danger",
+      "foreground": "color.foreground.feedback.danger",
+      "border": "color.stroke.feedback.danger",
+      "padding": "space.inset.card",
+      "radius": "radius.medium",
+      "type": "typography.body-sm"
+    },
+    "feedback-warning": {
+      "background": "color.background.feedback.warning",
+      "foreground": "color.foreground.feedback.warning",
+      "border": "color.stroke.feedback.warning",
+      "padding": "space.inset.card",
+      "radius": "radius.medium",
+      "type": "typography.body-sm"
+    },
+    "feedback-information": {
+      "background": "color.background.feedback.information",
+      "foreground": "color.foreground.feedback.information",
+      "border": "color.stroke.feedback.information",
+      "padding": "space.inset.card",
+      "radius": "radius.medium",
+      "type": "typography.body-sm"
+    }
+  }
+}

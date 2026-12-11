@@ -9,4 +9,5 @@
 - [Motion Foundations v0.1](core/motion/README.md): proposta para revisão; movimento funcional e expressivo com política de reduced motion; tokens e integração pendentes.
 - [Iconography Foundations v0.1](core/iconography/README.md): proposta para revisão. Fluent System Icons permanece a referência para ícones funcionais; os 11 vetores autorais são rascunhos editoriais decorativos, não controles nem feedback. Aprovação visual e integração pendentes.
 - [Layout & Responsive v0.1](core/layout/README.md): proposta para revisão. Breakpoints são classes de janela, não dispositivos; grid, receitas e limites de container continuam pendentes de aprovação visual e validação de integração. As fundações anteriores permanecem inalteradas.
+- [Component Foundations v0.1](ui/foundations/README.md): proposta; especificações Core, Expressive e Intelligence, receitas e laboratório. Aprovação visual, validação de integração e implementação pendentes.
 - Os merges dos PRs #2 (Elevation + Motion) e #3 (Iconography) foram autorizados e concluídos; merge não equivale a aprovação visual. Motion e Iconography continuam propostas pendentes de aprovação visual.

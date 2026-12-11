@@ -1,0 +1,30 @@
+﻿id,fluent_react_candidates,native_guidance,implementation,priority
+button,Button + ToggleButton,Button nativo; alvo preferencial 44pt iOS / 48dp Android.,compose-fluent,P0
+icon-button,Button,Botão nativo com descrição; manter área de toque.,compose-fluent,P0
+link,Link,Link ou navegação nativa.,compose-fluent,P0
+text-field,Field + Input,Campo nativo com label e teclado apropriado.,compose-fluent,P0
+textarea,Field + Textarea,Editor multilinha nativo.,compose-fluent,P0
+select,Select + Dropdown + Combobox + Field,Picker nativo ou lista acessível; respeitar opções longas.,compose-fluent,P0
+checkbox,Checkbox,Checkbox nativo ou controle acessível equivalente.,compose-fluent,P0
+radio,RadioGroup + Radio,Grupo de opções nativo.,compose-fluent,P0
+switch,Switch,Switch nativo.,compose-fluent,P0
+tabs,TabList + Tab,Controle segmentado ou navegação acessível.,compose-fluent,P0
+menu,Menu + MenuTrigger + MenuPopover + MenuList + MenuItem,Menu contextual nativo.,compose-fluent,P0
+dialog,Dialog + DialogSurface + Drawer,Sheet/dialog nativo com foco e fechamento previsível.,compose-fluent,P0
+toast,Toast + MessageBar,Banner ou anúncio nativo; duração adequada.,compose-fluent,P0
+card,Card,Contêiner nativo com ordem de leitura.,compose-fluent,P0
+table,Table + DataGrid,Tabela/lista acessível; rótulos de colunas mantidos.,compose-fluent,P1
+navigation,Nav + NavItem + Breadcrumb + Link,Navigation stack/bar nativos.,compose-fluent,P1
+progress,ProgressBar + Spinner,Indicador nativo e texto de status.,compose-fluent,P0
+editorial-card,Card,Contêiner nativo; asset decorativo separado.,compose-fluent,P0
+sticker,custom,Imagem decorativa ou texto nativo.,custom,P0
+sketch-heading,custom,Texto nativo + asset decorativo.,custom,P0
+faisca-state,Button,Imagem ou animação com alternativa estática.,compose-fluent,P0
+prompt-composer,Textarea + Field + Button,Editor nativo e controles de envio.,compose-fluent,P0
+context-tray,Drawer + Button + Checkbox,Lista/folha nativa com seleção.,compose-fluent,P0
+ai-response,Card + Button,Texto nativo selecionável; anúncios de mudanças agregadas.,compose-fluent,P0
+source-reference,Link + Card,Link/lista nativa.,compose-fluent,P0
+agent-run,ProgressBar + MessageBar + Button,Status e controles nativos.,compose-fluent,P0
+action-review,Dialog + Button + MessageBar,Modal/folha nativa; autorização no backend.,compose-fluent,P0
+ai-feedback,Button + Textarea,Controles nativos acessíveis.,compose-fluent,P0
+suggestion-chips,Button,Botões em layout fluido.,compose-fluent,P0
