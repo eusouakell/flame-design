@@ -29,7 +29,7 @@ a{color:inherit}
 .section-head h2{font-family:Anybody,Arial,sans-serif;font-weight:700;font-size:clamp(26px,4vw,36px);margin:0}
 .section-head .count{font-family:"Space Mono",Consolas,monospace;font-size:14px;color:var(--muted)}
 /* cards */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;padding-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:24px;padding-bottom:8px}
 .card{background:var(--surface);border:2px solid var(--ink);box-shadow:var(--shadow-graphic);padding:24px;display:flex;flex-direction:column;gap:12px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
 .card:nth-child(odd){transform:rotate(-.6deg)}
 .card:nth-child(even){transform:rotate(.6deg)}
@@ -67,7 +67,7 @@ footer a{font-family:"Space Mono",Consolas,monospace;font-size:14px;font-weight:
 <main class="wrap">
   <div class="section-head">
     <h2>Laboratórios</h2>
-    <span class="count">6 páginas</span>
+    <span class="count">7 páginas</span>
   </div>
 
   <div class="grid">
@@ -83,7 +83,7 @@ footer a{font-family:"Space Mono",Consolas,monospace;font-size:14px;font-weight:
       <span class="eyebrow">Core / Elevation</span>
       <h3>Depth Lab</h3>
       <p>Sombras funcionais e gráficas, z-index, offsets de colagem e superfícies elevadas nos temas claro, escuro e alto contraste.</p>
-      <span class="meta"><span class="badge proposal">Proposta</span><span class="badge version">v0.1</span></span>
+      <span class="meta"><span class="badge stable">Aprovado criativamente</span><span class="badge version">v0.1</span></span>
       <span class="cta">Abrir lab</span>
     </a>
 
@@ -91,7 +91,7 @@ footer a{font-family:"Space Mono",Consolas,monospace;font-size:14px;font-weight:
       <span class="eyebrow">Core / Motion</span>
       <h3>Motion Lab</h3>
       <p>Receitas de movimento: entrada funcional, pressão, rabisco, sticker, colagem e glitch controlado, com tokens de reduced motion.</p>
-      <span class="meta"><span class="badge proposal">Proposta</span><span class="badge version">v0.1</span></span>
+      <span class="meta"><span class="badge stable">Aprovado criativamente</span><span class="badge version">v0.1</span></span>
       <span class="cta">Abrir lab</span>
     </a>
 
@@ -99,7 +99,7 @@ footer a{font-family:"Space Mono",Consolas,monospace;font-size:14px;font-weight:
       <span class="eyebrow">Core / Iconography</span>
       <h3>Icon Lab</h3>
       <p>Escala nominal de ícones Fluent e os vetores editoriais da marca: spark, marca-texto, seta, círculo e sublinhado.</p>
-      <span class="meta"><span class="badge proposal">Proposta</span><span class="badge version">v0.1</span></span>
+      <span class="meta"><span class="badge stable">Aprovado criativamente</span><span class="badge version">v0.1</span></span>
       <span class="cta">Abrir lab</span>
     </a>
 
@@ -107,7 +107,7 @@ footer a{font-family:"Space Mono",Consolas,monospace;font-size:14px;font-weight:
       <span class="eyebrow">Core / Layout</span>
       <h3>Layout Lab</h3>
       <p>Grid editorial, receitas responsivas e tokens de layout testados em larguras e overflow na prévia.</p>
-      <span class="meta"><span class="badge proposal">Proposta</span><span class="badge version">v0.1</span></span>
+      <span class="meta"><span class="badge stable">Aprovado criativamente</span><span class="badge version">v0.1</span></span>
       <span class="cta">Abrir lab</span>
     </a>
 
@@ -115,13 +115,19 @@ footer a{font-family:"Space Mono",Consolas,monospace;font-size:14px;font-weight:
       <span class="eyebrow">UI / Foundations</span>
       <h3>Component Lab</h3>
       <p>Catálogo Core, Expressive e Intelligence: 29 especificações de componentes com receitas e mapeamentos de plataforma.</p>
-      <span class="meta"><span class="badge proposal">Proposta</span><span class="badge version">v0.1</span></span>
+      <span class="meta"><span class="badge stable">Aprovado criativamente</span><span class="badge version">v0.1</span></span>
+      <span class="cta">Abrir lab</span>
+    </a>
+    <a class="card" href="core/data-visualization/data-lab.html">
+      <span class="eyebrow">Core / Data Visualization</span>
+      <h3>Data Lab</h3><p>Paletas categóricas, sequenciais e divergentes; padrões e rótulos acessíveis.</p>
+      <span class="meta"><span class="badge stable">Aprovado criativamente</span><span class="badge version">v0.1</span></span>
       <span class="cta">Abrir lab</span>
     </a>
   </div>
 
   <div class="note">
-    <strong>Sobre os status:</strong> os laboratórios são páginas autocontidas servidas direto deste repositório. "Proposta" significa documentação, tokens e laboratório prontos para revisão; aprovação visual, validação ponta a ponta e integração de produção seguem pendentes, como registrado no CHANGELOG e em DECISIONS.md.
+    <strong>Sobre os status:</strong> os laboratórios são páginas autocontidas servidas direto deste repositório. Aprovação criativa registrada para todas as entregas disponíveis; validação ponta a ponta e integração de produção seguem pendentes, como registrado no CHANGELOG e em DECISIONS.md.
   </div>
 </main>
 
