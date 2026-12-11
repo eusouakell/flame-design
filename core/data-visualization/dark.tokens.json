@@ -1,0 +1,86 @@
+{
+  "chart": {
+    "surface": {
+      "$type": "color",
+      "$value": "{color.background.neutral.primary}"
+    },
+    "label": {
+      "$type": "color",
+      "$value": "{color.foreground.neutral.primary}"
+    },
+    "axis": {
+      "$type": "color",
+      "$value": "{color.stroke.neutral.accessible}"
+    },
+    "category": {
+      "cherry": {
+        "$type": "color",
+        "$value": "{primitive.color.cherry.120}"
+      },
+      "violet": {
+        "$type": "color",
+        "$value": "{primitive.color.expressive-ramp.violet.120}"
+      },
+      "cyan": {
+        "$type": "color",
+        "$value": "{primitive.color.expressive-ramp.cyan.120}"
+      },
+      "orange": {
+        "$type": "color",
+        "$value": "{primitive.color.expressive-ramp.orange.120}"
+      },
+      "lime": {
+        "$type": "color",
+        "$value": "{primitive.color.lime.120}"
+      },
+      "magenta": {
+        "$type": "color",
+        "$value": "{primitive.color.expressive-ramp.magenta.120}"
+      }
+    },
+    "sequential": {
+      "1": {
+        "$type": "color",
+        "$value": "{primitive.color.expressive-ramp.violet.90}"
+      },
+      "2": {
+        "$type": "color",
+        "$value": "{primitive.color.expressive-ramp.violet.100}"
+      },
+      "3": {
+        "$type": "color",
+        "$value": "{primitive.color.expressive-ramp.violet.120}"
+      },
+      "4": {
+        "$type": "color",
+        "$value": "{primitive.color.expressive-ramp.violet.140}"
+      },
+      "5": {
+        "$type": "color",
+        "$value": "{primitive.color.expressive-ramp.violet.160}"
+      }
+    },
+    "diverging": {
+      "negative-strong": {
+        "$type": "color",
+        "$value": "{primitive.color.cherry.140}"
+      },
+      "negative-weak": {
+        "$type": "color",
+        "$value": "{primitive.color.cherry.110}"
+      },
+      "midpoint": {
+        "$type": "color",
+        "$value": "{primitive.color.neutral.100}"
+      },
+      "positive-weak": {
+        "$type": "color",
+        "$value": "{primitive.color.lime.100}"
+      },
+      "positive-strong": {
+        "$type": "color",
+        "$value": "{primitive.color.lime.140}"
+      }
+    }
+  }
+}
