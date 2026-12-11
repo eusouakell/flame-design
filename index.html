@@ -1,0 +1,132 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flame — Design System da Cereja Flamejante</title>
+<meta name="description" content="Flame: design system da Cereja Flamejante. Laboratórios de tipografia, cor, profundidade, motion, iconografia, layout e componentes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wght@500;700;900&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --page:#F4F4F5; --ink:#18181B; --surface:#FFFFFF; --line:#18181B;
+  --cherry:#B80E35; --cherry-bright:#EA1846; --lime:#D3E25B; --lime-soft:#EAF3AB;
+  --muted:#52525B;
+  --shadow-graphic:4px 4px 0 0 var(--ink);
+  --shadow-graphic-bold:8px 8px 0 0 var(--ink);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+/* hero */
+.hero{padding:72px 0 48px;border-bottom:3px solid var(--ink);position:relative;overflow:hidden}
+.hero .kicker{font-family:"Space Mono",Consolas,monospace;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--cherry);margin:0 0 12px}
+.hero h1{font-family:Anybody,Arial,sans-serif;font-weight:900;font-size:clamp(56px,10vw,120px);line-height:.95;margin:0;letter-spacing:-.02em}
+.hero h1 .flame-dot{color:var(--cherry)}
+.hero .tagline{font-family:Anybody,Arial,sans-serif;font-weight:500;font-size:clamp(18px,3vw,26px);margin:16px 0 8px}
+.hero .sub{color:var(--muted);max-width:56ch;margin:0}
+.hero .sticker{position:absolute;right:24px;top:48px;background:var(--lime);border:2px solid var(--ink);box-shadow:var(--shadow-graphic);padding:10px 16px;font-family:"Space Mono",Consolas,monospace;font-size:13px;transform:rotate(4deg);max-width:220px}
+@media (max-width:720px){.hero .sticker{position:static;display:inline-block;margin-top:24px;transform:rotate(-2deg)}}
+/* section head */
+.section-head{display:flex;align-items:baseline;gap:16px;margin:56px 0 24px;flex-wrap:wrap}
+.section-head h2{font-family:Anybody,Arial,sans-serif;font-weight:700;font-size:clamp(26px,4vw,36px);margin:0}
+.section-head .count{font-family:"Space Mono",Consolas,monospace;font-size:14px;color:var(--muted)}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;padding-bottom:8px}
+.card{background:var(--surface);border:2px solid var(--ink);box-shadow:var(--shadow-graphic);padding:24px;display:flex;flex-direction:column;gap:12px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.card:nth-child(odd){transform:rotate(-.6deg)}
+.card:nth-child(even){transform:rotate(.6deg)}
+.card:hover{transform:rotate(0) translate(-2px,-2px);box-shadow:var(--shadow-graphic-bold)}
+.card:focus-visible{outline:3px solid var(--cherry);outline-offset:3px}
+.card .eyebrow{font-family:"Space Mono",Consolas,monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--cherry)}
+.card h3{font-family:Anybody,Arial,sans-serif;font-weight:700;font-size:22px;margin:0}
+.card p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.card .meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.badge{font-family:"Space Mono",Consolas,monospace;font-size:12px;padding:3px 10px;border:1.5px solid var(--ink)}
+.badge.stable{background:var(--lime)}
+.badge.proposal{background:var(--surface)}
+.badge.version{border-color:var(--muted);color:var(--muted)}
+.card .cta{font-family:Anybody,Arial,sans-serif;font-weight:700;font-size:15px;color:var(--cherry)}
+.card .cta::after{content:" →"}
+/* note */
+.note{margin:48px 0;border:2px dashed var(--muted);padding:20px 24px;color:var(--muted);font-size:15px;max-width:70ch}
+.note strong{color:var(--ink)}
+/* footer */
+footer{margin-top:72px;border-top:3px solid var(--ink);padding:32px 0 56px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer p{margin:0;color:var(--muted);font-size:14px}
+footer a{font-family:"Space Mono",Consolas,monospace;font-size:14px;font-weight:700;color:var(--cherry)}
+@media (prefers-reduced-motion:reduce){.card{transition:none}.card:nth-child(odd),.card:nth-child(even){transform:none}}
+</style></head>
+<body>
+<header class="hero"><div class="wrap">
+  <p class="kicker">Cereja Flamejante · Design System</p>
+  <h1>Flame<span class="flame-dot">.</span></h1>
+  <p class="tagline">Human by nature. Intentional by design.</p>
+  <p class="sub">Creative chaos. Functional precision. Human taste. Base Fluent 2, multiplataforma, AI-native. Esta página reúne os laboratórios vivos de cada fundação do sistema.</p>
+  <div class="sticker">labs navegáveis, direto do repositório</div>
+</div></header>
+
+<main class="wrap">
+  <div class="section-head">
+    <h2>Laboratórios</h2>
+    <span class="count">6 páginas</span>
+  </div>
+
+  <div class="grid">
+    <a class="card" href="core/typography/specimen.html">
+      <span class="eyebrow">Core / Typography</span>
+      <h3>Type Specimen</h3>
+      <p>Escala tipográfica, famílias Anybody, Inter e Space Mono, e os usos semânticos de hero, display, heading, body e code.</p>
+      <span class="meta"><span class="badge stable">Aprovado visualmente</span><span class="badge version">v0.1</span></span>
+      <span class="cta">Abrir specimen</span>
+    </a>
+
+    <a class="card" href="core/elevation/depth-lab.html">
+      <span class="eyebrow">Core / Elevation</span>
+      <h3>Depth Lab</h3>
+      <p>Sombras funcionais e gráficas, z-index, offsets de colagem e superfícies elevadas nos temas claro, escuro e alto contraste.</p>
+      <span class="meta"><span class="badge proposal">Proposta</span><span class="badge version">v0.1</span></span>
+      <span class="cta">Abrir lab</span>
+    </a>
+
+    <a class="card" href="core/motion/motion-lab.html">
+      <span class="eyebrow">Core / Motion</span>
+      <h3>Motion Lab</h3>
+      <p>Receitas de movimento: entrada funcional, pressão, rabisco, sticker, colagem e glitch controlado, com tokens de reduced motion.</p>
+      <span class="meta"><span class="badge proposal">Proposta</span><span class="badge version">v0.1</span></span>
+      <span class="cta">Abrir lab</span>
+    </a>
+
+    <a class="card" href="core/iconography/icon-lab.html">
+      <span class="eyebrow">Core / Iconography</span>
+      <h3>Icon Lab</h3>
+      <p>Escala nominal de ícones Fluent e os vetores editoriais da marca: spark, marca-texto, seta, círculo e sublinhado.</p>
+      <span class="meta"><span class="badge proposal">Proposta</span><span class="badge version">v0.1</span></span>
+      <span class="cta">Abrir lab</span>
+    </a>
+
+    <a class="card" href="core/layout/layout-lab.html">
+      <span class="eyebrow">Core / Layout</span>
+      <h3>Layout Lab</h3>
+      <p>Grid editorial, receitas responsivas e tokens de layout testados em larguras e overflow na prévia.</p>
+      <span class="meta"><span class="badge proposal">Proposta</span><span class="badge version">v0.1</span></span>
+      <span class="cta">Abrir lab</span>
+    </a>
+
+    <a class="card" href="ui/foundations/component-lab.html">
+      <span class="eyebrow">UI / Foundations</span>
+      <h3>Component Lab</h3>
+      <p>Catálogo Core, Expressive e Intelligence: 29 especificações de componentes com receitas e mapeamentos de plataforma.</p>
+      <span class="meta"><span class="badge proposal">Proposta</span><span class="badge version">v0.1</span></span>
+      <span class="cta">Abrir lab</span>
+    </a>
+  </div>
+
+  <div class="note">
+    <strong>Sobre os status:</strong> os laboratórios são páginas autocontidas servidas direto deste repositório. "Proposta" significa documentação, tokens e laboratório prontos para revisão; aprovação visual, validação ponta a ponta e integração de produção seguem pendentes, como registrado no CHANGELOG e em DECISIONS.md.
+  </div>
+</main>
+
+<footer><div class="wrap">
+  <p>Flame é o design system da Cereja Flamejante.</p>
+  <a href="https://github.com/eusouakell/flame-design">github.com/eusouakell/flame-design</a>
+</div></footer>
+</body></html>
