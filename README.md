@@ -15,6 +15,7 @@ Base Fluent 2, multiplataforma, AI-native.
 - [Layout Lab](https://eusouakell.github.io/flame-design/core/layout/layout-lab.html)
 - [Component Lab](https://eusouakell.github.io/flame-design/ui/foundations/component-lab.html)
 - [Data Lab](https://eusouakell.github.io/flame-design/core/data-visualization/data-lab.html)
+- [Playground Lab](https://eusouakell.github.io/flame-design/playground/playground-lab.html)
 
 | Entregável | Versão | Status |
 |---|---|---|
@@ -29,10 +30,10 @@ Base Fluent 2, multiplataforma, AI-native.
 | [Component Foundations](https://eusouakell.github.io/flame-design/ui/foundations/component-lab.html) · [docs](ui/foundations/README.md) | 0.1 | Aprovado criativamente; integração e testes pendentes |
 | Shape & Stroke | 0.1 | Aprovado criativamente; pacote não localizado no caminho esperado |
 | [Data Visualization](core/data-visualization/README.md) | 0.1 | Aprovado criativamente; testes pendentes |
-| Flame Playground | 0.1 | Arquitetura criativa aprovada; assets em desenvolvimento |
+| [Flame Playground](playground/README.md) | 0.3 | Estudos e laboratório aprovados criativamente; integração final pendente |
 | Flame Context | inicial | Arquitetura AI-native aprovada; documentos iniciais aprovados |
 
-Os sete labs disponíveis e o brandbook estão publicados no [GitHub Pages](https://eusouakell.github.io/flame-design/). Color Foundations e Spacing & Density ainda não têm um lab HTML publicado.
+Os oito labs disponíveis e o brandbook estão publicados no [GitHub Pages](https://eusouakell.github.io/flame-design/). Color Foundations e Spacing & Density ainda não têm um lab HTML publicado.
 
 Os arquivos de cor e tipografia preservam as versões originais, inclusive suas notas de status de lançamento; a tabela acima e DECISIONS.md registram as aprovações posteriores.
 Core contém os pacotes por categoria, incluindo seus adaptadores e mapeamentos originais. Não há build unificado nesta versão.
