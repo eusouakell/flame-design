@@ -12,3 +12,5 @@
 - PRs #2 (Elevation + Motion) e #3 (Iconography) mergeados após OK operacional; status de proposta permanece até aprovação visual explícita.
 
 - Aprovação criativa consolidada de todas as entregas até Playground (arquitetura). Data Visualization aprovado integrado, índice Pages atualizado; testes e implementação pendentes.
+
+- Playground v0.3: estudos aprovados, 98 SVGs extraídos da prévia aprovada, registro reconstruído, documentação e link no índice Pages. Aprovação não implica acabamento artístico final ou validação de produção.

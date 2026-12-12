@@ -1,0 +1,2 @@
+# Playground v0.3 — aprovação criativa registrada
+98 estudos preservados. 16 stickers, 12 letterings e 3 sublinhados revisados. Canvas ampliado, margem nominal preferencial 24 horizontal e 16 vertical, gestos duplos com espessura variável. Brandbook pp. 4, 9, 10, 12. Grid oficial reproduzido offline, com snapshots semânticos parciais; integração deve importar CSS original. Shape & Stroke não localizado no repositório. Lettering ainda tipográfico, demais famílias mantidas como estudos; não é aprovação artística final. Sem datasets externos.
