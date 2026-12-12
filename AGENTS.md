@@ -6,3 +6,5 @@
 - Separe fatos, propostas e decisões aprovadas. Cite testes realmente executados e pendências; não alegue certificação WCAG por contraste isolado.
 - Para alterações, descreva intenção, alternativas, arquivos afetados, riscos, validação e migração em pull request.
 - Não publique assets de referência sem verificar direitos; não inclua credenciais ou fontes sem licença.
+
+- Foundations first. Expression second. Antes de publicar, conferir os seis princípios do Brandbook, tokens semânticos, layout aprovado, margens internas, legibilidade e ausência de overflow acidental. Registrar exceções e testes não executados; não usar clipping para mascarar falhas.
