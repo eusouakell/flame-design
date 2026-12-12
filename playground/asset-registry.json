@@ -1,0 +1,791 @@
+{
+  "version": "0.3",
+  "status": "approved-creative-studies",
+  "provenance": "Reconstituído do laboratório v0.3 aprovado; estudos vetoriais gerados para Flame; sem datasets externos.",
+  "assets": [
+    {
+      "id": "sketch/underline-1",
+      "family": "sketch",
+      "path": "sketch/underline-1.svg",
+      "description": "underline",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/underline-2",
+      "family": "sketch",
+      "path": "sketch/underline-2.svg",
+      "description": "underline",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/underline-3",
+      "family": "sketch",
+      "path": "sketch/underline-3.svg",
+      "description": "underline",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/circle-1",
+      "family": "sketch",
+      "path": "sketch/circle-1.svg",
+      "description": "circle",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/circle-2",
+      "family": "sketch",
+      "path": "sketch/circle-2.svg",
+      "description": "circle",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/circle-3",
+      "family": "sketch",
+      "path": "sketch/circle-3.svg",
+      "description": "circle",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/arrow-1",
+      "family": "sketch",
+      "path": "sketch/arrow-1.svg",
+      "description": "arrow",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/arrow-2",
+      "family": "sketch",
+      "path": "sketch/arrow-2.svg",
+      "description": "arrow",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/arrow-3",
+      "family": "sketch",
+      "path": "sketch/arrow-3.svg",
+      "description": "arrow",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/bracket-1",
+      "family": "sketch",
+      "path": "sketch/bracket-1.svg",
+      "description": "bracket",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/bracket-2",
+      "family": "sketch",
+      "path": "sketch/bracket-2.svg",
+      "description": "bracket",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/bracket-3",
+      "family": "sketch",
+      "path": "sketch/bracket-3.svg",
+      "description": "bracket",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/strike-1",
+      "family": "sketch",
+      "path": "sketch/strike-1.svg",
+      "description": "strike",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/strike-2",
+      "family": "sketch",
+      "path": "sketch/strike-2.svg",
+      "description": "strike",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/strike-3",
+      "family": "sketch",
+      "path": "sketch/strike-3.svg",
+      "description": "strike",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/spark-1",
+      "family": "sketch",
+      "path": "sketch/spark-1.svg",
+      "description": "spark",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/spark-2",
+      "family": "sketch",
+      "path": "sketch/spark-2.svg",
+      "description": "spark",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/spark-3",
+      "family": "sketch",
+      "path": "sketch/spark-3.svg",
+      "description": "spark",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/scribble-1",
+      "family": "sketch",
+      "path": "sketch/scribble-1.svg",
+      "description": "scribble",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/scribble-2",
+      "family": "sketch",
+      "path": "sketch/scribble-2.svg",
+      "description": "scribble",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/scribble-3",
+      "family": "sketch",
+      "path": "sketch/scribble-3.svg",
+      "description": "scribble",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/annotation-1",
+      "family": "sketch",
+      "path": "sketch/annotation-1.svg",
+      "description": "annotation",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/annotation-2",
+      "family": "sketch",
+      "path": "sketch/annotation-2.svg",
+      "description": "annotation",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "sketch/annotation-3",
+      "family": "sketch",
+      "path": "sketch/annotation-3.svg",
+      "description": "annotation",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-01",
+      "family": "stickers",
+      "path": "stickers/stamp-01.svg",
+      "description": "WHAT IF?",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-02",
+      "family": "stickers",
+      "path": "stickers/stamp-02.svg",
+      "description": "STAY CURIOUS",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-03",
+      "family": "stickers",
+      "path": "stickers/stamp-03.svg",
+      "description": "HUMAN BY NATURE",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-04",
+      "family": "stickers",
+      "path": "stickers/stamp-04.svg",
+      "description": "HUMAN TASTE",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-05",
+      "family": "stickers",
+      "path": "stickers/stamp-05.svg",
+      "description": "MORE CONTEXT",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-06",
+      "family": "stickers",
+      "path": "stickers/stamp-06.svg",
+      "description": "LESS HYPE",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-07",
+      "family": "stickers",
+      "path": "stickers/stamp-07.svg",
+      "description": "THINK AGAIN",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-08",
+      "family": "stickers",
+      "path": "stickers/stamp-08.svg",
+      "description": "CONNECT THE DOTS",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-09",
+      "family": "stickers",
+      "path": "stickers/stamp-09.svg",
+      "description": "REMIX IT",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-10",
+      "family": "stickers",
+      "path": "stickers/stamp-10.svg",
+      "description": "BREAK THE GRID",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-11",
+      "family": "stickers",
+      "path": "stickers/stamp-11.svg",
+      "description": "INTENTIONAL BY DESIGN",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-12",
+      "family": "stickers",
+      "path": "stickers/stamp-12.svg",
+      "description": "PERFECTLY IMPERFECT",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-13",
+      "family": "stickers",
+      "path": "stickers/stamp-13.svg",
+      "description": "QUESTION EVERYTHING",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-14",
+      "family": "stickers",
+      "path": "stickers/stamp-14.svg",
+      "description": "NOT JUST ANOTHER AI",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-15",
+      "family": "stickers",
+      "path": "stickers/stamp-15.svg",
+      "description": "FLAME.",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "stickers/stamp-16",
+      "family": "stickers",
+      "path": "stickers/stamp-16.svg",
+      "description": "CEREJA FLAMEJANTE",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "patterns/halftone-1",
+      "family": "patterns",
+      "path": "patterns/halftone-1.svg",
+      "description": "Padrão decorativo; barcode não é código legível por máquina",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "patterns/halftone-2",
+      "family": "patterns",
+      "path": "patterns/halftone-2.svg",
+      "description": "Padrão decorativo; barcode não é código legível por máquina",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "patterns/halftone-3",
+      "family": "patterns",
+      "path": "patterns/halftone-3.svg",
+      "description": "Padrão decorativo; barcode não é código legível por máquina",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "patterns/checker-1",
+      "family": "patterns",
+      "path": "patterns/checker-1.svg",
+      "description": "Padrão decorativo; barcode não é código legível por máquina",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "patterns/checker-2",
+      "family": "patterns",
+      "path": "patterns/checker-2.svg",
+      "description": "Padrão decorativo; barcode não é código legível por máquina",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "patterns/checker-3",
+      "family": "patterns",
+      "path": "patterns/checker-3.svg",
+      "description": "Padrão decorativo; barcode não é código legível por máquina",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "patterns/hatch-1",
+      "family": "patterns",
+      "path": "patterns/hatch-1.svg",
+      "description": "Padrão decorativo; barcode não é código legível por máquina",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "patterns/hatch-2",
+      "family": "patterns",
+      "path": "patterns/hatch-2.svg",
+      "description": "Padrão decorativo; barcode não é código legível por máquina",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "patterns/hatch-3",
+      "family": "patterns",
+      "path": "patterns/hatch-3.svg",
+      "description": "Padrão decorativo; barcode não é código legível por máquina",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "patterns/barcode-1",
+      "family": "patterns",
+      "path": "patterns/barcode-1.svg",
+      "description": "Padrão decorativo; barcode não é código legível por máquina",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "patterns/barcode-2",
+      "family": "patterns",
+      "path": "patterns/barcode-2.svg",
+      "description": "Padrão decorativo; barcode não é código legível por máquina",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "patterns/barcode-3",
+      "family": "patterns",
+      "path": "patterns/barcode-3.svg",
+      "description": "Padrão decorativo; barcode não é código legível por máquina",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "textures/grain-1",
+      "family": "textures",
+      "path": "textures/grain-1.svg",
+      "description": "Grão vetorial procedural, não textura fotográfica",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "textures/grain-2",
+      "family": "textures",
+      "path": "textures/grain-2.svg",
+      "description": "Grão vetorial procedural, não textura fotográfica",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "textures/grain-3",
+      "family": "textures",
+      "path": "textures/grain-3.svg",
+      "description": "Grão vetorial procedural, não textura fotográfica",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "textures/grain-4",
+      "family": "textures",
+      "path": "textures/grain-4.svg",
+      "description": "Grão vetorial procedural, não textura fotográfica",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "textures/grain-5",
+      "family": "textures",
+      "path": "textures/grain-5.svg",
+      "description": "Grão vetorial procedural, não textura fotográfica",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "textures/grain-6",
+      "family": "textures",
+      "path": "textures/grain-6.svg",
+      "description": "Grão vetorial procedural, não textura fotográfica",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "textures/grain-7",
+      "family": "textures",
+      "path": "textures/grain-7.svg",
+      "description": "Grão vetorial procedural, não textura fotográfica",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "textures/grain-8",
+      "family": "textures",
+      "path": "textures/grain-8.svg",
+      "description": "Grão vetorial procedural, não textura fotográfica",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "glitch/signal-1",
+      "family": "glitch",
+      "path": "glitch/signal-1.svg",
+      "description": "Interferência estática; sem flashes",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "glitch/signal-2",
+      "family": "glitch",
+      "path": "glitch/signal-2.svg",
+      "description": "Interferência estática; sem flashes",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "glitch/signal-3",
+      "family": "glitch",
+      "path": "glitch/signal-3.svg",
+      "description": "Interferência estática; sem flashes",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "glitch/signal-4",
+      "family": "glitch",
+      "path": "glitch/signal-4.svg",
+      "description": "Interferência estática; sem flashes",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "glitch/signal-5",
+      "family": "glitch",
+      "path": "glitch/signal-5.svg",
+      "description": "Interferência estática; sem flashes",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "glitch/signal-6",
+      "family": "glitch",
+      "path": "glitch/signal-6.svg",
+      "description": "Interferência estática; sem flashes",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "glitch/signal-7",
+      "family": "glitch",
+      "path": "glitch/signal-7.svg",
+      "description": "Interferência estática; sem flashes",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "glitch/signal-8",
+      "family": "glitch",
+      "path": "glitch/signal-8.svg",
+      "description": "Interferência estática; sem flashes",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "collage/cut-01",
+      "family": "collage",
+      "path": "collage/cut-01.svg",
+      "description": "Recorte vetorial para sobreposição",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "collage/cut-02",
+      "family": "collage",
+      "path": "collage/cut-02.svg",
+      "description": "Recorte vetorial para sobreposição",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "collage/cut-03",
+      "family": "collage",
+      "path": "collage/cut-03.svg",
+      "description": "Recorte vetorial para sobreposição",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "collage/cut-04",
+      "family": "collage",
+      "path": "collage/cut-04.svg",
+      "description": "Recorte vetorial para sobreposição",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "collage/cut-05",
+      "family": "collage",
+      "path": "collage/cut-05.svg",
+      "description": "Recorte vetorial para sobreposição",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "collage/cut-06",
+      "family": "collage",
+      "path": "collage/cut-06.svg",
+      "description": "Recorte vetorial para sobreposição",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "collage/cut-07",
+      "family": "collage",
+      "path": "collage/cut-07.svg",
+      "description": "Recorte vetorial para sobreposição",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "collage/cut-08",
+      "family": "collage",
+      "path": "collage/cut-08.svg",
+      "description": "Recorte vetorial para sobreposição",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "collage/cut-09",
+      "family": "collage",
+      "path": "collage/cut-09.svg",
+      "description": "Recorte vetorial para sobreposição",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "collage/cut-10",
+      "family": "collage",
+      "path": "collage/cut-10.svg",
+      "description": "Recorte vetorial para sobreposição",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "collage/cut-11",
+      "family": "collage",
+      "path": "collage/cut-11.svg",
+      "description": "Recorte vetorial para sobreposição",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "collage/cut-12",
+      "family": "collage",
+      "path": "collage/cut-12.svg",
+      "description": "Recorte vetorial para sobreposição",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "lettering/type-study-01",
+      "family": "lettering",
+      "path": "lettering/type-study-01.svg",
+      "description": "Estudo tipográfico; lettering manual ainda pendente",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "lettering/type-study-02",
+      "family": "lettering",
+      "path": "lettering/type-study-02.svg",
+      "description": "Estudo tipográfico; lettering manual ainda pendente",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "lettering/type-study-03",
+      "family": "lettering",
+      "path": "lettering/type-study-03.svg",
+      "description": "Estudo tipográfico; lettering manual ainda pendente",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "lettering/type-study-04",
+      "family": "lettering",
+      "path": "lettering/type-study-04.svg",
+      "description": "Estudo tipográfico; lettering manual ainda pendente",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "lettering/type-study-05",
+      "family": "lettering",
+      "path": "lettering/type-study-05.svg",
+      "description": "Estudo tipográfico; lettering manual ainda pendente",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "lettering/type-study-06",
+      "family": "lettering",
+      "path": "lettering/type-study-06.svg",
+      "description": "Estudo tipográfico; lettering manual ainda pendente",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "lettering/type-study-07",
+      "family": "lettering",
+      "path": "lettering/type-study-07.svg",
+      "description": "Estudo tipográfico; lettering manual ainda pendente",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "lettering/type-study-08",
+      "family": "lettering",
+      "path": "lettering/type-study-08.svg",
+      "description": "Estudo tipográfico; lettering manual ainda pendente",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "lettering/type-study-09",
+      "family": "lettering",
+      "path": "lettering/type-study-09.svg",
+      "description": "Estudo tipográfico; lettering manual ainda pendente",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "lettering/type-study-10",
+      "family": "lettering",
+      "path": "lettering/type-study-10.svg",
+      "description": "Estudo tipográfico; lettering manual ainda pendente",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "lettering/type-study-11",
+      "family": "lettering",
+      "path": "lettering/type-study-11.svg",
+      "description": "Estudo tipográfico; lettering manual ainda pendente",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "lettering/type-study-12",
+      "family": "lettering",
+      "path": "lettering/type-study-12.svg",
+      "description": "Estudo tipográfico; lettering manual ainda pendente",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "compositions/human-machine",
+      "family": "compositions",
+      "path": "compositions/human-machine.svg",
+      "description": "Wireframe editorial; bloco escuro é placeholder de foto",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "compositions/cultural-remix",
+      "family": "compositions",
+      "path": "compositions/cultural-remix.svg",
+      "description": "Wireframe editorial; bloco escuro é placeholder de foto",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "compositions/signal-detected",
+      "family": "compositions",
+      "path": "compositions/signal-detected.svg",
+      "description": "Wireframe editorial; bloco escuro é placeholder de foto",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "compositions/creative-chaos",
+      "family": "compositions",
+      "path": "compositions/creative-chaos.svg",
+      "description": "Wireframe editorial; bloco escuro é placeholder de foto",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "compositions/context-layers",
+      "family": "compositions",
+      "path": "compositions/context-layers.svg",
+      "description": "Wireframe editorial; bloco escuro é placeholder de foto",
+      "format": "svg",
+      "status": "approved-study"
+    },
+    {
+      "id": "compositions/human-touch",
+      "family": "compositions",
+      "path": "compositions/human-touch.svg",
+      "description": "Wireframe editorial; bloco escuro é placeholder de foto",
+      "format": "svg",
+      "status": "approved-study"
+    }
+  ]
+}
