@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faísca Library v0.1 · Flame Design</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --surface: #fff;
+      --text: #18181b;
+      --accent: #b80e35;
+      --line: #71717a;
+    }
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --surface: #18181b;
+      --text: #fff;
+      --accent: #d3e25b;
+      --line: #a1a1aa;
+    }
+    [data-theme="high-contrast"] {
+      color-scheme: dark;
+      --surface: #000;
+      --text: #fff;
+      --accent: #fff;
+      --line: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--surface);
+      font: 1rem/1.55 Inter, "Segoe UI", sans-serif;
+    }
+    main { max-width: 1280px; margin: auto; padding: clamp(16px, 4vw, 48px); }
+    header { border-block-end: 4px solid var(--accent); padding-block-end: 1.5rem; }
+    h1, h2 { font-family: Anybody, Inter, sans-serif; line-height: 1.1; }
+    h1 { font-size: clamp(2.4rem, 8vw, 5.5rem); margin: .2em 0; }
+    h2 { font-size: 1.65rem; margin: 0 0 .6rem; }
+    p { max-width: 68ch; }
+    .meta { font-family: "Space Mono", monospace; }
+    .scenes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+      gap: 1rem;
+      margin-block: 1.5rem;
+    }
+    article { min-width: 0; border: 1px solid var(--line); padding: 1rem; }
+    .pose { display: block; width: min(100%, 11rem); height: auto; margin: 0 0 1rem; }
+    .quiet { width: min(100%, 5rem); }
+    select, summary { min-height: 2.75rem; }
+    select { max-width: 100%; font: inherit; padding: .4rem; }
+    summary { align-content: center; cursor: pointer; text-decoration: underline; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .accent { text-decoration: underline wavy var(--accent); text-underline-offset: .22em; }
+    [data-theme="high-contrast"] .pose { display: none; }
+    @media (forced-colors: active) {
+      .pose { display: none; }
+      :focus-visible { outline-color: Highlight; }
+    }
+  
+.faisca {
+  display: block;
+  width: min(100%, 13rem);
+  aspect-ratio: 724 / 724;
+  background: url('assets/faisca.png') no-repeat 0 center / 300% 100%;
+}
+.faisca--confusa { background-position-x: 50%; }
+.faisca--digitando { background-position-x: 100%; }
+@media (forced-colors: active) { .faisca { display: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="meta">Flame Design · v0.1</p>
+    <h1>Faísca Library</h1>
+    <p>Três cenas de pesquisa. Estudo em caneta, lápis de cor e giz para web. Os dados das cenas são fictícios.</p>
+    <label for="theme">Tema</label>
+    <select id="theme">
+      <option value="light">Light</option>
+      <option value="dark">Dark</option>
+      <option value="high-contrast">High Contrast simulado</option>
+    </select>
+  </header>
+  <section class="scenes" aria-label="Cenas da Faísca">
+    <article>
+      <span class="pose faisca faisca--surpresa" aria-hidden="true"></span>
+      <h2>Surpresa</h2>
+      <p>Dois sinais citam a <span class="accent">mesma fonte</span>.</p>
+      <details>
+        <summary>Ver fontes da demonstração</summary>
+        <p>Os sinais “Resumo com citações” e “Histórico de evidências” remetem ao mesmo registro fictício, “Notas de pesquisa sobre rastreabilidade”.</p>
+      </details>
+    </article>
+    <article>
+      <span class="pose faisca faisca--confusa" aria-hidden="true"></span>
+      <h2>Confusa</h2>
+      <p><label for="period">Qual período você quer analisar?</label></p>
+      <select id="period">
+        <option value="">Selecione um período</option>
+        <option>Últimos 30 dias</option>
+        <option>Últimos 90 dias</option>
+      </select>
+      <p id="period-note" role="status"></p>
+    </article>
+    <article>
+      <span class="pose faisca faisca--digitando" aria-hidden="true"></span>
+      <h2>Digitando</h2>
+      <p class="meta">Exemplo de processamento</p>
+      <p>Analisando as fontes selecionadas…</p>
+    </article>
+  </section>
+</main>
+<script>
+  const theme = document.querySelector('#theme');
+  document.documentElement.dataset.theme = theme.value;
+  theme.addEventListener('change', () => {
+    document.documentElement.dataset.theme = theme.value;
+  });
+
+  const period = document.querySelector('#period');
+  const periodNote = document.querySelector('#period-note');
+  period.addEventListener('change', () => {
+    periodNote.textContent = period.value ? `Período selecionado: ${period.value}.` : '';
+  });
+</script>
+</body>
+</html>

@@ -14,3 +14,4 @@
 - Aprovação criativa consolidada de todas as entregas até Playground (arquitetura). Data Visualization aprovado integrado, índice Pages atualizado; testes e implementação pendentes.
 
 - Playground v0.3: estudos aprovados, 98 SVGs extraídos da prévia aprovada, registro reconstruído, documentação e link no índice Pages. Aprovação não implica acabamento artístico final ou validação de produção.
+- Faísca Library v0.1: três poses aprovadas, arte transparente com CSS reutilizável e laboratório web.
