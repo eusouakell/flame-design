@@ -1,0 +1,9 @@
+.faisca {
+  display: block;
+  width: min(100%, 13rem);
+  aspect-ratio: 724 / 724;
+  background: url('assets/faisca.png') no-repeat 0 center / 300% 100%;
+}
+.faisca--confusa { background-position-x: 50%; }
+.faisca--digitando { background-position-x: 100%; }
+@media (forced-colors: active) { .faisca { display: none; } }
