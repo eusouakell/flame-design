@@ -20,3 +20,5 @@
 ## 2026-12-19 — Expressão editorial (experimento V14)
 - Documentadas as decisões de aplicação na landing: valor antes da quantidade, gesto autoral, repertório humano e IA contextual, revisão de dados, colagem isolada e movimento de card sem mover o alvo.
 - Adicionado laboratório de comparação A/B/C. Divergência entre portal e repositório registrada; nenhuma família ou token canônico substituído. Avaliação visual e responsiva segue em validação.
+
+- Segunda rodada experimental: evidências, score inicial, Rock Salt pontual em grafite, anti-pattern de molduras redundantes e comparação D/E/F. Nenhuma alteração de tokens canônicos.

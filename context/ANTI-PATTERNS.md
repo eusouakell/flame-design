@@ -5,3 +5,5 @@
 - Rabiscos desconectados do conteúdo; fontes display em controles e texto longo.
 - Compactar áreas de toque para caber conteúdo; mudar o foco nativo por decoração.
 - Inventar valores ou aprovações, ou misturar temas/densidades.
+
+- Quadro dentro de quadro sem função semântica: molduras empilhadas, card em card e superfícies que prometem interação inexistente. Usar hierarquia, respiro e separação necessárias; contornos funcionais de campos, foco e nós de diagrama não são enfeite.

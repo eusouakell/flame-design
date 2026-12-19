@@ -22,3 +22,23 @@ Card estático não promete clique. Card com destino único pode ser um link rea
 Teste controlado: mesma copy, medida e ordem das ações; examinar título, parágrafo, diagnóstico e card. Pesos acordados: legibilidade/acessibilidade 30%, identidade 25%, hierarquia 20%, responsividade 15%, desempenho 10%. AA é gate mínimo; AAA é objetivo para contraste quando viável, não certificação. Identidade e hierarquia julgadas por avaliação especializada; evidência de usuário real requer testes com pessoas. Peso de arquivos não é benchmark de Core Web Vitals. Registrar resultados, falhas, fontes realmente carregadas e limitações antes de alterar os tokens.
 
 [Laboratório comparativo](../playground/editorial-typography-lab.html) · [Specimen atual](../core/typography/specimen.html) · [Motion Foundations](../core/motion/README.md) · [Gate de qualidade](EXPERIENCE-QUALITY.md).
+
+## Primeira rodada — resultado provisório (19 dez 2026)
+
+Avaliação autoral/técnica, não teste com usuários. As três amostras foram observadas no navegador, sem overflow a 320, 390 e 441 px de largura de container (não viewport mobile). O título B ocupou 140 px a 320 px; A/C, 114 px. A 390 px: B 126 px; A/C 138 px. Controle de movimento reduzido confirmou transição de 0s; card B com teclado manteve 338 × 134 px, sombra 5→6 px e foco visível. Verificação de fonte por aparência e família CSS; FontFaceSet não pôde ser enumerado. Contrastes medidos: tinta/lima 12,49:1, cereja escura/lima 5,90:1, tinta/branco 17,72:1, cereja escura/branco 8,37:1. Nenhuma certificação WCAG; leitores de tela, zoom 200/400%, viewport real e LP completa ainda requerem teste.
+
+| Critério | Peso | A | B | C |
+|---|---:|---:|---:|---:|
+| Legibilidade e acessibilidade | 30 | 23 | 28 | 24 |
+| Identidade | 25 | 21 | 24 | 23 |
+| Hierarquia | 20 | 16 | 19 | 17 |
+| Responsividade | 15 | 14 | 13 | 14 |
+| Desempenho (proxy) | 10 | 9 | 8 | 7 |
+| Total | 100 | 83 | 92 | 85 |
+
+Racional: B expressa melhor o contraste e a rebeldia da referência da Kell, sem enfraquecer “improviso” com letra fina; ocupa mais linhas no container menor. A é editorial, mas gesto cursivo reduz leitura; C é mais forte porém o contraste de pesos faz a palavra principal perder força. Peso bruto de conjunto WOFF local (não transferências medidas): A 236 KiB, B 274 KiB, C 318 KiB. Fontes hospedadas e subsetting mudam o peso real.
+
+B é controle da próxima rodada, não escolha final. A responsável explicitou que todas as propostas podem ser refutadas. Avaliar D (Anybody + Nunito Sans), E (Bricolage Grotesque + Inter), F (Fraunces + Inter) com a mesma copy, sem letra manuscrita no título; Rock Salt pontual, apenas uma palavra em grafite/caneta, como comentário próximo do conteúdo. Metadados em mono apenas se forem metadados. Não instituir estas famílias como tokens aprovados.
+
+### Refinamento da expressão
+Rejeitar quadro dentro de quadro quando só duplica moldura. Usar um plano de composição, separação espacial, títulos, linhas e contraste; contornos de campos e nós de diagrama têm função e podem permanecer. No exemplo da landing: superfície branca única, contraplaca colorida externa, interior sem outro card. Rock Salt em uma única palavra existente (“Exemplo”), funcionalmente próxima da demonstração, na tinta/grafite. Evitar aplicar em frase inteira, CTA, rótulo ou texto essencial. Não acrescentar palavras decorativas só para usar a fonte.
