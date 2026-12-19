@@ -26,3 +26,8 @@ Prefira uma composição clara e um gesto autoral forte a muitas decorações co
 ## Qualidade da experiência
 
 Aplique o [gate de qualidade de experiência](EXPERIENCE-QUALITY.md) a conteúdo, hierarquia, continuidade, motion e controle humano. Clareza e consequência real da ação precedem ornamento; a escolha de Clean/Spark/Wild não muda o comportamento. O guia complementa as fundações e os critérios acima.
+
+
+## Intervenções manuscritas (estudo de aplicação na consultoria)
+- Rock Salt: palavra única e pontual, com cor de tinta/grafite, próxima do conteúdo indicado. Não converter frases, títulos essenciais ou controles em manuscrito. O uso editorial do portal anterior permanece documentado como contexto histórico, não como licença para repetir a fonte em toda tela.
+- Quadro dentro de quadro sem necessidade é ruído; preferir um gesto visual forte, superfície plana e contornos que indiquem funcionalidade.

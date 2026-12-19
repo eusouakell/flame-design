@@ -27,3 +27,5 @@ Todas as entregas apresentadas até Creative Foundations do Playground foram apr
 ## 2026-12-19 — Comparação tipográfica na landing (em validação)
 - Decisão da responsável: testar as configurações do portal v2 e deste repositório, incluindo alternativa híbrida, com score; não escolher pela preferência do implementador.
 - O experimento não altera a aprovação anterior nem implica aprovação da V14 para produção. Critérios e escopo: [Expressão editorial](context/EDITORIAL-EXPRESSION.md).
+
+- Após a primeira rodada, B recebeu 92/100 no score preliminar (A 83; C 85) e segue como controle. A responsável abriu a possibilidade de refutar todas as combinações. Nova rodada D/E/F; sem escolha definitiva. Rock Salt pontual em palavra única; evitar quadro dentro de quadro sem função. Evidências e limites: [Expressão editorial](context/EDITORIAL-EXPRESSION.md).
