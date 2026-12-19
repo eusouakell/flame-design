@@ -22,3 +22,5 @@
 - Adicionado laboratório de comparação A/B/C. Divergência entre portal e repositório registrada; nenhuma família ou token canônico substituído. Avaliação visual e responsiva segue em validação.
 
 - Segunda rodada experimental: evidências, score inicial, Rock Salt pontual em grafite, anti-pattern de molduras redundantes e comparação D/E/F. Nenhuma alteração de tokens canônicos.
+
+- Score da segunda rodada, medições de container, finalistas E/D e exemplos de sketches originais aplicados à linguagem zine. Sem mudança de tokens ou produção.

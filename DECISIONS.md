@@ -29,3 +29,5 @@ Todas as entregas apresentadas até Creative Foundations do Playground foram apr
 - O experimento não altera a aprovação anterior nem implica aprovação da V14 para produção. Critérios e escopo: [Expressão editorial](context/EDITORIAL-EXPRESSION.md).
 
 - Após a primeira rodada, B recebeu 92/100 no score preliminar (A 83; C 85) e segue como controle. A responsável abriu a possibilidade de refutar todas as combinações. Nova rodada D/E/F; sem escolha definitiva. Rock Salt pontual em palavra única; evitar quadro dentro de quadro sem função. Evidências e limites: [Expressão editorial](context/EDITORIAL-EXPRESSION.md).
+
+- Segunda rodada observada: E (94) e D (93) finalistas, F (91). Em 320 px, E/F ocuparam 105 px no título contra 140 px em D/B. Diferença de score entre finalistas não é aprovação. Linguagem de zine e croquis originais como área visual, sem comprometer controles, passou a orientar aplicação experimental. V14 permanece prévia.
