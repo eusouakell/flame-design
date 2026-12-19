@@ -15,3 +15,8 @@
 
 - Playground v0.3: estudos aprovados, 98 SVGs extraídos da prévia aprovada, registro reconstruído, documentação e link no índice Pages. Aprovação não implica acabamento artístico final ou validação de produção.
 - Faísca Library v0.1: três poses aprovadas, arte transparente com CSS reutilizável e laboratório web.
+
+
+## 2026-12-19 — Expressão editorial (experimento V14)
+- Documentadas as decisões de aplicação na landing: valor antes da quantidade, gesto autoral, repertório humano e IA contextual, revisão de dados, colagem isolada e movimento de card sem mover o alvo.
+- Adicionado laboratório de comparação A/B/C. Divergência entre portal e repositório registrada; nenhuma família ou token canônico substituído. Avaliação visual e responsiva segue em validação.
