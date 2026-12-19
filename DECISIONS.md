@@ -22,3 +22,8 @@ Todas as entregas apresentadas até Creative Foundations do Playground foram apr
 ## Flame Context — qualidade da experiência — 2026-12-18
 
 - Direção criativa autorizou incorporar critérios de content design, continuidade, motion e interação humano–IA inspirados em Intuit Content Design, Atlassian Rovo UI e GitLab Pajamas. Ver [context/EXPERIENCE-QUALITY.md](context/EXPERIENCE-QUALITY.md). Extensão documental às fundações e ao fluxo de revisão por agentes; não altera tokens, identidade, receitas ou contratos de componentes aprovados. Validação em produtos e migração de fluxos existentes permanecem pendentes.
+
+
+## 2026-12-19 — Comparação tipográfica na landing (em validação)
+- Decisão da responsável: testar as configurações do portal v2 e deste repositório, incluindo alternativa híbrida, com score; não escolher pela preferência do implementador.
+- O experimento não altera a aprovação anterior nem implica aprovação da V14 para produção. Critérios e escopo: [Expressão editorial](context/EDITORIAL-EXPRESSION.md).

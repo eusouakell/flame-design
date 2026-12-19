@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Flame · Laboratório de tipografia e movimento</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alice&family=Anybody:wdth,wght@50..150,100..900&family=Inter:wght@400;600;700;800&family=Licorice&family=Nunito+Sans:wght@400;700;800&family=Rock+Salt&family=Space+Mono&display=swap">
+<style>
+*{box-sizing:border-box} :root{--ink:#18181b;--paper:#fff;--lime:#D3E25B;--cherry:#9C0C30;--line:#52525b;--motion:150ms;--ease:cubic-bezier(.33,0,.67,1);--sample:100%}
+body{margin:0;background:#f4f4f5;color:var(--ink);font:400 16px/1.55 Inter,Arial,sans-serif} h1,h2,h3,p,figure{margin:0} a{color:var(--cherry);text-underline-offset:3px}
+a:focus-visible,select:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #9c0c30;outline-offset:4px}
+header{background:#18181b;color:#fff;border-bottom:5px solid var(--lime);padding:32px max(20px,calc((100vw - 1360px)/2))}
+header a{color:#fff} header h1{font:800 clamp(2rem,4vw,3.7rem)/1.08 Anybody,Inter,sans-serif;letter-spacing:-.035em;margin:14px 0}
+header p{max-width:75ch}
+main{max-width:1440px;padding:24px clamp(16px,3vw,36px) 72px;margin:auto}
+.controls{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin:0 0 24px;padding:14px 0;border-bottom:1px solid var(--line)}
+.controls label{display:flex;align-items:center;gap:8px;min-height:44px}
+.controls select{font:inherit;padding:8px;min-height:44px;border:1px solid var(--ink);background:#fff;color:var(--ink);max-width:100%}
+.controls input,.choice input{accent-color:var(--cherry);width:20px;height:20px;margin:0;flex:none}
+.lab-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+.variant{min-width:0;display:grid;gap:14px}
+.variant h2{font:800 1.125rem/1.4 Inter,sans-serif}
+.variant .families{font:400 0.9rem/1.5 Inter,sans-serif;margin-top:4px;color:#3f3f46}
+.preview{container-type:inline-size;max-width:min(100%,var(--sample));border:2px solid var(--ink);background:var(--paper);box-shadow:5px 5px 0 var(--ink);margin-bottom:5px}
+.a{--display:Alice,Georgia,serif;--body:"Nunito Sans",Arial,sans-serif;--headline-wt:400;--sub-wt:400;--note:"Rock Salt",cursive;--metadata:"Nunito Sans",Arial,sans-serif}
+.b{--display:Anybody,Inter,sans-serif;--body:Inter,Arial,sans-serif;--headline-wt:900;--sub-wt:800;--note:"Space Mono",monospace;--metadata:"Space Mono",monospace}
+.c{--display:Anybody,Inter,sans-serif;--body:"Nunito Sans",Arial,sans-serif;--headline-wt:900;--sub-wt:800;--note:"Rock Salt",cursive;--metadata:"Nunito Sans",Arial,sans-serif}
+.demo{font:400 17px/1.6 var(--body);padding:24px;overflow-wrap:anywhere}
+.demo-cover{background:var(--lime);padding:24px;border-bottom:2px solid var(--ink)}
+.demo-head{font-family:var(--display);font-size:clamp(2rem,10cqi,3.3rem);font-weight:var(--headline-wt);letter-spacing:-.035em;line-height:1.09;margin:0 0 18px;font-synthesis:none}
+.demo-head span{color:var(--cherry)}
+.b .demo-head span{color:var(--ink);background:linear-gradient(transparent 73%,rgba(156,12,48,.24) 73%,rgba(156,12,48,.24) 93%,transparent 93%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.a .demo-head em,.c .demo-head em{font:400 max(2.05rem,1.28em)/1.09 Licorice,cursive;letter-spacing:0;display:inline-block;transform:rotate(-3deg);max-width:100%}
+.b .demo-head em{font:inherit}
+.demo p{max-width:68ch}
+.subhead{font:var(--sub-wt) clamp(1.55rem,7.5cqi,2.15rem)/1.16 var(--display);letter-spacing:-.02em;margin:0 0 12px;font-synthesis:none}
+.meta{font:400 0.875rem/1.5 var(--metadata);color:#3f3f46;margin:8px 0}
+.note{font:400 1rem/1.75 var(--note);color:var(--cherry);margin-top:22px}
+.b .note{font-size:.875rem;color:#3f3f46}
+.choice{display:flex;align-items:flex-start;gap:10px;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink);padding:12px;margin:12px 0;font:400 16px/1.5 var(--body);cursor:pointer;transition:box-shadow var(--motion) var(--ease)}
+.choice input{margin-top:3px}.choice:has(input:checked){background:var(--lime)}.choice:has(input:focus-visible){outline:3px solid var(--cherry);outline-offset:3px;box-shadow:3px 3px 0 var(--ink)}
+.card-link{display:block;min-height:44px;text-decoration:none;color:var(--ink);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:18px;margin:22px 0 6px;background:#fff;transition:box-shadow var(--motion) var(--ease);min-width:0}
+.card-link strong{display:block;font:var(--sub-wt) 1.4rem/1.2 var(--display);margin-bottom:8px}
+.card-link span{display:block;font:700 16px/1.5 var(--body);color:var(--cherry);margin-top:8px;text-decoration:underline}
+.card-link:focus-visible{outline:3px solid var(--cherry);outline-offset:4px;box-shadow:6px 6px 0 var(--ink)}
+@media(hover:hover) and (pointer:fine){.choice:hover{box-shadow:3px 3px 0 var(--ink)}.card-link:hover{box-shadow:6px 6px 0 var(--ink)}}
+.card-link:active{box-shadow:4px 4px 0 var(--ink)}
+html[data-motion=reduced]{--motion:0ms}
+@media(prefers-reduced-motion:reduce){:root{--motion:0ms}.demo-head em{transform:none!important}}
+@media(forced-colors:active){.preview,.choice,.card-link{box-shadow:none!important;outline-offset:3px}.demo-head span{color:CanvasText!important;background:none!important}.demo-head em{transform:none!important}}
+@media(max-width:1080px){.lab-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}}
+@media(max-width:400px){.demo,.demo-cover{padding:16px}.demo-head{font-size:clamp(2rem,10cqi,3rem)}}
+.details{border-top:2px solid var(--ink);margin-top:42px;padding-top:24px;max-width:80ch}.details h2{font:800 1.5rem/1.2 Anybody,Inter,sans-serif;margin-bottom:12px}.details p+p{margin-top:14px} .details ul{padding-left:22px}
+</style>
+</head>
+<body>
+<header><a href="https://flame.cerejaflamejante.com.br/">Voltar ao Flame</a><h1>Tipo em teste.</h1><p>Três direções, o mesmo conteúdo. Compare o título, a leitura, a escolha no diagnóstico e o movimento do card. Nenhuma alternativa foi aprovada como nova fundação.</p></header>
+<main>
+<div class="controls"><label for="width">Largura do exemplo <select id="width"><option value="100%">Automática</option><option value="320px">320 px</option><option value="390px">390 px</option></select></label><label><input type="checkbox" id="reduced">Reduzir movimento</label></div>
+<div class="lab-grid" id="lab-grid">
+<section class="variant a" aria-labelledby="name-a"><div><h2 id="name-a">A · Editorial</h2><p class="families">Alice + Nunito Sans + Licorice + Rock Salt</p></div><div class="preview"><div class="demo-cover"><h3 class="demo-head">Marketing e processos <span>sem <em>improviso.</em></span></h3><p class="demo-copy">Organize seu marketing, conecte as vendas e descubra onde a IA pode ajudar.</p></div><div class="demo"><h3 class="subhead">Por onde começar?</h3><p>Quando tudo parece urgente, escolher não é fácil.</p><p class="meta">Processos e operação</p><label class="choice"><input type="checkbox"> Algumas tarefas têm um padrão, mas nem todas.</label><a class="card-link" href="#criterios"><strong>Processos e IA</strong>Um caminho para reduzir retrabalho.<span>Como avaliar este card</span></a><p class="note">Repertório orienta as escolhas.</p></div></div></section>
+<section class="variant b" aria-labelledby="name-b"><div><h2 id="name-b">B · Contemporânea</h2><p class="families">Anybody + Inter + Space Mono</p></div><div class="preview"><div class="demo-cover"><h3 class="demo-head">Marketing e processos <span>sem <em>improviso.</em></span></h3><p class="demo-copy">Organize seu marketing, conecte as vendas e descubra onde a IA pode ajudar.</p></div><div class="demo"><h3 class="subhead">Por onde começar?</h3><p>Quando tudo parece urgente, escolher não é fácil.</p><p class="meta">Processos e operação</p><label class="choice"><input type="checkbox"> Algumas tarefas têm um padrão, mas nem todas.</label><a class="card-link" href="#criterios"><strong>Processos e IA</strong>Um caminho para reduzir retrabalho.<span>Como avaliar este card</span></a><p class="note">Repertório orienta as escolhas.</p></div></div></section>
+<section class="variant c" aria-labelledby="name-c"><div><h2 id="name-c">C · Híbrida</h2><p class="families">Anybody + Nunito Sans + Licorice + Rock Salt</p></div><div class="preview"><div class="demo-cover"><h3 class="demo-head">Marketing e processos <span>sem <em>improviso.</em></span></h3><p class="demo-copy">Organize seu marketing, conecte as vendas e descubra onde a IA pode ajudar.</p></div><div class="demo"><h3 class="subhead">Por onde começar?</h3><p>Quando tudo parece urgente, escolher não é fácil.</p><p class="meta">Processos e operação</p><label class="choice"><input type="checkbox"> Algumas tarefas têm um padrão, mas nem todas.</label><a class="card-link" href="#criterios"><strong>Processos e IA</strong>Um caminho para reduzir retrabalho.<span>Como avaliar este card</span></a><p class="note">Repertório orienta as escolhas.</p></div></div></section>
+</div>
+<section class="details" id="criterios" tabindex="-1"><h2>O que avaliar</h2><p>Qual título expressa melhor a marca sem competir com a leitura? Qual combinação deixa a ação e a informação mais claras?</p><ul><li>Legibilidade e acessibilidade · 30%</li><li>Identidade e personalidade · 25%</li><li>Hierarquia e escaneabilidade · 20%</li><li>Responsividade · 15%</li><li>Desempenho · 10%</li></ul><p>O card tem um único destino. A sombra dura passa de 5 para 6 px em 150 ms; a superfície e seu foco não se deslocam. Em movimento reduzido, a resposta é instantânea. O exemplo não envia dados, não usa o formulário real e não é certificação WCAG.</p></section>
+</main>
+<script>
+const root=document.documentElement;document.getElementById('width').addEventListener('change',e=>root.style.setProperty('--sample',e.target.value));document.getElementById('reduced').addEventListener('change',e=>{if(e.target.checked)root.dataset.motion='reduced';else delete root.dataset.motion});
+</script>
+</body>
+</html>

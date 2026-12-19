@@ -8,6 +8,7 @@ Base Fluent 2, multiplataforma, AI-native.
 
 - [Brandbook Flame v1.0 (PDF)](https://eusouakell.github.io/flame-design/brandbook/Flame_Design_Brandbook_v1.pdf)
 - [Índice dos labs no GitHub Pages](https://eusouakell.github.io/flame-design/)
+- [Laboratório experimental de tipografia e movimento](https://eusouakell.github.io/flame-design/playground/editorial-typography-lab.html) · [critérios](context/EDITORIAL-EXPRESSION.md)
 - [Typography Specimen](https://eusouakell.github.io/flame-design/core/typography/specimen.html)
 - [Depth Lab](https://eusouakell.github.io/flame-design/core/elevation/depth-lab.html)
 - [Motion Lab](https://eusouakell.github.io/flame-design/core/motion/motion-lab.html)
@@ -35,7 +36,7 @@ Base Fluent 2, multiplataforma, AI-native.
 | [Faísca Library](playground/faisca/README.md) | 0.1 | Três poses aprovadas visualmente |
 | Flame Context | inicial + critérios de qualidade | Arquitetura AI-native e critérios de qualidade aprovados; [UX/UI e interação humano–IA](context/EXPERIENCE-QUALITY.md); aplicação/validação de produto pendentes |
 
-Os nove labs disponíveis e o brandbook estão publicados no [GitHub Pages](https://eusouakell.github.io/flame-design/). Color Foundations e Spacing & Density ainda não têm um lab HTML publicado.
+Os nove labs de fundação/playground e o brandbook estão publicados no [GitHub Pages](https://eusouakell.github.io/flame-design/). Color Foundations e Spacing & Density ainda não têm um lab HTML publicado.
 
 Os arquivos de cor e tipografia preservam as versões originais, inclusive suas notas de status de lançamento; a tabela acima e DECISIONS.md registram as aprovações posteriores.
 Core contém os pacotes por categoria, incluindo seus adaptadores e mapeamentos originais. Não há build unificado nesta versão.

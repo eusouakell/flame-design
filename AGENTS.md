@@ -10,3 +10,5 @@
 - Foundations first. Expression second. Antes de publicar, conferir os seis princípios do Brandbook, tokens semânticos, layout aprovado, margens internas, legibilidade e ausência de overflow acidental. Registrar exceções e testes não executados; não usar clipping para mascarar falhas.
 
 - Aplique o gate de qualidade de experiência em conteúdo, UI, motion e interação humano–IA aos fluxos afetados. Registre evidências, exceções justificadas e pendências; diferencie regras determinísticas de IA e valide o efeito real das ações.
+
+- Em interfaces editoriais de serviço, consulte [context/EDITORIAL-EXPRESSION.md](context/EDITORIAL-EXPRESSION.md). A comparação V14 não altera tokens aprovados; não unifique as tipografias sem avaliação e decisão explícita.
