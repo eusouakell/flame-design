@@ -10,3 +10,5 @@
 - Não usar cor de marca como erro. Usar as famílias feedback e texto/ícone explícitos.
 - Ação externa: apresentar consequência, destino, escopo de dados e possibilidade de cancelar. Não executar após mudança de escopo sem revisão.
 - Agentes: consultar o registro, selecionar componente pela intenção, validar combinações, declarar lacunas, não inventar comportamento.
+
+- Revisar conteúdo, composição, estados, motion e interação humano–IA conforme o [gate de qualidade de experiência](../../context/EXPERIENCE-QUALITY.md). Os contratos de componentes e acessibilidade permanecem válidos.
