@@ -42,3 +42,23 @@ B é controle da próxima rodada, não escolha final. A responsável explicitou 
 
 ### Refinamento da expressão
 Rejeitar quadro dentro de quadro quando só duplica moldura. Usar um plano de composição, separação espacial, títulos, linhas e contraste; contornos de campos e nós de diagrama têm função e podem permanecer. No exemplo da landing: superfície branca única, contraplaca colorida externa, interior sem outro card. Rock Salt em uma única palavra existente (“Exemplo”), funcionalmente próxima da demonstração, na tinta/grafite. Evitar aplicar em frase inteira, CTA, rótulo ou texto essencial. Não acrescentar palavras decorativas só para usar a fonte.
+
+
+## Segunda rodada — resultado provisório (19 dez 2026)
+
+Navegador: screenshot e CSS computado em 441, 320 e 390 px de container. Seis amostras sem overflow. A 320 px, D e B ocupam 140 px de título (4 linhas), E e F 105 px (3 linhas) com 32 px. A 390 px e 441 px, D/E/F ocupam 128 e 144 px respectivamente. Os controles de escolha mediram 76 px de altura a 320 px. Sem teste de viewport móvel real, leitores de tela, zoom ou Core Web Vitals.
+
+| Critério | Peso | D — Anybody/Nunito | E — Bricolage/Inter | F — Fraunces/Inter |
+|---|---:|---:|---:|---:|
+| Legibilidade | 30 | 28 | 29 | 28 |
+| Identidade | 25 | 24 | 24 | 23 |
+| Hierarquia | 20 | 19 | 19 | 18 |
+| Responsividade | 15 | 13 | 15 | 15 |
+| Desempenho (proxy) | 10 | 9 | 7 | 7 |
+| Total | 100 | 93 | 94 | 91 |
+
+E e D finalistas; diferença de 1 ponto não é significativa. E tem desenho orgânico e título mais econômico a 320 px. D conversa com a referência de display pesado, corpo Nunito e menor peso de fonte. F é alternativa editorial expressiva para manifesto, mas a serifa pesada compete com headings funcionais. Peso bruto do conjunto WOFF local oficial (com Rock Salt): D 247,5 KiB; E 436,7 KiB; F 431,1 KiB. Não é transferência de rede: fontes variáveis e subsetting alteram bytes. B ficou em 92 no primeiro teste. E abre a V14 comparativa por conveniência, não por aprovação; D também merece avaliação em tela inteira. Não declarar vencedor de marca até o teste comparativo com Kell.
+
+## Sketch e linguagem zine
+
+A referência é um caderno de raciocínio e um zine: croquis em tinta/grafite, trajetórias com setas, hachuras, anotações de margem, fotografias reais recortadas, contraste de impressão, tipo em grande escala. Não reproduzir os desenhos de referência; criar intervenções originais ligadas à função e ao significado. Diagramas são exemplos ilustrativos, não protótipos de controles de verdade. Contorno desenhado pode comunicar relação; não usar borda irregular em alvo funcional. Preferir uma superfície e um gesto, em vez de marca-texto, sombra, selo e rabisco disputando atenção. A textura mora nas contraplacas, não no texto. Deixar a interface Clean no diagnóstico, navegação e formulário, Spark nas seções editoriais e Wild somente na área visual da colagem. Mostrar autoria humana sem fingir que uma fonte manuscrita foi escrita à mão. Uma palavra pontual de Rock Salt em tinta, não frase completa. Fundo Sakura e creme não entram na landing. Remover desenhos decorativos em alto contraste/cores personalizadas, sem retirar conteúdo.

@@ -31,3 +31,5 @@ Aplique o [gate de qualidade de experiência](EXPERIENCE-QUALITY.md) a conteúdo
 ## Intervenções manuscritas (estudo de aplicação na consultoria)
 - Rock Salt: palavra única e pontual, com cor de tinta/grafite, próxima do conteúdo indicado. Não converter frases, títulos essenciais ou controles em manuscrito. O uso editorial do portal anterior permanece documentado como contexto histórico, não como licença para repetir a fonte em toda tela.
 - Quadro dentro de quadro sem necessidade é ruído; preferir um gesto visual forte, superfície plana e contornos que indiquem funcionalidade.
+
+- Sketch como caderno de raciocínio; zine como colagem de impressão. Traços conectam conceitos, texturas ficam em contraplacas e áreas visuais. Rótulos e alvos funcionais continuam retos, previsíveis e nítidos.
