@@ -22,3 +22,7 @@ Prefira uma composição clara e um gesto autoral forte a muitas decorações co
 - Símbolos editoriais reforçam uma ideia; não substituem rótulos nem feedback. Rabiscos ficam próximos ao conteúdo e preservam a leitura.
 - Não redesenhar ícones funcionais para parecerem mais autorais; não usar sparkles como significado universal de IA. Faísca não é botão nem alerta por si só.
 - A proposta e seus vetores candidatos estão em [core/iconography](../core/iconography/README.md); aguardam aprovação visual.
+
+## Qualidade da experiência
+
+Aplique o [gate de qualidade de experiência](EXPERIENCE-QUALITY.md) a conteúdo, hierarquia, continuidade, motion e controle humano. Clareza e consequência real da ação precedem ornamento; a escolha de Clean/Spark/Wild não muda o comportamento. O guia complementa as fundações e os critérios acima.

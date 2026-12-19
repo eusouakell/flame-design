@@ -18,3 +18,7 @@ Todas as entregas apresentadas até Creative Foundations do Playground foram apr
 - Playground Creative Asset Library v0.3 aprovado criativamente: 98 estudos, margens internas dos stickers, rabiscos mais orgânicos e grid oficial reproduzido em snapshot offline. Integração direta com CSS, fontes originais, Shape & Stroke, Figma e QA de produção ainda pendentes. Sem datasets externos.
 
 - Faísca Library v0.1 aprovada visualmente para Surpresa, Confusa e Digitando. Expressões de anime e mangá, com caneta, lápis de cor e giz. As outras cinco poses seguem em proposta.
+
+## Flame Context — qualidade da experiência — 2026-12-18
+
+- Direção criativa autorizou incorporar critérios de content design, continuidade, motion e interação humano–IA inspirados em Intuit Content Design, Atlassian Rovo UI e GitLab Pajamas. Ver [context/EXPERIENCE-QUALITY.md](context/EXPERIENCE-QUALITY.md). Extensão documental às fundações e ao fluxo de revisão por agentes; não altera tokens, identidade, receitas ou contratos de componentes aprovados. Validação em produtos e migração de fluxos existentes permanecem pendentes.

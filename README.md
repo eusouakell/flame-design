@@ -33,7 +33,7 @@ Base Fluent 2, multiplataforma, AI-native.
 | [Data Visualization](core/data-visualization/README.md) | 0.1 | Aprovado criativamente; testes pendentes |
 | [Flame Playground](playground/README.md) | 0.3 | Estudos e laboratório aprovados criativamente; integração final pendente |
 | [Faísca Library](playground/faisca/README.md) | 0.1 | Três poses aprovadas visualmente |
-| Flame Context | inicial | Arquitetura AI-native aprovada; documentos iniciais aprovados |
+| Flame Context | inicial + critérios de qualidade | Arquitetura AI-native e critérios de qualidade aprovados; [UX/UI e interação humano–IA](context/EXPERIENCE-QUALITY.md); aplicação/validação de produto pendentes |
 
 Os nove labs disponíveis e o brandbook estão publicados no [GitHub Pages](https://eusouakell.github.io/flame-design/). Color Foundations e Spacing & Density ainda não têm um lab HTML publicado.
 
