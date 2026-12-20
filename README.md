@@ -42,3 +42,8 @@ Os arquivos de cor e tipografia preservam as versões originais, inclusive suas 
 Core contém os pacotes por categoria, incluindo seus adaptadores e mapeamentos originais. Não há build unificado nesta versão.
 Consulte AGENTS.md, context/ e accessibility/ antes de contribuir.
 Repositório recomendado privado; referências do moodboard exigem verificação de direitos antes de divulgação.
+
+## Conteúdo e narrativa de valor
+
+- [Narrativa, copy orientada a valor e psicologia responsável — Lever Framework](context/VALUE-STORYTELLING.md)
+- [Qualidade da experiência](context/EXPERIENCE-QUALITY.md) · [Expressão editorial](context/EDITORIAL-EXPRESSION.md)

@@ -24,3 +24,6 @@
 - Segunda rodada experimental: evidências, score inicial, Rock Salt pontual em grafite, anti-pattern de molduras redundantes e comparação D/E/F. Nenhuma alteração de tokens canônicos.
 
 - Score da segunda rodada, medições de container, finalistas E/D e exemplos de sketches originais aplicados à linguagem zine. Sem mudança de tokens ou produção.
+
+## 2026-12-20 — Narrativa e comunicação de valor (aplicação V17)
+- Zine recortado registrado como direção da consultoria; Anybody/Nunito em aplicação editorial. Novo guia de narrativa, psicologia responsável e check Lever Framework; integra gate de qualidade e regras de agentes. Sem alteração de tokens canônicos; validação empírica pendente.

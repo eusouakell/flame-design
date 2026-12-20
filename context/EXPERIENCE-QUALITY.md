@@ -85,3 +85,7 @@ Síntese autoral adaptada das documentações consultadas em 2026-12-18, sem imp
 - [Progressive disclosure](https://design.gitlab.com/patterns/progressive-disclosure)
 
 Fluent 2 e as decisões aprovadas do Flame continuam a base de implementação. As regras acima não certificam conformidade: executar os testes pertinentes.
+
+## 5. Gate de compreensão, motivação e narrativa
+
+Em experiências comerciais e de serviço, aplicar [Narrativa, comunicação de valor e psicologia responsável](VALUE-STORYTELLING.md). Priorizar compreensão (educação, entendimento da oferta e transação) e motivação (valor, demonstração, acesso à prévia, humanidade e controle); revisar também confiança, custo e usabilidade. Registrar hipóteses e evidências; não converter vieses em padrões manipulativos nem prometer conversão.
