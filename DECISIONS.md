@@ -35,3 +35,5 @@ Todas as entregas apresentadas até Creative Foundations do Playground foram apr
 ## 2026-12-20 — Zine e narrativa de valor
 - Zine recortado: direção aprovada para a consultoria após Unslop. V17 mantém Anybody/Nunito Sans como combinação de aplicação editorial, não substituição universal da tipografia. Narrativa central aprovada: repensar o que vale a pena fazer; repertório humano e IA contextual.
 - Incorporação autorizada do [guia de narrativa, valor e psicologia responsável](context/VALUE-STORYTELLING.md), incluindo check Lever Framework com ênfase em compreensão e motivação. Sem evidência de ganho de conversão, mudança de tokens ou certificação de acessibilidade. Validação de produção é um gate separado.
+
+- Lema editorial definido: “Less context, better selected”. Seleção criteriosa, respiro e frases de impacto sem perda de clareza. Na consultoria, retirar autodiagnóstico e manter demonstração narrativa antes/depois, inicialmente sem processo, e contato como única conversão. V18 é prévia; territórios e cases pendentes de validação, sem alteração de tokens ou de produção.
