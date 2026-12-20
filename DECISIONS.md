@@ -31,3 +31,7 @@ Todas as entregas apresentadas até Creative Foundations do Playground foram apr
 - Após a primeira rodada, B recebeu 92/100 no score preliminar (A 83; C 85) e segue como controle. A responsável abriu a possibilidade de refutar todas as combinações. Nova rodada D/E/F; sem escolha definitiva. Rock Salt pontual em palavra única; evitar quadro dentro de quadro sem função. Evidências e limites: [Expressão editorial](context/EDITORIAL-EXPRESSION.md).
 
 - Segunda rodada observada: E (94) e D (93) finalistas, F (91). Em 320 px, E/F ocuparam 105 px no título contra 140 px em D/B. Diferença de score entre finalistas não é aprovação. Linguagem de zine e croquis originais como área visual, sem comprometer controles, passou a orientar aplicação experimental. V14 permanece prévia.
+
+## 2026-12-20 — Zine e narrativa de valor
+- Zine recortado: direção aprovada para a consultoria após Unslop. V17 mantém Anybody/Nunito Sans como combinação de aplicação editorial, não substituição universal da tipografia. Narrativa central aprovada: repensar o que vale a pena fazer; repertório humano e IA contextual.
+- Incorporação autorizada do [guia de narrativa, valor e psicologia responsável](context/VALUE-STORYTELLING.md), incluindo check Lever Framework com ênfase em compreensão e motivação. Sem evidência de ganho de conversão, mudança de tokens ou certificação de acessibilidade. Validação de produção é um gate separado.
