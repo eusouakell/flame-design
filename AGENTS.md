@@ -12,3 +12,5 @@
 - Aplique o gate de qualidade de experiência em conteúdo, UI, motion e interação humano–IA aos fluxos afetados. Registre evidências, exceções justificadas e pendências; diferencie regras determinísticas de IA e valide o efeito real das ações.
 
 - Em interfaces editoriais de serviço, consulte [context/EDITORIAL-EXPRESSION.md](context/EDITORIAL-EXPRESSION.md). A comparação V14 não altera tokens aprovados; não unifique as tipografias sem avaliação e decisão explícita.
+
+- Em experiências de serviço, aplicar [context/VALUE-STORYTELLING.md](context/VALUE-STORYTELLING.md): narrativa com tensão e sentido, copy de valor, Lever Framework (ênfase em Comprehension e Motivation), psicologia responsável e registro explícito de evidências. A aprovação do Zine é de aplicação editorial; não muda tokens canônicos.
